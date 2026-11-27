@@ -637,6 +637,17 @@
       "_resourceCount": 50,
       "_isDecorated": false,
       "_thumbnailAsset": ""
+    },
+    {
+      "_id": 1000000012,
+      "_loginBonusID": 1000000002,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 17,
+      "_resourceId": 1000000002,
+      "_resourceCount": 1,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
     }
   ]
 }

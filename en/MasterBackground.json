@@ -239,6 +239,14 @@
       "_itemType": 1,
       "_assetPath": "Image/Background/frame_2610",
       "_thumbnailAssetPath": "thumbnail/Background/frame_2610"
+    },
+    {
+      "_id": 31,
+      "_nameTextId": "Background_Name_31",
+      "_descriptionTextId": "Background_Description_31",
+      "_itemType": 1,
+      "_assetPath": "Image/Background/frame_2611",
+      "_thumbnailAssetPath": "thumbnail/Background/frame_2611"
     }
   ]
 }

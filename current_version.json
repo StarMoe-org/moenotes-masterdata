@@ -24,12 +24,12 @@
       }
     },
     "en": {
-      "version": "1a6e354e47c1a5e0e89d4d91bf21dbd7",
-      "resource_version": "1.1.0.600.fba90546",
-      "verified_at": "2026-11-20T10:49:49.645716+00:00",
-      "table_count": 252,
-      "record_count": 51535,
-      "manifest_sha256": "414eedbb3044c0f5fd446f8db4b010aba183652d8004f21b8db0d74779197086",
+      "version": "5be3df4e0e1c3f4a7d97523e95c5b7db",
+      "resource_version": "1.2.0.100.b79e3879",
+      "verified_at": "2026-11-27T11:20:16.080145+00:00",
+      "table_count": 253,
+      "record_count": 52749,
+      "manifest_sha256": "0004101f8100fb5953f5f4d9ca7aeb7728067fcaf96b16cf043df4f5f1239d5b",
       "snapshot_path": "en",
       "data_path": "en",
       "client_version": "1.2.0",

@@ -162,6 +162,34 @@
       ],
       "_bannerAsset": "banner_seasonpass_00011",
       "_priority": 11
+    },
+    {
+      "_id": 12,
+      "_nameTextId": "Season_Pass_Name_12",
+      "_descriptionTextId": "Season_Pass_Description_Season_Pass_Name_12",
+      "_levelGroup": 2,
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/12/08 14:59:59",
+      "_recommendationLevelRewardIds": [
+        295,
+        308
+      ],
+      "_bannerAsset": "banner_seasonpass_00012",
+      "_priority": 12
+    },
+    {
+      "_id": 13,
+      "_nameTextId": "Season_Pass_Name_13",
+      "_descriptionTextId": "Season_Pass_Description_Season_Pass_Name_13",
+      "_levelGroup": 1,
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/12/28 14:59:59",
+      "_recommendationLevelRewardIds": [
+        330,
+        350
+      ],
+      "_bannerAsset": "banner_seasonpass_00013",
+      "_priority": 13
     }
   ]
 }

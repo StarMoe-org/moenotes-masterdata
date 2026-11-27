@@ -8581,6 +8581,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 1300000000099,
+      "_category": 0,
+      "_soundCueSheetID": 1300000000099,
+      "_cueName": "M_Kaisou",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": true,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 1300000000102,
       "_category": 0,
       "_soundCueSheetID": 1300000000102,
@@ -8662,6 +8673,17 @@
       "_category": 0,
       "_soundCueSheetID": 1300000000076,
       "_cueName": "Mi_Lower",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": true,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 1300000000077,
+      "_category": 0,
+      "_soundCueSheetID": 1300000000077,
+      "_cueName": "Mi_Dramaturgy",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": true,
       "_isRandomPitch": false,
@@ -8981,6 +9003,17 @@
       "_category": 0,
       "_soundCueSheetID": 1300000000201,
       "_cueName": "M_Sepia",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": true,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 1300000000119,
+      "_category": 0,
+      "_soundCueSheetID": 1300000000119,
+      "_cueName": "Mi_HanshouhaHairi",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": true,
       "_isRandomPitch": false,
@@ -9648,6 +9681,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 1400000000099,
+      "_category": 0,
+      "_soundCueSheetID": 1400000000099,
+      "_cueName": "M_Kaisou_short",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 1400000000102,
       "_category": 0,
       "_soundCueSheetID": 1400000000102,
@@ -9729,6 +9773,17 @@
       "_category": 0,
       "_soundCueSheetID": 1400000000076,
       "_cueName": "Mi_Lower_short",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 1400000000077,
+      "_category": 0,
+      "_soundCueSheetID": 1400000000077,
+      "_cueName": "Mi_Dramaturgy_short",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,
@@ -10048,6 +10103,17 @@
       "_category": 0,
       "_soundCueSheetID": 1400000000201,
       "_cueName": "M_Sepia_short",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 1400000000119,
+      "_category": 0,
+      "_soundCueSheetID": 1400000000119,
+      "_cueName": "Mi_HanshouhaHairi_short",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,
@@ -23442,6 +23508,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 3201602000001,
+      "_category": 2,
+      "_soundCueSheetID": 3202016000084,
+      "_cueName": "Member_Hotaru_Gacha_084",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 3201701000001,
       "_category": 2,
       "_soundCueSheetID": 3201017000001,
@@ -26284,6 +26361,17 @@
       "_category": 2,
       "_soundCueSheetID": 3202020000071,
       "_cueName": "Member_Houka_Gacha_071",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 3202002000002,
+      "_category": 2,
+      "_soundCueSheetID": 3202020000083,
+      "_cueName": "Member_Houka_Gacha_083",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,

@@ -1,10 +1,11 @@
 {
-    "version": "1a6e354e47c1a5e0e89d4d91bf21dbd7",
+    "version": "5be3df4e0e1c3f4a7d97523e95c5b7db",
+    "releaseVersion": "1.2.0.100",
     "files": [
         {
             "name": "MasterAdv.bin",
-            "hash": "ad30802c56fc0453ed3c2a62a21a7fb9590c55f130aae9705e418df60bb8396a",
-            "size": 13120
+            "hash": "a52a54f27bc81c9d76703859ff5e202deafef6721ae2a5bf4d7b9cd11e00b7ab",
+            "size": 13216
         },
         {
             "name": "MasterAdvChat.bin",
@@ -13,8 +14,8 @@
         },
         {
             "name": "MasterAdvPlayTime.bin",
-            "hash": "29ee237f3866eb1f1eef9c40e812e7a53bcdc51369919bc619cbc59bb38c2dc0",
-            "size": 8704
+            "hash": "42dd0085b0449acad01a2ea405eee2fa0c51a7444e61946301d1a0d0f582efe0",
+            "size": 9088
         },
         {
             "name": "MasterArenaDailyReward.bin",
@@ -33,8 +34,8 @@
         },
         {
             "name": "MasterArenaLeagueRegulation.bin",
-            "hash": "0630cfec64b4ca2c89849645698c447f638e4c2258fad03022ccb98a437d7611",
-            "size": 1792
+            "hash": "a0af733485a67f7d1306fc323094038e966b65f7e9e0ed51b972e66524b75d83",
+            "size": 3200
         },
         {
             "name": "MasterArenaPromotionReward.bin",
@@ -43,8 +44,8 @@
         },
         {
             "name": "MasterArenaRank.bin",
-            "hash": "f140c9b784640efdaee6e22bb0d4e4583b06a1291e06d7767c0151313f5db746",
-            "size": 1152
+            "hash": "4ba39648ad91b7673c0a2e0a8b9a1e54d0684fce68450c3f31a483f60bc9174f",
+            "size": 1120
         },
         {
             "name": "MasterArenaRankingReward.bin",
@@ -53,7 +54,7 @@
         },
         {
             "name": "MasterArenaSeason.bin",
-            "hash": "b509a3750002ab0328d9311d381ef6a7c041c6ccfb72e2a5cbbc98704c24be46",
+            "hash": "88445da093def2ccfb53ddb19f79c76c672b940975e352f4cd5bffc55e1c76f0",
             "size": 288
         },
         {
@@ -68,8 +69,8 @@
         },
         {
             "name": "MasterBackground.bin",
-            "hash": "9758aed8fdea6644f809c40f4351e30363b55333819721e85109d4a173e3a970",
-            "size": 768
+            "hash": "09210264e1e7ff9cf8f0f779614ca3534e18b26fd47a78261688eda8c91597b7",
+            "size": 800
         },
         {
             "name": "MasterBand.bin",
@@ -138,8 +139,8 @@
         },
         {
             "name": "MasterBiliChatTopic.bin",
-            "hash": "432c119c412c8f49ea2fb30919560d87dac1e399290e4151935d68624d4b0ea9",
-            "size": 288
+            "hash": "601f47832154a8db0f8a42c71890dcd51fe857a19c27b6c87faca1b238a529ca",
+            "size": 320
         },
         {
             "name": "MasterBiliParameter.bin",
@@ -153,8 +154,13 @@
         },
         {
             "name": "MasterCarouselHelp.bin",
-            "hash": "b3422be2c53ef6bebbe815288843aca95a81d3af2e47ddc5702125ac6b70fbe1",
+            "hash": "d853c2b8250d5fef7c1c9dd4b90b85f403f713f484aa8ac9ce35b57dc0c23d31",
             "size": 768
+        },
+        {
+            "name": "MasterCarouselHelpImage.bin",
+            "hash": "5dad350fd011c6b88b3b6923a4ca6ef3d37783a643f5719c7747bd2bf792fa44",
+            "size": 128
         },
         {
             "name": "MasterChallengeLiveEventPoint.bin",
@@ -163,13 +169,13 @@
         },
         {
             "name": "MasterChallengeLiveEventReward.bin",
-            "hash": "69988d44bd890d7c97cadf7f0c4d1013a302566105ed50f06bf62fd18a3e053c",
-            "size": 512
+            "hash": "ec20fb98a0b1e62af02b254601b1fa4604fb319d3b1be7287c23b873c6022e2e",
+            "size": 576
         },
         {
             "name": "MasterChallengeMusic.bin",
-            "hash": "9712283b0694f4598f229552c52e8c803eba4324f93fa8bf1bd9341c68ea4995",
-            "size": 480
+            "hash": "cfe8ac2f1e6cae57a24789feee8ccdd79647162073f3d6c894876a9e9fc171ef",
+            "size": 544
         },
         {
             "name": "MasterChallengeMusicBoostBonus.bin",
@@ -178,13 +184,13 @@
         },
         {
             "name": "MasterChallengeMusicRankingReward.bin",
-            "hash": "b4710d2475dcac8098d50a2f8dd225211ea3e8ffcd36ba2717c125b94574869b",
-            "size": 2656
+            "hash": "c2dfe99e4e091465eb15dc68e3b8a97b2533f5b63880fa9cdbd0241bd64eba8f",
+            "size": 3040
         },
         {
             "name": "MasterChallengeMusicTotalRankingReward.bin",
-            "hash": "74d26894344f5c66270bddce741ebc11b82db3824ab21169441895ccd2c51c21",
-            "size": 448
+            "hash": "9512120b4bb8b31394a639e3f825f557992769caa7fe49add2c29910e4b3245b",
+            "size": 544
         },
         {
             "name": "MasterCharacter.bin",
@@ -283,8 +289,8 @@
         },
         {
             "name": "MasterDegree.bin",
-            "hash": "f7b5078b871c7cef9d9e0b7ab65f11ce9c3ba70ccee9641192b8c345cca5719a",
-            "size": 12352
+            "hash": "8bc9d8ed4b5dbae592bf4ebbcd1a2c793e7347e8935e07f5ae568f84fb8bd75d",
+            "size": 13472
         },
         {
             "name": "MasterDisplayTarget.bin",
@@ -298,18 +304,18 @@
         },
         {
             "name": "MasterEvent.bin",
-            "hash": "fa52a9b6c9cd46092bb2acdd0bdab0bbab79871b9968011fe50b994716cbf51a",
-            "size": 768
+            "hash": "daf8988b11b48b25241f4856d4dfc0509e0effe3396dfc53b8144d8d05b24e13",
+            "size": 832
         },
         {
             "name": "MasterEventAchievementLoopReward.bin",
-            "hash": "bc694cc8f9aa9d1bcc66c2a71da6075ad1fef1502be8e9dacb9c0976e28aa392",
+            "hash": "268ac2bf84cfcc0af4ef1935caf1978b7e73b4a19dbe10b215c9c900662e1859",
             "size": 256
         },
         {
             "name": "MasterEventAchievementReward.bin",
-            "hash": "b54ff7a747caf9f8288e9310ccbd3aec0a38289d43f1a83d155583f956954426",
-            "size": 3776
+            "hash": "37ed4905fdc6b5701de4a9c0029036e922552345c885c5108c048dc42c2ee472",
+            "size": 4320
         },
         {
             "name": "MasterEventBoxGacha.bin",
@@ -323,8 +329,8 @@
         },
         {
             "name": "MasterEventEffect.bin",
-            "hash": "ac982f7bca17c6ffad68358426a7a33879cac5d0c2fa0e363093d6aaa4687129",
-            "size": 1664
+            "hash": "a6f5eb206126db0520b54db9733965bf1a83484088b8b31852fb98519295c380",
+            "size": 1856
         },
         {
             "name": "MasterEventMission.bin",
@@ -333,8 +339,8 @@
         },
         {
             "name": "MasterEventPickUpCard.bin",
-            "hash": "fc5002a8aba7c4f53e069262b1b8748cd712f41aaa807e853172df34a7e8598c",
-            "size": 288
+            "hash": "230ac80409cfd4fa134897eb02fababa32f5a351f02ab6eb522e44870c35d5fc",
+            "size": 320
         },
         {
             "name": "MasterEventRankingReward.bin",
@@ -343,8 +349,8 @@
         },
         {
             "name": "MasterExchange.bin",
-            "hash": "98457ceea7791365cc572b43684d9e4bb4ef4e743c0183cbfd6fbcdadd024646",
-            "size": 1152
+            "hash": "b96e9e4731555e1e475033073eb451f2e0f575fbc6c0948067ec5bdf57f5c5c1",
+            "size": 1216
         },
         {
             "name": "MasterExchangeCategory.bin",
@@ -353,8 +359,8 @@
         },
         {
             "name": "MasterExchangeProduct.bin",
-            "hash": "b107d490034889151ee57d6ce5802a5419d3d6196fed8257aab98c2a3bfeb40a",
-            "size": 5120
+            "hash": "6ba05435620466500f3f070d74ee0708f23026dca0c6e7c0618f2d50e7719e1d",
+            "size": 5504
         },
         {
             "name": "MasterExternalContent.bin",
@@ -368,8 +374,8 @@
         },
         {
             "name": "MasterGacha.bin",
-            "hash": "7f8afa20b355cd4568f6e73ed8fb4d1ca5191a2b0551aec52e6e8e65e33a99a3",
-            "size": 1792
+            "hash": "a6e73800f5b422d5ab0681848ab096c8626c0b3624061a05834936449bbe4c79",
+            "size": 1984
         },
         {
             "name": "MasterGachaBonus.bin",
@@ -388,8 +394,8 @@
         },
         {
             "name": "MasterGachaLot.bin",
-            "hash": "eba3ab1393e18989dbcd1afbf4223833da9b7f3c9c0b5f0c8b9b708064aba78a",
-            "size": 1344
+            "hash": "b7535215a92f2916e69685efc4a2f7dacc477c2dd920aa4169e9c481f5fc166d",
+            "size": 1472
         },
         {
             "name": "MasterGachaMemberAnimation.bin",
@@ -403,8 +409,8 @@
         },
         {
             "name": "MasterGachaPrize.bin",
-            "hash": "c7ff01b12f544b1259ebed874de2b4f4145dc6073352f5ba594bfaacb05d0c0a",
-            "size": 4480
+            "hash": "c2940e4febad8571914a38653f8db92c2d890acccc47ba4d5c07e5d5694ff8f8",
+            "size": 5120
         },
         {
             "name": "MasterGachaProduct.bin",
@@ -428,8 +434,8 @@
         },
         {
             "name": "MasterGachaView.bin",
-            "hash": "90fe9e24fd40b6f797ee1d3a6343dad96b610c716c0b2844f1cafd0d616b10c7",
-            "size": 1024
+            "hash": "0b1fca5cf29925d81ce83bb7bd0a5c594b7599602e42abc187955c9d8d01f35b",
+            "size": 1088
         },
         {
             "name": "MasterGekisouLiveRankReward.bin",
@@ -483,8 +489,8 @@
         },
         {
             "name": "MasterHomeBanner.bin",
-            "hash": "07b16012c1e698afe2cd0720d255a826bde065d30f12026c9a5f7daa2ec7101d",
-            "size": 1280
+            "hash": "8f08223a7dfee81b3bb118566be2f025518cbf74a4b5a82bb9d360dc3b7f30bb",
+            "size": 1376
         },
         {
             "name": "MasterHomeSpot.bin",
@@ -513,18 +519,18 @@
         },
         {
             "name": "MasterItem.bin",
-            "hash": "9422dc8321bb806061db1ecdcbd58e72793a9856fa3f5086c46821c7928eaf7f",
-            "size": 4576
+            "hash": "f94b24234ffa82576948ba1973dd72b9725587d9331c3c444579a2c14e2c13ee",
+            "size": 4768
         },
         {
             "name": "MasterLeaderSkill.bin",
-            "hash": "c7dc7e241c2fbf7091dc477cb18f6e1c3eb79480bb95bf0c39c690002f4deede",
-            "size": 2464
+            "hash": "951a6ab3378724cba38e49403dca5c125c682670d4d4b48505dc6695d93867b5",
+            "size": 2496
         },
         {
             "name": "MasterLeaderSkillEffect.bin",
-            "hash": "cb9c73b74c80ac1de6d30016ba4e7e180d99698adecf8b413fae47b74478e1b5",
-            "size": 14048
+            "hash": "9af16d81af9b8314106631068ed4d9875fa3f1c5a439ed9b62fb4542ccb848d2",
+            "size": 14272
         },
         {
             "name": "MasterLimitedMission.bin",
@@ -593,8 +599,8 @@
         },
         {
             "name": "MasterLiveEventReward.bin",
-            "hash": "9f7289ad11d1bffc51734def3d8573b356ae753ff2be2a069abeabf977810329",
-            "size": 512
+            "hash": "d4cdc1967554cc1cdf2b8197fdae83ba0733cb50d3d6e39eedc1cb7d43a5f8f8",
+            "size": 544
         },
         {
             "name": "MasterLiveFreeReward.bin",
@@ -668,8 +674,8 @@
         },
         {
             "name": "MasterLiveMusic.bin",
-            "hash": "c448fd21ce89881430de10ac9b588e98bfb38e9c5aa785b4245381d94b7ed47a",
-            "size": 8608
+            "hash": "0e4cff3fc8c1faa6be450ecf910b13e4850f72f26d953c31ce31439eee28ab03",
+            "size": 8832
         },
         {
             "name": "MasterLiveMusicAnotherVocal.bin",
@@ -708,13 +714,13 @@
         },
         {
             "name": "MasterLiveMusicReleaseEffect.bin",
-            "hash": "1f3a9a6cacd1d58802fda7fe9273a3fa89e9b1b77d62361081d5329c129db34c",
-            "size": 384
+            "hash": "17aceca6f04ddbd57efd9f42d7c46c82cd5ade0346215f62ca68d9c72f633a9e",
+            "size": 416
         },
         {
             "name": "MasterLiveMusicScore.bin",
-            "hash": "409c0d1aaab7af769ba08a62ab05610596a3b500c54b1b50251d1d83d8fcba21",
-            "size": 4704
+            "hash": "d976e15bc8ec9e37201741a00bc84d6456579986853a674e44e35c6fb200d061",
+            "size": 4832
         },
         {
             "name": "MasterLiveMusicScoreReward.bin",
@@ -753,8 +759,8 @@
         },
         {
             "name": "MasterLiveScoreRank.bin",
-            "hash": "cf2eb89de0fa7035a3af73a568743d53b224ba6bb5f2d3553c8ceee4e5650cd9",
-            "size": 9344
+            "hash": "071bb99625bb73d0d99ed93e515d9c23c894eca5ab30b7459452616d7eaaee32",
+            "size": 9600
         },
         {
             "name": "MasterLiveSe.bin",
@@ -808,18 +814,18 @@
         },
         {
             "name": "MasterLoginBonus.bin",
-            "hash": "deb9c94dec870ff728f52f99389cb6143af17c0ef362608d94fc1b0969e36eca",
-            "size": 672
+            "hash": "4def9875f09508c698714884bbbf040e1139ad6280eeb9aa8ba447720835453e",
+            "size": 704
         },
         {
             "name": "MasterLoginBonusSlot.bin",
-            "hash": "55e37b1ab590a5f9e8b64e9ff7a8a8ed43acd30b62540fb0b65ffa081fe4706f",
+            "hash": "dccade4bfa1a90643ec633a76661a54fd2e22e8588e2a79f9fffefbb2e955f59",
             "size": 864
         },
         {
             "name": "MasterMemberCard.bin",
-            "hash": "5ff824484a836512a729ddb810cb60c08067bfccd248038835181224b4cceb38",
-            "size": 4704
+            "hash": "976a13f9d1882f9d0b11326b355c557d6ad9dac6be8a05999d547da89c704515",
+            "size": 4864
         },
         {
             "name": "MasterMemberCardAwake.bin",
@@ -873,8 +879,8 @@
         },
         {
             "name": "MasterMission.bin",
-            "hash": "a5a214918e7c2d9faa101e2c929c366fff7da348d0bcff7a160edc2fb55d1eb8",
-            "size": 10880
+            "hash": "852861b9d6d58dadc91021cb42ba59a703724dc359919ae8ab0f89365ea58210",
+            "size": 11008
         },
         {
             "name": "MasterMissionLiveChapter.bin",
@@ -898,8 +904,8 @@
         },
         {
             "name": "MasterMissionReward.bin",
-            "hash": "2fef21b88db1b502da6076315001422f4226f7fc1709e6a20550dd06f999eab5",
-            "size": 3744
+            "hash": "0fb497e55a4e8f875804f04a573f5f5fe99ec74cafa176b8e12b02fd6e1d6416",
+            "size": 3808
         },
         {
             "name": "MasterMonthlyPass.bin",
@@ -963,8 +969,8 @@
         },
         {
             "name": "MasterParameter.bin",
-            "hash": "4333ba4ea5997856c77b8a07ef36ae9ba1b4f0fa99a36f7fe19cfe9de3be673b",
-            "size": 1600
+            "hash": "bd22858d18565d486453bb2852f9e9c57410153a84546bb24b1b07082eab371d",
+            "size": 1664
         },
         {
             "name": "MasterPieceExchange.bin",
@@ -988,8 +994,8 @@
         },
         {
             "name": "MasterPresentType.bin",
-            "hash": "d5ba589b789941499f654de2b2531a09a8c7af05d84f4d7b0025e968bfad01de",
-            "size": 800
+            "hash": "95aab7b40ad76b51c9a61c4734f844f68b66f0e6f2c06ae50f228fd2acce10bd",
+            "size": 832
         },
         {
             "name": "MasterProfileCardItem.bin",
@@ -998,12 +1004,12 @@
         },
         {
             "name": "MasterPromoImageLanding.bin",
-            "hash": "a38fcf3274fc314c81159acc377ee5c0036e60c4e67a854e089401c6ea49beeb",
-            "size": 352
+            "hash": "8d7c96ddfe3b0fbee69f46c53c86ee70e525cee3316a40746948ca8b12698ba2",
+            "size": 384
         },
         {
             "name": "MasterPromoVideoLanding.bin",
-            "hash": "47c71c474231a074e303a030832e656263a4a39b8fd880b37b13b5dbd0ced761",
+            "hash": "f6f710bda556d438d9030cf67dbebc655e6cc5c0c576f972dddcf3a83a85e5ee",
             "size": 320
         },
         {
@@ -1018,13 +1024,13 @@
         },
         {
             "name": "MasterReward.bin",
-            "hash": "b1ddb98d5f717f26281f8ab41c5662df9426f3d5110255c80d00e1cef7661d5c",
-            "size": 3136
+            "hash": "a6be3e8a5975a56265fa405e2100e08589746e34f9e2453a62d7e69962dcae6d",
+            "size": 3360
         },
         {
             "name": "MasterSeasonPass.bin",
-            "hash": "60289dd4970bd44fe76a104178b577f8709b3cec68e565732ea5e1dfcf4074d1",
-            "size": 672
+            "hash": "727f56d2330eb8f910ac43fa4018fa1686c463079c17e24585327bbf86b248b3",
+            "size": 736
         },
         {
             "name": "MasterSeasonPassLevel.bin",
@@ -1033,33 +1039,33 @@
         },
         {
             "name": "MasterSeasonPassLevelReward.bin",
-            "hash": "078bb93f6386436ffda861535c97e4b676544e858a811ab605416dea34fc8eaf",
-            "size": 2880
+            "hash": "53598705c7cae39a603b9d97ebf965740ed46a2b189350f5111518ab956a9285",
+            "size": 3424
         },
         {
             "name": "MasterSeasonPassMission.bin",
-            "hash": "e282522aed487f2b07ae07db15b16a1fa8daa782b2a7ad2159565c609a1c5ba7",
-            "size": 6624
+            "hash": "815107f4edfc9a96ff402926bcd3e95ef0ce747672bfa4ebff24af90a2081a51",
+            "size": 7776
         },
         {
             "name": "MasterSeasonPassReward.bin",
-            "hash": "94cb1ea607dca0f840785f672c62d02bcbd4c64f1b7f4bd73777dbdb8f053057",
+            "hash": "c234a7ab9478fc7c2432aab76aef8c6307c44fe7ed9d8a9d0d3b42433e3a5905",
             "size": 1536
         },
         {
             "name": "MasterShop.bin",
-            "hash": "cc4d0645959f8e4b304d7ee5b90ae917340f502d8c0e02fc53fb4a6285129f37",
-            "size": 3808
+            "hash": "4918b68e3aeb873ee8c0363e7a398bfe89e2c24f974af562d31fc9b7dc7d9346",
+            "size": 3936
         },
         {
             "name": "MasterShopBiliPay.bin",
-            "hash": "6900effa2fe3689f486edeed0c263b51ba9cd51b14e82cf3e19ef8317ede7c9b",
-            "size": 608
+            "hash": "3ee2378d64f103efcd9c4e70871c376dc72250c1db482ef6f8f7e1fd8b317361",
+            "size": 640
         },
         {
             "name": "MasterShopProduct.bin",
-            "hash": "c86a3fd3fd7b180e47d6b3da3a97a45c3512b673050a5534e395edd18292c381",
-            "size": 2752
+            "hash": "d1e64f08703795c0836e216c320fa19c4a6f55fd502730e2d7a860c48ee582bd",
+            "size": 2848
         },
         {
             "name": "MasterShopTrigger.bin",
@@ -1108,28 +1114,28 @@
         },
         {
             "name": "MasterSound.bin",
-            "hash": "b2eaa5c29f039ee9a547d611a52f7af1928f7f68867f0774806c4f220dd1d35e",
-            "size": 33024
+            "hash": "70793c52dd80e9b9eecddf6ca1a8483e98013bfa09e5603dc089584e8b06bc83",
+            "size": 33120
         },
         {
             "name": "MasterSoundCueSheet.bin",
-            "hash": "62e1e29187d13ad51a4ad4fd7a129574a64b9f4bf09d420926a4949817c4cb4b",
-            "size": 3936
+            "hash": "91137ff2ae263177483feb5b7fe5f6e701cdbefa495aa735c084ea919e2bc590",
+            "size": 4000
         },
         {
             "name": "MasterStamp.bin",
-            "hash": "5fe8e0f81b2c4106b999a645eaba6da06d14a9438c309f1f8d40507cc0205ec3",
+            "hash": "8f0411c9d41ff6b3632bb39dc86b55c7e7e1206cd6e4f12cac8be85d74fe8503",
             "size": 1824
         },
         {
             "name": "MasterStoryChapter.bin",
-            "hash": "2fbc8037447f9da08e19a050338acd1a3352669b7af6b61ec0af823119f7ed73",
-            "size": 736
+            "hash": "056bdff3b96cf7cdb7168ed13e27670a5d83f4592e04fe043761dc128f38f472",
+            "size": 768
         },
         {
             "name": "MasterStoryEpisode.bin",
-            "hash": "d63fa309bfcbe11684ffa3c4df8086090836efc4e79e7bf17d7395581c50fe7f",
-            "size": 5152
+            "hash": "ea7a6e7f0f3ca31a398352c10f6360f3c02a0e904948c57254eea9dd1e908d1d",
+            "size": 5376
         },
         {
             "name": "MasterStoryFriendshipEpisode.bin",
@@ -1158,8 +1164,8 @@
         },
         {
             "name": "MasterSupportCard.bin",
-            "hash": "75ea11f579776dbc31df56ba0f9a98105584c95563f85b711d15ec4848b14573",
-            "size": 3712
+            "hash": "b9d69fe4052415f48835609ba3977acc9a054eb62427503ccb1c50e48a14ea7d",
+            "size": 3808
         },
         {
             "name": "MasterSupportCardLevel.bin",
@@ -1193,8 +1199,8 @@
         },
         {
             "name": "MasterText.bin",
-            "hash": "c96f0fca4688ab7bf77e13c6f4eb9a8f908b21c17756e337bc198bf6e2142649",
-            "size": 997216
+            "hash": "b646a2497fc869377f69f58a4bcabd5d4f458ac4eaf79470f7b2fcc1bba7fbaa",
+            "size": 1018656
         },
         {
             "name": "MasterTitle.bin",
@@ -1223,7 +1229,7 @@
         },
         {
             "name": "MasterVideo.bin",
-            "hash": "d48ab7731c296bdc259d1b16104fb60195884fa83f02aa5a65a99f9a653b6c70",
+            "hash": "914664ab7fdf42c9657e44e393db05b1ce2db44d886780fd3a3651e390880bcc",
             "size": 1664
         },
         {

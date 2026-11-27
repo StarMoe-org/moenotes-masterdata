@@ -116,6 +116,11 @@
       "_value": "47"
     },
     {
+      "_id": "gacha_point_convert_item_id_00",
+      "_type": "Int64",
+      "_value": "47"
+    },
+    {
       "_id": "gacha_point_convert_rate_00",
       "_type": "Int32",
       "_value": "100"
@@ -311,6 +316,11 @@
       "_value": "10"
     },
     {
+      "_id": "private_room_open_entry_score_result_stay_sec",
+      "_type": "Int32",
+      "_value": "15"
+    },
+    {
       "_id": "purchase_alert_payment_threshold",
       "_type": "Int32",
       "_value": "100000"
@@ -348,17 +358,17 @@
     {
       "_id": "client_version_recommended",
       "_type": "String",
-      "_value": "1.1.0"
+      "_value": "1.2.0"
     },
     {
       "_id": "client_version_required",
       "_type": "String",
-      "_value": "1.1.0"
+      "_value": "1.2.0"
     },
     {
       "_id": "client_version_download_url",
       "_type": "String",
-      "_value": "https://pkg.biligame.com/games/BanGDreamOurNotes_1.1.0_2026_10_23_18_37_44_408496.apk"
+      "_value": "https://pkg.biligame.com/games/BanGDreamOurNotes_1.2.0_2026_11_21_14_07_05_408774.apk"
     },
     {
       "_id": "monthly_pass_add_purchase_threshold",
@@ -403,7 +413,7 @@
     {
       "_id": "arena_adjust_point",
       "_type": "Int32",
-      "_value": "50"
+      "_value": "0"
     },
     {
       "_id": "arena_penalty_threshold",
@@ -461,6 +471,16 @@
       "_value": "15"
     },
     {
+      "_id": "arena_matching_phase_1_rank_range",
+      "_type": "Int32",
+      "_value": "1"
+    },
+    {
+      "_id": "arena_matching_phase_2_rank_range",
+      "_type": "Int32",
+      "_value": "1"
+    },
+    {
       "_id": "arena_matching_phase_3_rank_range",
       "_type": "Int32",
       "_value": "2"
@@ -479,6 +499,11 @@
       "_id": "arena_top_rank_name_text_id",
       "_type": "String",
       "_value": "Arena_Top_Rank_Name"
+    },
+    {
+      "_id": "band_rank_dummy_member_parameter",
+      "_type": "Int32",
+      "_value": "2500"
     }
   ]
 }
