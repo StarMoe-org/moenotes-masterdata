@@ -521,6 +521,10 @@
       "_cueSheetName": "A_Aoihitominonakani"
     },
     {
+      "_id": 1300000000099,
+      "_cueSheetName": "M_Kaisou"
+    },
+    {
       "_id": 1300000000102,
       "_cueSheetName": "Y_Shinzinrui"
     },
@@ -551,6 +555,10 @@
     {
       "_id": 1300000000076,
       "_cueSheetName": "Mi_Lower"
+    },
+    {
+      "_id": 1300000000077,
+      "_cueSheetName": "Mi_Dramaturgy"
     },
     {
       "_id": 1300000000082,
@@ -667,6 +675,10 @@
     {
       "_id": 1300000000117,
       "_cueSheetName": "Y_KeepOn"
+    },
+    {
+      "_id": 1300000000119,
+      "_cueSheetName": "Mi_HanshouhaHairi"
     },
     {
       "_id": 1400000000001,
@@ -909,6 +921,10 @@
       "_cueSheetName": "A_Aoihitominonakani_short"
     },
     {
+      "_id": 1400000000099,
+      "_cueSheetName": "M_Kaisou_short"
+    },
+    {
       "_id": 1400000000102,
       "_cueSheetName": "Y_Shinzinrui_short"
     },
@@ -939,6 +955,10 @@
     {
       "_id": 1400000000076,
       "_cueSheetName": "Mi_Lower_short"
+    },
+    {
+      "_id": 1400000000077,
+      "_cueSheetName": "Mi_Dramaturgy_short"
     },
     {
       "_id": 1400000000082,
@@ -1055,6 +1075,10 @@
     {
       "_id": 1400000000117,
       "_cueSheetName": "Y_KeepOn_short"
+    },
+    {
+      "_id": 1400000000119,
+      "_cueSheetName": "Mi_HanshouhaHairi_short"
     },
     {
       "_id": 2301001000001,
@@ -1631,6 +1655,14 @@
     {
       "_id": 3202001000082,
       "_cueSheetName": "VoiceGacha_01_00082"
+    },
+    {
+      "_id": 3202020000083,
+      "_cueSheetName": "VoiceGacha_20_00083"
+    },
+    {
+      "_id": 3202016000084,
+      "_cueSheetName": "VoiceGacha_16_00084"
     },
     {
       "_id": 2100000000001,

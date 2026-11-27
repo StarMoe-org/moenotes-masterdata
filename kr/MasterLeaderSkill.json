@@ -409,6 +409,18 @@
       "_skillIconID": 16
     },
     {
+      "_id": 69,
+      "_nameTextID": "Leader_Skill_Name_69",
+      "_descriptionTextFormatID": "Leader_Skill_Name_Description_69",
+      "_skillIconID": 16
+    },
+    {
+      "_id": 70,
+      "_nameTextID": "Leader_Skill_Name_70",
+      "_descriptionTextFormatID": "Leader_Skill_Name_Description_70",
+      "_skillIconID": 16
+    },
+    {
       "_id": 90001,
       "_nameTextID": "Leader_Skill_Name_90001",
       "_descriptionTextFormatID": "Leader_Skill_Name_Description_90001",
