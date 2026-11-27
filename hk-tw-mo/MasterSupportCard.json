@@ -1652,7 +1652,7 @@
       "_supportSkillId02": 72070,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
-      "_startAt": "2026-09-24 0:00:00"
+      "_startAt": "2026-10-31 15:00:00"
     },
     {
       "_id": 71,
@@ -2019,6 +2019,76 @@
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
       "_startAt": "2026-11-18 0:00:00"
+    },
+    {
+      "_id": 86,
+      "_assetID": 86,
+      "_nameTextID": "Snap_Name_Houka",
+      "_descriptionTextID": "SupportSubtitle_86",
+      "_diaryTextID": "SupportDiary_86",
+      "_diarySoundId": 1200000000009,
+      "_characterIDs": [
+        20
+      ],
+      "_rarity": 4,
+      "_cardType": 2,
+      "_performancePowerMax": 3100,
+      "_technicPowerMax": 3000,
+      "_visualPowerMax": 4100,
+      "_supportCardLevelGroup": 3,
+      "_supportCardRankGroup": 3,
+      "_supportSkillId01": 39,
+      "_supportSkillId02": 0,
+      "_gekisouSupportSkillId01": 54,
+      "_gekisouSupportSkillId02": 0,
+      "_startAt": "2026-11-29 15:00:00"
+    },
+    {
+      "_id": 87,
+      "_assetID": 87,
+      "_nameTextID": "Snap_Name_Natsume",
+      "_descriptionTextID": "SupportSubtitle_87",
+      "_diaryTextID": "SupportDiary_87",
+      "_diarySoundId": 1200000000009,
+      "_characterIDs": [
+        17
+      ],
+      "_rarity": 4,
+      "_cardType": 2,
+      "_performancePowerMax": 3500,
+      "_technicPowerMax": 3400,
+      "_visualPowerMax": 3300,
+      "_supportCardLevelGroup": 3,
+      "_supportCardRankGroup": 3,
+      "_supportSkillId01": 14,
+      "_supportSkillId02": 0,
+      "_gekisouSupportSkillId01": 14,
+      "_gekisouSupportSkillId02": 0,
+      "_startAt": "2026-11-29 15:00:00"
+    },
+    {
+      "_id": 88,
+      "_assetID": 88,
+      "_nameTextID": "Snap_Name_Nagi_Mahoro",
+      "_descriptionTextID": "SupportSubtitle_88",
+      "_diaryTextID": "SupportDiary_88",
+      "_diarySoundId": 1200000000008,
+      "_characterIDs": [
+        18,
+        19
+      ],
+      "_rarity": 3,
+      "_cardType": 2,
+      "_performancePowerMax": 2000,
+      "_technicPowerMax": 1500,
+      "_visualPowerMax": 1600,
+      "_supportCardLevelGroup": 2,
+      "_supportCardRankGroup": 2,
+      "_supportSkillId01": 9,
+      "_supportSkillId02": 0,
+      "_gekisouSupportSkillId01": 9,
+      "_gekisouSupportSkillId02": 0,
+      "_startAt": "2026-11-29 15:00:00"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "_cardAssetName": "BiliUI/BiliChatIcon/chat_icon_worldchat",
       "_acceptText": false,
       "_acceptStamp": true,
-      "_acceptEntertain": true
+      "_acceptEntertain": true,
+      "_acceptGachaResult": "TRUE"
     }
   ]
 }

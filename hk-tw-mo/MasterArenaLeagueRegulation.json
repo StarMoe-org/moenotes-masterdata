@@ -1699,6 +1699,1556 @@
       "_gekisouMission3": 2,
       "_startAt": "2026/11/28 4:00:00",
       "_endAt": "2026/11/29 3:59:59"
+    },
+    {
+      "_id": 171,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/11/30 3:59:59"
+    },
+    {
+      "_id": 172,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/11/30 4:00:00",
+      "_endAt": "2026/12/01 3:59:59"
+    },
+    {
+      "_id": 173,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/01 4:00:00",
+      "_endAt": "2026/12/02 3:59:59"
+    },
+    {
+      "_id": 174,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/02 4:00:00",
+      "_endAt": "2026/12/03 3:59:59"
+    },
+    {
+      "_id": 175,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/03 4:00:00",
+      "_endAt": "2026/12/04 3:59:59"
+    },
+    {
+      "_id": 176,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/04 4:00:00",
+      "_endAt": "2026/12/05 3:59:59"
+    },
+    {
+      "_id": 177,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/05 4:00:00",
+      "_endAt": "2026/12/06 3:59:59"
+    },
+    {
+      "_id": 178,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/06 4:00:00",
+      "_endAt": "2026/12/07 3:59:59"
+    },
+    {
+      "_id": 179,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/07 4:00:00",
+      "_endAt": "2026/12/08 3:59:59"
+    },
+    {
+      "_id": 180,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/08 4:00:00",
+      "_endAt": "2026/12/09 3:59:59"
+    },
+    {
+      "_id": 181,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/09 4:00:00",
+      "_endAt": "2026/12/10 3:59:59"
+    },
+    {
+      "_id": 182,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/10 4:00:00",
+      "_endAt": "2026/12/11 3:59:59"
+    },
+    {
+      "_id": 183,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/11 4:00:00",
+      "_endAt": "2026/12/12 3:59:59"
+    },
+    {
+      "_id": 184,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/12 4:00:00",
+      "_endAt": "2026/12/13 3:59:59"
+    },
+    {
+      "_id": 185,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/13 4:00:00",
+      "_endAt": "2026/12/14 3:59:59"
+    },
+    {
+      "_id": 186,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/14 4:00:00",
+      "_endAt": "2026/12/15 3:59:59"
+    },
+    {
+      "_id": 187,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/15 4:00:00",
+      "_endAt": "2026/12/16 3:59:59"
+    },
+    {
+      "_id": 188,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/16 4:00:00",
+      "_endAt": "2026/12/17 3:59:59"
+    },
+    {
+      "_id": 189,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/17 4:00:00",
+      "_endAt": "2026/12/18 3:59:59"
+    },
+    {
+      "_id": 190,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/18 4:00:00",
+      "_endAt": "2026/12/19 3:59:59"
+    },
+    {
+      "_id": 191,
+      "_leagueId": 1,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/19 4:00:00",
+      "_endAt": "2026/12/19 14:59:59"
+    },
+    {
+      "_id": 192,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/19 15:00:00",
+      "_endAt": "2026/12/20 3:59:59"
+    },
+    {
+      "_id": 193,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/20 4:00:00",
+      "_endAt": "2026/12/21 3:59:59"
+    },
+    {
+      "_id": 194,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/21 4:00:00",
+      "_endAt": "2026/12/22 3:59:59"
+    },
+    {
+      "_id": 195,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/22 4:00:00",
+      "_endAt": "2026/12/23 3:59:59"
+    },
+    {
+      "_id": 196,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/23 4:00:00",
+      "_endAt": "2026/12/24 3:59:59"
+    },
+    {
+      "_id": 197,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/24 4:00:00",
+      "_endAt": "2026/12/25 3:59:59"
+    },
+    {
+      "_id": 198,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/25 4:00:00",
+      "_endAt": "2026/12/26 3:59:59"
+    },
+    {
+      "_id": 199,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/26 4:00:00",
+      "_endAt": "2026/12/27 3:59:59"
+    },
+    {
+      "_id": 200,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/27 4:00:00",
+      "_endAt": "2026/12/28 3:59:59"
+    },
+    {
+      "_id": 201,
+      "_leagueId": 1,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/28 4:00:00",
+      "_endAt": "2026/12/29 3:59:59"
+    },
+    {
+      "_id": 202,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/11/30 3:59:59"
+    },
+    {
+      "_id": 203,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/11/30 4:00:00",
+      "_endAt": "2026/12/01 3:59:59"
+    },
+    {
+      "_id": 204,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/01 4:00:00",
+      "_endAt": "2026/12/02 3:59:59"
+    },
+    {
+      "_id": 205,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/02 4:00:00",
+      "_endAt": "2026/12/03 3:59:59"
+    },
+    {
+      "_id": 206,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/03 4:00:00",
+      "_endAt": "2026/12/04 3:59:59"
+    },
+    {
+      "_id": 207,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/04 4:00:00",
+      "_endAt": "2026/12/05 3:59:59"
+    },
+    {
+      "_id": 208,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/05 4:00:00",
+      "_endAt": "2026/12/06 3:59:59"
+    },
+    {
+      "_id": 209,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/06 4:00:00",
+      "_endAt": "2026/12/07 3:59:59"
+    },
+    {
+      "_id": 210,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/07 4:00:00",
+      "_endAt": "2026/12/08 3:59:59"
+    },
+    {
+      "_id": 211,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/08 4:00:00",
+      "_endAt": "2026/12/09 3:59:59"
+    },
+    {
+      "_id": 212,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/09 4:00:00",
+      "_endAt": "2026/12/10 3:59:59"
+    },
+    {
+      "_id": 213,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/10 4:00:00",
+      "_endAt": "2026/12/11 3:59:59"
+    },
+    {
+      "_id": 214,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/11 4:00:00",
+      "_endAt": "2026/12/12 3:59:59"
+    },
+    {
+      "_id": 215,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/12 4:00:00",
+      "_endAt": "2026/12/13 3:59:59"
+    },
+    {
+      "_id": 216,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/13 4:00:00",
+      "_endAt": "2026/12/14 3:59:59"
+    },
+    {
+      "_id": 217,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/14 4:00:00",
+      "_endAt": "2026/12/15 3:59:59"
+    },
+    {
+      "_id": 218,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/15 4:00:00",
+      "_endAt": "2026/12/16 3:59:59"
+    },
+    {
+      "_id": 219,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/16 4:00:00",
+      "_endAt": "2026/12/17 3:59:59"
+    },
+    {
+      "_id": 220,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/17 4:00:00",
+      "_endAt": "2026/12/18 3:59:59"
+    },
+    {
+      "_id": 221,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/18 4:00:00",
+      "_endAt": "2026/12/19 3:59:59"
+    },
+    {
+      "_id": 222,
+      "_leagueId": 2,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/19 4:00:00",
+      "_endAt": "2026/12/19 14:59:59"
+    },
+    {
+      "_id": 223,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/19 15:00:00",
+      "_endAt": "2026/12/20 3:59:59"
+    },
+    {
+      "_id": 224,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/20 4:00:00",
+      "_endAt": "2026/12/21 3:59:59"
+    },
+    {
+      "_id": 225,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/21 4:00:00",
+      "_endAt": "2026/12/22 3:59:59"
+    },
+    {
+      "_id": 226,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/22 4:00:00",
+      "_endAt": "2026/12/23 3:59:59"
+    },
+    {
+      "_id": 227,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/23 4:00:00",
+      "_endAt": "2026/12/24 3:59:59"
+    },
+    {
+      "_id": 228,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/24 4:00:00",
+      "_endAt": "2026/12/25 3:59:59"
+    },
+    {
+      "_id": 229,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/25 4:00:00",
+      "_endAt": "2026/12/26 3:59:59"
+    },
+    {
+      "_id": 230,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/26 4:00:00",
+      "_endAt": "2026/12/27 3:59:59"
+    },
+    {
+      "_id": 231,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/27 4:00:00",
+      "_endAt": "2026/12/28 3:59:59"
+    },
+    {
+      "_id": 232,
+      "_leagueId": 2,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/28 4:00:00",
+      "_endAt": "2026/12/29 3:59:59"
+    },
+    {
+      "_id": 233,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/11/30 3:59:59"
+    },
+    {
+      "_id": 234,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/11/30 4:00:00",
+      "_endAt": "2026/12/01 3:59:59"
+    },
+    {
+      "_id": 235,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/01 4:00:00",
+      "_endAt": "2026/12/02 3:59:59"
+    },
+    {
+      "_id": 236,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/02 4:00:00",
+      "_endAt": "2026/12/03 3:59:59"
+    },
+    {
+      "_id": 237,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/03 4:00:00",
+      "_endAt": "2026/12/04 3:59:59"
+    },
+    {
+      "_id": 238,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/04 4:00:00",
+      "_endAt": "2026/12/05 3:59:59"
+    },
+    {
+      "_id": 239,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/05 4:00:00",
+      "_endAt": "2026/12/06 3:59:59"
+    },
+    {
+      "_id": 240,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/06 4:00:00",
+      "_endAt": "2026/12/07 3:59:59"
+    },
+    {
+      "_id": 241,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/07 4:00:00",
+      "_endAt": "2026/12/08 3:59:59"
+    },
+    {
+      "_id": 242,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/08 4:00:00",
+      "_endAt": "2026/12/09 3:59:59"
+    },
+    {
+      "_id": 243,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/09 4:00:00",
+      "_endAt": "2026/12/10 3:59:59"
+    },
+    {
+      "_id": 244,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/10 4:00:00",
+      "_endAt": "2026/12/11 3:59:59"
+    },
+    {
+      "_id": 245,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/11 4:00:00",
+      "_endAt": "2026/12/12 3:59:59"
+    },
+    {
+      "_id": 246,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/12 4:00:00",
+      "_endAt": "2026/12/13 3:59:59"
+    },
+    {
+      "_id": 247,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/13 4:00:00",
+      "_endAt": "2026/12/14 3:59:59"
+    },
+    {
+      "_id": 248,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/14 4:00:00",
+      "_endAt": "2026/12/15 3:59:59"
+    },
+    {
+      "_id": 249,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/15 4:00:00",
+      "_endAt": "2026/12/16 3:59:59"
+    },
+    {
+      "_id": 250,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/16 4:00:00",
+      "_endAt": "2026/12/17 3:59:59"
+    },
+    {
+      "_id": 251,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/17 4:00:00",
+      "_endAt": "2026/12/18 3:59:59"
+    },
+    {
+      "_id": 252,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/18 4:00:00",
+      "_endAt": "2026/12/19 3:59:59"
+    },
+    {
+      "_id": 253,
+      "_leagueId": 3,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/19 4:00:00",
+      "_endAt": "2026/12/19 14:59:59"
+    },
+    {
+      "_id": 254,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/19 15:00:00",
+      "_endAt": "2026/12/20 3:59:59"
+    },
+    {
+      "_id": 255,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/20 4:00:00",
+      "_endAt": "2026/12/21 3:59:59"
+    },
+    {
+      "_id": 256,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/21 4:00:00",
+      "_endAt": "2026/12/22 3:59:59"
+    },
+    {
+      "_id": 257,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/22 4:00:00",
+      "_endAt": "2026/12/23 3:59:59"
+    },
+    {
+      "_id": 258,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/23 4:00:00",
+      "_endAt": "2026/12/24 3:59:59"
+    },
+    {
+      "_id": 259,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/24 4:00:00",
+      "_endAt": "2026/12/25 3:59:59"
+    },
+    {
+      "_id": 260,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/25 4:00:00",
+      "_endAt": "2026/12/26 3:59:59"
+    },
+    {
+      "_id": 261,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/26 4:00:00",
+      "_endAt": "2026/12/27 3:59:59"
+    },
+    {
+      "_id": 262,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/27 4:00:00",
+      "_endAt": "2026/12/28 3:59:59"
+    },
+    {
+      "_id": 263,
+      "_leagueId": 3,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/28 4:00:00",
+      "_endAt": "2026/12/29 3:59:59"
+    },
+    {
+      "_id": 264,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/11/30 3:59:59"
+    },
+    {
+      "_id": 265,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/11/30 4:00:00",
+      "_endAt": "2026/12/01 3:59:59"
+    },
+    {
+      "_id": 266,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/01 4:00:00",
+      "_endAt": "2026/12/02 3:59:59"
+    },
+    {
+      "_id": 267,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/02 4:00:00",
+      "_endAt": "2026/12/03 3:59:59"
+    },
+    {
+      "_id": 268,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/03 4:00:00",
+      "_endAt": "2026/12/04 3:59:59"
+    },
+    {
+      "_id": 269,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/04 4:00:00",
+      "_endAt": "2026/12/05 3:59:59"
+    },
+    {
+      "_id": 270,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/05 4:00:00",
+      "_endAt": "2026/12/06 3:59:59"
+    },
+    {
+      "_id": 271,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/06 4:00:00",
+      "_endAt": "2026/12/07 3:59:59"
+    },
+    {
+      "_id": 272,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/07 4:00:00",
+      "_endAt": "2026/12/08 3:59:59"
+    },
+    {
+      "_id": 273,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/08 4:00:00",
+      "_endAt": "2026/12/09 3:59:59"
+    },
+    {
+      "_id": 274,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/09 4:00:00",
+      "_endAt": "2026/12/10 3:59:59"
+    },
+    {
+      "_id": 275,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/10 4:00:00",
+      "_endAt": "2026/12/11 3:59:59"
+    },
+    {
+      "_id": 276,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/11 4:00:00",
+      "_endAt": "2026/12/12 3:59:59"
+    },
+    {
+      "_id": 277,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/12 4:00:00",
+      "_endAt": "2026/12/13 3:59:59"
+    },
+    {
+      "_id": 278,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/13 4:00:00",
+      "_endAt": "2026/12/14 3:59:59"
+    },
+    {
+      "_id": 279,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/14 4:00:00",
+      "_endAt": "2026/12/15 3:59:59"
+    },
+    {
+      "_id": 280,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/15 4:00:00",
+      "_endAt": "2026/12/16 3:59:59"
+    },
+    {
+      "_id": 281,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/16 4:00:00",
+      "_endAt": "2026/12/17 3:59:59"
+    },
+    {
+      "_id": 282,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/17 4:00:00",
+      "_endAt": "2026/12/18 3:59:59"
+    },
+    {
+      "_id": 283,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/18 4:00:00",
+      "_endAt": "2026/12/19 3:59:59"
+    },
+    {
+      "_id": 284,
+      "_leagueId": 4,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/19 4:00:00",
+      "_endAt": "2026/12/19 14:59:59"
+    },
+    {
+      "_id": 285,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/19 15:00:00",
+      "_endAt": "2026/12/20 3:59:59"
+    },
+    {
+      "_id": 286,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/20 4:00:00",
+      "_endAt": "2026/12/21 3:59:59"
+    },
+    {
+      "_id": 287,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/21 4:00:00",
+      "_endAt": "2026/12/22 3:59:59"
+    },
+    {
+      "_id": 288,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/22 4:00:00",
+      "_endAt": "2026/12/23 3:59:59"
+    },
+    {
+      "_id": 289,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/23 4:00:00",
+      "_endAt": "2026/12/24 3:59:59"
+    },
+    {
+      "_id": 290,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/24 4:00:00",
+      "_endAt": "2026/12/25 3:59:59"
+    },
+    {
+      "_id": 291,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/25 4:00:00",
+      "_endAt": "2026/12/26 3:59:59"
+    },
+    {
+      "_id": 292,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/26 4:00:00",
+      "_endAt": "2026/12/27 3:59:59"
+    },
+    {
+      "_id": 293,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/27 4:00:00",
+      "_endAt": "2026/12/28 3:59:59"
+    },
+    {
+      "_id": 294,
+      "_leagueId": 4,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/28 4:00:00",
+      "_endAt": "2026/12/29 3:59:59"
+    },
+    {
+      "_id": 295,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/11/30 3:59:59"
+    },
+    {
+      "_id": 296,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/11/30 4:00:00",
+      "_endAt": "2026/12/01 3:59:59"
+    },
+    {
+      "_id": 297,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/01 4:00:00",
+      "_endAt": "2026/12/02 3:59:59"
+    },
+    {
+      "_id": 298,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/02 4:00:00",
+      "_endAt": "2026/12/03 3:59:59"
+    },
+    {
+      "_id": 299,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/03 4:00:00",
+      "_endAt": "2026/12/04 3:59:59"
+    },
+    {
+      "_id": 300,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/04 4:00:00",
+      "_endAt": "2026/12/05 3:59:59"
+    },
+    {
+      "_id": 301,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/05 4:00:00",
+      "_endAt": "2026/12/06 3:59:59"
+    },
+    {
+      "_id": 302,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/06 4:00:00",
+      "_endAt": "2026/12/07 3:59:59"
+    },
+    {
+      "_id": 303,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/07 4:00:00",
+      "_endAt": "2026/12/08 3:59:59"
+    },
+    {
+      "_id": 304,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/08 4:00:00",
+      "_endAt": "2026/12/09 3:59:59"
+    },
+    {
+      "_id": 305,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/09 4:00:00",
+      "_endAt": "2026/12/10 3:59:59"
+    },
+    {
+      "_id": 306,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/10 4:00:00",
+      "_endAt": "2026/12/11 3:59:59"
+    },
+    {
+      "_id": 307,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/11 4:00:00",
+      "_endAt": "2026/12/12 3:59:59"
+    },
+    {
+      "_id": 308,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/12 4:00:00",
+      "_endAt": "2026/12/13 3:59:59"
+    },
+    {
+      "_id": 309,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/13 4:00:00",
+      "_endAt": "2026/12/14 3:59:59"
+    },
+    {
+      "_id": 310,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/14 4:00:00",
+      "_endAt": "2026/12/15 3:59:59"
+    },
+    {
+      "_id": 311,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/15 4:00:00",
+      "_endAt": "2026/12/16 3:59:59"
+    },
+    {
+      "_id": 312,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/16 4:00:00",
+      "_endAt": "2026/12/17 3:59:59"
+    },
+    {
+      "_id": 313,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/17 4:00:00",
+      "_endAt": "2026/12/18 3:59:59"
+    },
+    {
+      "_id": 314,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/18 4:00:00",
+      "_endAt": "2026/12/19 3:59:59"
+    },
+    {
+      "_id": 315,
+      "_leagueId": 5,
+      "_liveMusicType": 2,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/19 4:00:00",
+      "_endAt": "2026/12/19 14:59:59"
+    },
+    {
+      "_id": 316,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/19 15:00:00",
+      "_endAt": "2026/12/20 3:59:59"
+    },
+    {
+      "_id": 317,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/20 4:00:00",
+      "_endAt": "2026/12/21 3:59:59"
+    },
+    {
+      "_id": 318,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/21 4:00:00",
+      "_endAt": "2026/12/22 3:59:59"
+    },
+    {
+      "_id": 319,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/22 4:00:00",
+      "_endAt": "2026/12/23 3:59:59"
+    },
+    {
+      "_id": 320,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/23 4:00:00",
+      "_endAt": "2026/12/24 3:59:59"
+    },
+    {
+      "_id": 321,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/24 4:00:00",
+      "_endAt": "2026/12/25 3:59:59"
+    },
+    {
+      "_id": 322,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/25 4:00:00",
+      "_endAt": "2026/12/26 3:59:59"
+    },
+    {
+      "_id": 323,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_startAt": "2026/12/26 4:00:00",
+      "_endAt": "2026/12/27 3:59:59"
+    },
+    {
+      "_id": 324,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 3,
+      "_gekisouMission2": 3,
+      "_gekisouMission3": 3,
+      "_startAt": "2026/12/27 4:00:00",
+      "_endAt": "2026/12/28 3:59:59"
+    },
+    {
+      "_id": 325,
+      "_leagueId": 5,
+      "_liveMusicType": 3,
+      "_gekisouMission1": 1,
+      "_gekisouMission2": 1,
+      "_gekisouMission3": 1,
+      "_startAt": "2026/12/28 4:00:00",
+      "_endAt": "2026/12/29 3:59:59"
     }
   ]
 }

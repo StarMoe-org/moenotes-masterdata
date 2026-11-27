@@ -707,7 +707,7 @@
       "_orderNum": 101,
       "_displayTargetIds": [],
       "_startAt": "2026/02/01 0:00:00",
-      "_endAt": ""
+      "_endAt": "2026/11/27 17:00:00"
     },
     {
       "_id": 43,
@@ -722,7 +722,7 @@
       "_orderNum": 102,
       "_displayTargetIds": [],
       "_startAt": "2026/02/01 0:00:00",
-      "_endAt": ""
+      "_endAt": "2026/11/27 17:00:00"
     },
     {
       "_id": 45,
@@ -737,7 +737,7 @@
       "_orderNum": 104,
       "_displayTargetIds": [],
       "_startAt": "2026/02/01 0:00:00",
-      "_endAt": ""
+      "_endAt": "2026/12/08 14:59:59"
     },
     {
       "_id": 46,
@@ -752,7 +752,7 @@
       "_orderNum": 105,
       "_displayTargetIds": [],
       "_startAt": "2026/02/01 0:00:00",
-      "_endAt": ""
+      "_endAt": "2026/11/28 14:59:59"
     },
     {
       "_id": 47,
@@ -1434,6 +1434,21 @@
       "_endAt": "2026/11/27 23:59:59"
     },
     {
+      "_id": 3000004,
+      "_nameTextId": "Item_Name_3000004",
+      "_inventoryDisplayGroup": 4,
+      "_type": 11,
+      "_imagePath": "Item/event/item_icon_event_badge_002",
+      "_phoneticNameTextId": "Item_Phonetic_Name_3000004",
+      "_descriptionTextId": "Item_Description_3000004",
+      "_value": 1,
+      "_max": 99999999,
+      "_orderNum": 3000004,
+      "_displayTargetIds": [],
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/12/19 14:59:59"
+    },
+    {
       "_id": 2000001,
       "_nameTextId": "Gacha_Ticket_Name_2000001",
       "_inventoryDisplayGroup": 1,
@@ -1597,6 +1612,36 @@
       "_displayTargetIds": [],
       "_startAt": "",
       "_endAt": "2026/12/28 14:59:59"
+    },
+    {
+      "_id": 2000012,
+      "_nameTextId": "Gacha_Ticket_Name_2000012",
+      "_inventoryDisplayGroup": 1,
+      "_type": 2,
+      "_imagePath": "Item/ticket/item_icon_ticket_gacha_2000012",
+      "_phoneticNameTextId": "Gacha_Ticket_Phonetic_Name_2000012",
+      "_descriptionTextId": "Gacha_Ticket_Description_2000012",
+      "_value": 1,
+      "_max": 99999999,
+      "_orderNum": 507,
+      "_displayTargetIds": [],
+      "_startAt": "",
+      "_endAt": "2027/01/29 14:59:59"
+    },
+    {
+      "_id": 2000013,
+      "_nameTextId": "Gacha_Ticket_Name_2000013",
+      "_inventoryDisplayGroup": 1,
+      "_type": 2,
+      "_imagePath": "Item/ticket/item_icon_ticket_gacha_2000013",
+      "_phoneticNameTextId": "Gacha_Ticket_Phonetic_Name_2000013",
+      "_descriptionTextId": "Gacha_Ticket_Description_2000013",
+      "_value": 1,
+      "_max": 99999999,
+      "_orderNum": 508,
+      "_displayTargetIds": [],
+      "_startAt": "",
+      "_endAt": "2027/01/29 14:59:59"
     },
     {
       "_id": 10000001,
@@ -2824,6 +2869,51 @@
       "_value": 1,
       "_max": 99999999,
       "_orderNum": 10000082,
+      "_displayTargetIds": [],
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000083,
+      "_nameTextId": "Item_Name_10000083",
+      "_inventoryDisplayGroup": 3,
+      "_type": 9,
+      "_imagePath": "Item/piece/item_icon_piece_10000083",
+      "_phoneticNameTextId": "Item_Phonetic_Name_10000083",
+      "_descriptionTextId": "Item_Description_10000083",
+      "_value": 1,
+      "_max": 99999999,
+      "_orderNum": 10000083,
+      "_displayTargetIds": [],
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000084,
+      "_nameTextId": "Item_Name_10000084",
+      "_inventoryDisplayGroup": 3,
+      "_type": 9,
+      "_imagePath": "Item/piece/item_icon_piece_10000084",
+      "_phoneticNameTextId": "Item_Phonetic_Name_10000084",
+      "_descriptionTextId": "Item_Description_10000084",
+      "_value": 1,
+      "_max": 99999999,
+      "_orderNum": 10000084,
+      "_displayTargetIds": [],
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000085,
+      "_nameTextId": "Item_Name_10000085",
+      "_inventoryDisplayGroup": 3,
+      "_type": 9,
+      "_imagePath": "Item/piece/item_icon_piece_10000085",
+      "_phoneticNameTextId": "Item_Phonetic_Name_10000085",
+      "_descriptionTextId": "Item_Description_10000085",
+      "_value": 1,
+      "_max": 99999999,
+      "_orderNum": 10000085,
       "_displayTargetIds": [],
       "_startAt": "",
       "_endAt": ""

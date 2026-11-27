@@ -2,15 +2,15 @@
   "schema_version": 1,
   "regions": {
     "hk-tw-mo": {
-      "version": "d7fe53227ffb35badd4e1e7f29e1f789",
-      "resource_version": "1.1.0.600.fba90546",
-      "verified_at": "2026-11-20T10:51:49.026835+00:00",
-      "table_count": 252,
-      "record_count": 51538,
-      "manifest_sha256": "03202e1f00baf7b13ecc5db2224c058c1c9a816760405e8a9acc930da04f6725",
+      "version": "83001eae44e6cca2dbfa22a5d7eb5ad3",
+      "resource_version": "1.2.0.100.b79e3879",
+      "verified_at": "2026-11-27T11:17:15.546622+00:00",
+      "table_count": 253,
+      "record_count": 52752,
+      "manifest_sha256": "a200d12b0e74a2aa9ab65c57a75031e692532c517754174dadcc5d94181aad3d",
       "snapshot_path": "hk-tw-mo",
       "data_path": "hk-tw-mo",
-      "client_version": "1.1.0",
+      "client_version": "1.2.0",
       "server": {
         "ageIconSpriteName": "taiwan_game_rating",
         "apiServerRoot": "https://l12-prod-hk-all-gs-sirius.gamerfusiontech.com|https://l14-prod-hk-all-gs-sirius.gamerfusiontech.com",

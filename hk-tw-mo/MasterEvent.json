@@ -155,6 +155,32 @@
       "_bannerAsset": "06/Banner/event_banner_00006",
       "_backgroundVideoAsset": "",
       "_carouselHelpId": 140006
+    },
+    {
+      "_id": 7,
+      "_nameTextId": "Event_Name_0007",
+      "_startAt": "2026/11/29 15:00:00",
+      "_endAt": "2026/12/08 14:59:59",
+      "_displayEndAt": "2026/12/12 14:59:59",
+      "_eventType": 1,
+      "_storyChapterId": 11,
+      "_eventItemId": 3000004,
+      "_isRankingDisabled": true,
+      "_isMusicRankingDisabled": false,
+      "_isTotalMusicRankingDisabled": false,
+      "_liveEventRewardGroup": 9,
+      "_liveEventPointGroup": 1,
+      "_challengeLiveEventRewardGroup": 9,
+      "_challengeLiveEventPointGroup": 2,
+      "_gekisouLiveRankingEventPointGroup": 0,
+      "_gekisouLiveRankingEventRewardGroup": 0,
+      "_musicId": 100119,
+      "_imageAsset": "",
+      "_logoAsset": "07/Logo/event_logo_01_0007",
+      "_backgroundAsset": "07/Top/event_top_01_0007",
+      "_bannerAsset": "07/Banner/event_banner_00007",
+      "_backgroundVideoAsset": "",
+      "_carouselHelpId": 140007
     }
   ]
 }

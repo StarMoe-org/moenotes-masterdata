@@ -227,6 +227,42 @@
       "_rankingRewardGroup": 100603,
       "_stratAt": "",
       "_endAt": ""
+    },
+    {
+      "_id": 20,
+      "_eventId": 7,
+      "_liveMusicId": 100119,
+      "_musicType": 2,
+      "_gekisouMission1": 0,
+      "_gekisouMission2": 0,
+      "_gekisouMission3": 0,
+      "_rankingRewardGroup": 100701,
+      "_stratAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 21,
+      "_eventId": 7,
+      "_liveMusicId": 100071,
+      "_musicType": 2,
+      "_gekisouMission1": 0,
+      "_gekisouMission2": 0,
+      "_gekisouMission3": 0,
+      "_rankingRewardGroup": 100702,
+      "_stratAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 22,
+      "_eventId": 7,
+      "_liveMusicId": 100072,
+      "_musicType": 2,
+      "_gekisouMission1": 0,
+      "_gekisouMission2": 0,
+      "_gekisouMission3": 0,
+      "_rankingRewardGroup": 100703,
+      "_stratAt": "",
+      "_endAt": ""
     }
   ]
 }

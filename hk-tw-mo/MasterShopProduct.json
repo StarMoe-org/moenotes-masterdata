@@ -897,6 +897,94 @@
       "_isBonus": false
     },
     {
+      "_id": 1000000217,
+      "_shopId": 1000000153,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 120,
+      "_isBonus": false
+    },
+    {
+      "_id": 1000000218,
+      "_shopId": 1000000153,
+      "_resourceType": 17,
+      "_resourceId": 288,
+      "_resourceCount": 1,
+      "_isBonus": true
+    },
+    {
+      "_id": 1000000219,
+      "_shopId": 1000000153,
+      "_resourceType": 17,
+      "_resourceId": 289,
+      "_resourceCount": 1,
+      "_isBonus": true
+    },
+    {
+      "_id": 1000000220,
+      "_shopId": 1000000154,
+      "_resourceType": 1,
+      "_resourceId": 2000001,
+      "_resourceCount": 20,
+      "_isBonus": false
+    },
+    {
+      "_id": 1000000221,
+      "_shopId": 1000000154,
+      "_resourceType": 1,
+      "_resourceId": 23,
+      "_resourceCount": 120,
+      "_isBonus": false
+    },
+    {
+      "_id": 1000000222,
+      "_shopId": 1000000154,
+      "_resourceType": 1,
+      "_resourceId": 27,
+      "_resourceCount": 240,
+      "_isBonus": false
+    },
+    {
+      "_id": 1000000223,
+      "_shopId": 1000000156,
+      "_resourceType": 10,
+      "_resourceId": 12,
+      "_resourceCount": 1,
+      "_isBonus": false
+    },
+    {
+      "_id": 1000000224,
+      "_shopId": 1000000156,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 320,
+      "_isBonus": false
+    },
+    {
+      "_id": 1000000225,
+      "_shopId": 1000000157,
+      "_resourceType": 10,
+      "_resourceId": 13,
+      "_resourceCount": 1,
+      "_isBonus": false
+    },
+    {
+      "_id": 1000000226,
+      "_shopId": 1000000157,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 960,
+      "_isBonus": false
+    },
+    {
+      "_id": 1000000227,
+      "_shopId": 1000000158,
+      "_resourceType": 1,
+      "_resourceId": 2000001,
+      "_resourceCount": 10,
+      "_isBonus": false
+    },
+    {
       "_id": 1100000001,
       "_shopId": 1100000001,
       "_resourceType": 1,
