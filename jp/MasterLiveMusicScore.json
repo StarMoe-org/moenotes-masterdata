@@ -1793,6 +1793,34 @@
       "_fullComboCount": 772
     },
     {
+      "_id": 10007700,
+      "_musicScoreTextFileName": "0077/0077_00",
+      "_musicScoreLevel": 8,
+      "_musicScoreDisplayLevel": 8.0,
+      "_fullComboCount": 280
+    },
+    {
+      "_id": 10007701,
+      "_musicScoreTextFileName": "0077/0077_01",
+      "_musicScoreLevel": 13,
+      "_musicScoreDisplayLevel": 13.0,
+      "_fullComboCount": 475
+    },
+    {
+      "_id": 10007702,
+      "_musicScoreTextFileName": "0077/0077_02",
+      "_musicScoreLevel": 18,
+      "_musicScoreDisplayLevel": 18.0,
+      "_fullComboCount": 768
+    },
+    {
+      "_id": 10007703,
+      "_musicScoreTextFileName": "0077/0077_03",
+      "_musicScoreLevel": 26,
+      "_musicScoreDisplayLevel": 26.0,
+      "_fullComboCount": 864
+    },
+    {
       "_id": 10008000,
       "_musicScoreTextFileName": "0080/0080_00",
       "_musicScoreLevel": 10,
@@ -2239,6 +2267,34 @@
       "_musicScoreLevel": 24,
       "_musicScoreDisplayLevel": 24.0,
       "_fullComboCount": 767
+    },
+    {
+      "_id": 10009900,
+      "_musicScoreTextFileName": "0099/0099_00",
+      "_musicScoreLevel": 8,
+      "_musicScoreDisplayLevel": 8.0,
+      "_fullComboCount": 411
+    },
+    {
+      "_id": 10009901,
+      "_musicScoreTextFileName": "0099/0099_01",
+      "_musicScoreLevel": 13,
+      "_musicScoreDisplayLevel": 13.0,
+      "_fullComboCount": 489
+    },
+    {
+      "_id": 10009902,
+      "_musicScoreTextFileName": "0099/0099_02",
+      "_musicScoreLevel": 20,
+      "_musicScoreDisplayLevel": 20.0,
+      "_fullComboCount": 823
+    },
+    {
+      "_id": 10009903,
+      "_musicScoreTextFileName": "0099/0099_03",
+      "_musicScoreLevel": 25,
+      "_musicScoreDisplayLevel": 25.4,
+      "_fullComboCount": 991
     },
     {
       "_id": 10010200,
@@ -2715,6 +2771,34 @@
       "_musicScoreLevel": 24,
       "_musicScoreDisplayLevel": 24.0,
       "_fullComboCount": 675
+    },
+    {
+      "_id": 10011900,
+      "_musicScoreTextFileName": "0119/0119_00",
+      "_musicScoreLevel": 9,
+      "_musicScoreDisplayLevel": 9.0,
+      "_fullComboCount": 245
+    },
+    {
+      "_id": 10011901,
+      "_musicScoreTextFileName": "0119/0119_01",
+      "_musicScoreLevel": 16,
+      "_musicScoreDisplayLevel": 16.0,
+      "_fullComboCount": 522
+    },
+    {
+      "_id": 10011902,
+      "_musicScoreTextFileName": "0119/0119_02",
+      "_musicScoreLevel": 23,
+      "_musicScoreDisplayLevel": 23.0,
+      "_fullComboCount": 813
+    },
+    {
+      "_id": 10011903,
+      "_musicScoreTextFileName": "0119/0119_03",
+      "_musicScoreLevel": 28,
+      "_musicScoreDisplayLevel": 28.0,
+      "_fullComboCount": 904
     }
   ]
 }

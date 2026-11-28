@@ -65,7 +65,7 @@
     },
     {
       "_id": 8,
-      "_imageAsset": "Story/Banner/Chapter/ui_banner_chapter_6",
+      "_imageAsset": "Image/Event/01/Banner/event_banner_00001",
       "_displayType": 1,
       "_contentId": 1,
       "_displayOrder": 973906891,
@@ -110,7 +110,7 @@
     },
     {
       "_id": 13,
-      "_imageAsset": "Story/Banner/Chapter/ui_banner_chapter_7",
+      "_imageAsset": "Image/Event/02/Banner/event_banner_00002",
       "_displayType": 1,
       "_contentId": 2,
       "_displayOrder": 973898994,
@@ -137,7 +137,7 @@
     },
     {
       "_id": 16,
-      "_imageAsset": "Story/Banner/Chapter/ui_banner_chapter_8",
+      "_imageAsset": "Image/Event/03/Banner/event_banner_00003",
       "_displayType": 1,
       "_contentId": 3,
       "_displayOrder": 973898094,
@@ -272,7 +272,7 @@
     },
     {
       "_id": 31,
-      "_imageAsset": "Story/Banner/Chapter/ui_banner_chapter_9",
+      "_imageAsset": "Image/Event/05/Banner/event_banner_00005",
       "_displayType": 1,
       "_contentId": 5,
       "_displayOrder": 973889094,
@@ -299,7 +299,7 @@
     },
     {
       "_id": 34,
-      "_imageAsset": "Story/Banner/Chapter/ui_banner_chapter_10",
+      "_imageAsset": "Image/Event/06/Banner/event_banner_00006",
       "_displayType": 1,
       "_contentId": 6,
       "_displayOrder": 973888094,
@@ -322,7 +322,7 @@
       "_contentId": 38,
       "_displayOrder": 973887799,
       "_startAt": "2026-11-22 0:00:00",
-      "_endAt": "2026-11-27 23:59:59"
+      "_endAt": "2026/11/27 23:59:59"
     },
     {
       "_id": 37,
@@ -331,7 +331,7 @@
       "_contentId": 39,
       "_displayOrder": 973888199,
       "_startAt": "2026-11-18 0:00:00",
-      "_endAt": "2026-11-23 23:59:59"
+      "_endAt": "2026/11/23 23:59:59"
     },
     {
       "_id": 38,
@@ -341,6 +341,51 @@
       "_displayOrder": 973888119,
       "_startAt": "2026-11-18 0:00:00",
       "_endAt": "2026-11-20 23:59:59"
+    },
+    {
+      "_id": 39,
+      "_imageAsset": "Gacha/Banner/gacha_banner_00026",
+      "_displayType": 2,
+      "_contentId": 26,
+      "_displayOrder": 973886984,
+      "_startAt": "2026-11-29 15:00:00",
+      "_endAt": "2026-12-09 14:59:59"
+    },
+    {
+      "_id": 40,
+      "_imageAsset": "Image/Event/07/Banner/event_banner_00007",
+      "_displayType": 1,
+      "_contentId": 7,
+      "_displayOrder": 973886994,
+      "_startAt": "2026-11-29 15:00:00",
+      "_endAt": "2026-12-08 14:59:59"
+    },
+    {
+      "_id": 41,
+      "_imageAsset": "Image/Banner/home_banner_00041",
+      "_displayType": 4,
+      "_contentId": 43,
+      "_displayOrder": 973887104,
+      "_startAt": "2026-11-28 15:00:00",
+      "_endAt": "2026-12-06 23:59:59"
+    },
+    {
+      "_id": 42,
+      "_imageAsset": "Image/Banner/home_banner_00042",
+      "_displayType": 16,
+      "_contentId": 10,
+      "_displayOrder": 973887084,
+      "_startAt": "2026-11-29 15:00:00",
+      "_endAt": "2026-12-28 14:59:58"
+    },
+    {
+      "_id": 51,
+      "_imageAsset": "SeasonPass/Banner/banner_seasonpass_00013",
+      "_displayType": 25,
+      "_contentId": 13,
+      "_displayOrder": 973897600,
+      "_startAt": "2026-11-29 15:00:00",
+      "_endAt": "2026-12-28 14:59:59"
     }
   ]
 }
