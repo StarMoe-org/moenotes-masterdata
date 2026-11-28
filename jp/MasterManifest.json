@@ -1,5 +1,5 @@
 {
-    "version": "1.2.0.100/730e0b75fa944c095c3889f13c3f8b0c",
+    "version": "1.2.0.100/b4cd892e41d10a1da982a36544ec4c72",
     "releaseVersion": "1.2.0.100",
     "files": [
         {
@@ -54,7 +54,7 @@
         },
         {
             "name": "MasterArenaSeason.bin",
-            "hash": "0539629833affe2d584a66f4c685b17520e1ff16289428c51f5d5efcdacf734c",
+            "hash": "90076a7cb341458e25d041d73f81afb9aa295bdf06f7336a54b6ea9481e09a66",
             "size": 288
         },
         {
@@ -334,7 +334,7 @@
         },
         {
             "name": "MasterExchange.bin",
-            "hash": "afa7e21be120d6c899b30056133a9a73c855fb0d1dfe58c19a9b277e4bf31633",
+            "hash": "aea42f542566e5c8ae852ff4b31985ce544c5d8d1d2ace0dad865aaa44713a79",
             "size": 1248
         },
         {
@@ -359,7 +359,7 @@
         },
         {
             "name": "MasterGacha.bin",
-            "hash": "2284ea1b26764c312875debcd36f84319800d1a8623068df32ddc6708f6f42d4",
+            "hash": "696d2fb6f292710cb0b44c6ffb23da65d0d789d07f3b182726c44be132b773a6",
             "size": 1952
         },
         {
@@ -474,7 +474,7 @@
         },
         {
             "name": "MasterHomeBanner.bin",
-            "hash": "0224e5c8f21721f5f086d95ea102d4f1093d4b812ab6d1910d6ab18abbbf8055",
+            "hash": "782a04dd3c667283583fb3eb621df161a3ff371e8a3bb1ea5410f6b934a5a914",
             "size": 1216
         },
         {
@@ -504,8 +504,8 @@
         },
         {
             "name": "MasterItem.bin",
-            "hash": "b9ad59bca5be066d1dcbbdda7aa46dbb7477323f1d03e1d23def9799c2674cd9",
-            "size": 4736
+            "hash": "ca06c323ab8e692f580fe3427c1199015a99cf13d0799b85daca3237d80fe46e",
+            "size": 4704
         },
         {
             "name": "MasterLeaderSkill.bin",
@@ -994,7 +994,7 @@
         },
         {
             "name": "MasterPromoVideoLanding.bin",
-            "hash": "0241ac2b0aa2731e25bd4c6c75d64eeb970616f837abe535dec70bf911188aa0",
+            "hash": "cef6da6e773dd7f5cd987f13f6bfd5ad8bdffd711e21ba375d5ac453f118e965",
             "size": 320
         },
         {
@@ -1009,7 +1009,7 @@
         },
         {
             "name": "MasterSeasonPass.bin",
-            "hash": "45564b80aa70e49cfc875743cf9321ee20627ec0c3ee8bb180bdf29a63caa08a",
+            "hash": "017a1b967386a89da0ad534bb14681587a2a9c6a14b03e49b66d56a1d5ac1f46",
             "size": 736
         },
         {
@@ -1034,7 +1034,7 @@
         },
         {
             "name": "MasterShop.bin",
-            "hash": "24036c63385d6c71ddc71b6d1339006342c0fa3a82e134c35b65fc9b39ba80db",
+            "hash": "eaf57dee1d516a3c0d12bb1c3200951e38ddd8f6db7ceac1f8758f5b0e5f8d80",
             "size": 3488
         },
         {
