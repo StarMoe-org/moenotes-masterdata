@@ -2,12 +2,12 @@
   "schema_version": 1,
   "regions": {
     "hk-tw-mo": {
-      "version": "83001eae44e6cca2dbfa22a5d7eb5ad3",
-      "resource_version": "1.2.0.100.b79e3879",
-      "verified_at": "2026-11-27T11:17:15.546622+00:00",
+      "version": "145f499ec006bdcf094547b3889e31bd",
+      "resource_version": "1.2.0.102.4b67831e",
+      "verified_at": "2026-11-30T07:08:28.553358+00:00",
       "table_count": 253,
-      "record_count": 52752,
-      "manifest_sha256": "a200d12b0e74a2aa9ab65c57a75031e692532c517754174dadcc5d94181aad3d",
+      "record_count": 52753,
+      "manifest_sha256": "0b9403534824552ec6b747508819bb261c34bde27e462fc97cf97b2a8d731c1a",
       "snapshot_path": "hk-tw-mo",
       "data_path": "hk-tw-mo",
       "client_version": "1.2.0",

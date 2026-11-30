@@ -1,5 +1,5 @@
 {
-    "version": "83001eae44e6cca2dbfa22a5d7eb5ad3",
+    "version": "145f499ec006bdcf094547b3889e31bd",
     "releaseVersion": "1.2.0.100",
     "files": [
         {
@@ -1199,8 +1199,8 @@
         },
         {
             "name": "MasterText.bin",
-            "hash": "b646a2497fc869377f69f58a4bcabd5d4f458ac4eaf79470f7b2fcc1bba7fbaa",
-            "size": 1018656
+            "hash": "c23888f8c26405ff3a7ecc356ef71ae0a332bb0a4e36ba3bcf22e28d5ecab165",
+            "size": 1018752
         },
         {
             "name": "MasterTitle.bin",

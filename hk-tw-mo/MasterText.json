@@ -14281,6 +14281,14 @@
       "_korean": "같은 룸에서 이어서 라이브하시겠습니까?"
     },
     {
+      "_id": "ui_bili_private_room_open_btn",
+      "_japanese": "開放",
+      "_english": "Make Public",
+      "_traditionalChinese": "設為公開",
+      "_simplifiedChinese": "设为公开",
+      "_korean": "방 공개"
+    },
+    {
       "_id": "Campaign_Description_LiveRewardDrop01Nonenull",
       "_japanese": "ライブ報酬獲得時に、追加アイテムを別枠で獲得できる",
       "_english": "Additional items can be obtained in a separate slot when earning LIVE Rewards",
