@@ -45,12 +45,12 @@
       }
     },
     "kr": {
-      "version": "c160a16d75f37162ab5bf1ee83c159aa",
-      "resource_version": "1.2.0.100.b79e3879",
-      "verified_at": "2026-11-27T11:20:21.229721+00:00",
+      "version": "42b65616985ee2bd25217642b7201534",
+      "resource_version": "1.2.0.102.4b67831e",
+      "verified_at": "2026-11-30T06:57:28.345422+00:00",
       "table_count": 253,
-      "record_count": 52750,
-      "manifest_sha256": "893a2883ece6418ca420a7fd8beaacb3e81f4a23653e9f4ec546566cadd0ca5b",
+      "record_count": 52751,
+      "manifest_sha256": "589ae1bd4f47be9b3f017279a1f642b3b2e11bf980cc2c8908526db6b02b404a",
       "snapshot_path": "kr",
       "data_path": "kr",
       "client_version": "1.2.0",
