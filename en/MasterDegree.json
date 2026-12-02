@@ -2858,7 +2858,7 @@
       "_id": 1000000001,
       "_nameTextId": "Degree_Name_1000000001",
       "_descriptionTextId": "Degree_Description_1000000001",
-      "_degreeType": 4,
+      "_degreeType": 3,
       "_characterIds": [],
       "_imagePath": "Image/Degree/Event/degree_agf2026_02_01",
       "_orderNum": 1000000001,
@@ -2869,10 +2869,8 @@
       "_id": 1000000002,
       "_nameTextId": "Degree_Name_1000000002",
       "_descriptionTextId": "Degree_Description_1000000002",
-      "_degreeType": 1,
-      "_characterIds": [
-        7
-      ],
+      "_degreeType": 3,
+      "_characterIds": [],
       "_imagePath": "Image/Degree/Event/degree_agf2026_02_02",
       "_orderNum": 1000000002,
       "_startAt": "2026/12/04 10:00:00",

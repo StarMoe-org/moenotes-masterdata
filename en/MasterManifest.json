@@ -1,5 +1,5 @@
 {
-    "version": "167fd2a5b3e16da7152dd0e262fb3320",
+    "version": "a3156fccbcbbc61d9ff06ac05e318bde",
     "releaseVersion": "1.2.0.100",
     "files": [
         {
@@ -289,7 +289,7 @@
         },
         {
             "name": "MasterDegree.bin",
-            "hash": "8bc9d8ed4b5dbae592bf4ebbcd1a2c793e7347e8935e07f5ae568f84fb8bd75d",
+            "hash": "b336581031755da3ad7acd9caff2d30da40c8f490f50b411915d970873543a1d",
             "size": 13472
         },
         {
@@ -819,7 +819,7 @@
         },
         {
             "name": "MasterLoginBonusSlot.bin",
-            "hash": "dccade4bfa1a90643ec633a76661a54fd2e22e8588e2a79f9fffefbb2e955f59",
+            "hash": "b5317b7f426bfbe632f7a3fde27f9c46090936abad8a66a796a941ff7d292b4b",
             "size": 864
         },
         {
@@ -1199,7 +1199,7 @@
         },
         {
             "name": "MasterText.bin",
-            "hash": "c23888f8c26405ff3a7ecc356ef71ae0a332bb0a4e36ba3bcf22e28d5ecab165",
+            "hash": "110e7852f8780e82c2be18e735a703faaa6e8fa1d1a98e2cdad7f58a6a214d0b",
             "size": 1018752
         },
         {

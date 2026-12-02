@@ -38707,7 +38707,7 @@
     {
       "_id": "gacha_unit_mai",
       "_japanese": "枚",
-      "_english": "Unit ",
+      "_english": " ",
       "_traditionalChinese": "張",
       "_simplifiedChinese": "张",
       "_korean": "장"
@@ -92587,7 +92587,7 @@
     {
       "_id": "ui_event_chapter_unlocked",
       "_japanese": "{0}/{1}話\n解放済",
-      "_english": "{0}/{1}Episodes\nUnlocked",
+      "_english": "{0}/{1} Episodes\nUnlocked",
       "_traditionalChinese": "{0}/{1}話\n已開放",
       "_simplifiedChinese": "{0}/{1}话\n已解锁",
       "_korean": "{0}/{1}화\n해제 완료"
@@ -97691,7 +97691,7 @@
     {
       "_id": "ui_live_result_event_point_unit",
       "_japanese": "pt",
-      "_english": " Pt(s)",
+      "_english": " Pts",
       "_traditionalChinese": "pt",
       "_simplifiedChinese": "pt",
       "_korean": "pt"
