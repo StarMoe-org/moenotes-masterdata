@@ -131,6 +131,18 @@
       "_startAt": "2026/10/28 00:00:00",
       "_endAt": "2046/07/01 00:00:00",
       "_isShowWhenLocked": true
+    },
+    {
+      "_id": 1008,
+      "_assetName": "BiliUI/BiliChatAtlas/ChatBubbleSkinAtlas_Christmas",
+      "_textAssetName": "BiliUI/BiliChatBubbleText/ChatBubbleText_Christmas",
+      "_skinNameTextId": "ChatBubbleName_1008",
+      "_skinDescTextId": "ChatBubbleDesc_1008",
+      "_isInitialOwnership": false,
+      "_iconAssetPath": "BiliUI/BiliChatResourceIcon/IconBubble",
+      "_startAt": "2026/12/09 12:00:00",
+      "_endAt": "2046/07/01 00:00:00",
+      "_isShowWhenLocked": true
     }
   ]
 }

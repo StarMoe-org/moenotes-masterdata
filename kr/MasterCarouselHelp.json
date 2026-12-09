@@ -224,7 +224,7 @@
       "_id": 140005,
       "_helpCategoryId": 140,
       "_displayName": "EventTop",
-      "_titleTextId": "Help_Carousel_Title_22",
+      "_titleTextId": "Help_Carousel_Event_Title_1",
       "_suffix": "_00005",
       "_pageCount": 5,
       "_shouldShowOnFirstVisit": true,
@@ -235,7 +235,7 @@
       "_id": 140006,
       "_helpCategoryId": 140,
       "_displayName": "EventTop",
-      "_titleTextId": "Help_Carousel_Title_22",
+      "_titleTextId": "Help_Carousel_Event_Title_1",
       "_suffix": "_00006",
       "_pageCount": 5,
       "_shouldShowOnFirstVisit": true,
@@ -246,11 +246,22 @@
       "_id": 140007,
       "_helpCategoryId": 140,
       "_displayName": "EventTop",
-      "_titleTextId": "Help_Carousel_Title_22",
+      "_titleTextId": "Help_Carousel_Event_Title_1",
       "_suffix": "_00007",
       "_pageCount": 5,
       "_shouldShowOnFirstVisit": true,
       "_startAt": "2026/11/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 140008,
+      "_helpCategoryId": 230,
+      "_displayName": "EventTop",
+      "_titleTextId": "Help_Carousel_Event_Title_2",
+      "_suffix": "_00008",
+      "_pageCount": 6,
+      "_shouldShowOnFirstVisit": true,
+      "_startAt": "2026/12/09 12:00:00",
       "_endAt": ""
     }
   ]

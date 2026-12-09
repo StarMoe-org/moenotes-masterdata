@@ -83,6 +83,18 @@
       "_eventId": 7,
       "_resourceType": 3,
       "_resourceId": 88
+    },
+    {
+      "_id": 15,
+      "_eventId": 8,
+      "_resourceType": 2,
+      "_resourceId": 88
+    },
+    {
+      "_id": 16,
+      "_eventId": 8,
+      "_resourceType": 3,
+      "_resourceId": 91
     }
   ]
 }

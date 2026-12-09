@@ -45,15 +45,15 @@
       }
     },
     "kr": {
-      "version": "8c8dc473988e5bbff7bf603c7907588c",
-      "resource_version": "1.2.0.103.010ffb65",
-      "verified_at": "2026-12-02T08:28:42.242874+00:00",
-      "table_count": 253,
-      "record_count": 52752,
-      "manifest_sha256": "b03f6b3dbc6dad525f27e38f43974c6a69f88101b2bd92ea3d10248e1c2d9f1c",
+      "version": "36d1d4900b83e72aaf57ea1c19ec803d",
+      "resource_version": "1.3.0.100.d9f7d3ec",
+      "verified_at": "2026-12-09T08:25:14.451127+00:00",
+      "table_count": 255,
+      "record_count": 54021,
+      "manifest_sha256": "3dc8f9a9143438d4af2834f68de1bf1a58a231e9e6076158fc69f410113a3f40",
       "snapshot_path": "kr",
       "data_path": "kr",
-      "client_version": "1.2.0",
+      "client_version": "1.3.1",
       "server": {
         "ageIconSpriteName": "korean_game_rating",
         "apiServerRoot": "https://l14-prod-kr-all-gs-sirius.bilibiligame.net|https://l17-prod-kr-all-gs-sirius.bilibiligame.net",

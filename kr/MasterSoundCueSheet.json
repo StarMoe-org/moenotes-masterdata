@@ -681,6 +681,10 @@
       "_cueSheetName": "Mi_HanshouhaHairi"
     },
     {
+      "_id": 1300000000120,
+      "_cueSheetName": "M_Candle"
+    },
+    {
       "_id": 1400000000001,
       "_cueSheetName": "M_Mayoiuta_short"
     },
@@ -1079,6 +1083,10 @@
     {
       "_id": 1400000000119,
       "_cueSheetName": "Mi_HanshouhaHairi_short"
+    },
+    {
+      "_id": 1400000000120,
+      "_cueSheetName": "M_Candle_short"
     },
     {
       "_id": 2301001000001,
@@ -1553,6 +1561,26 @@
       "_cueSheetName": "VoiceRealLive_15"
     },
     {
+      "_id": 3400000000021,
+      "_cueSheetName": "VoiceRealLive_21"
+    },
+    {
+      "_id": 3400000000022,
+      "_cueSheetName": "VoiceRealLive_22"
+    },
+    {
+      "_id": 3400000000023,
+      "_cueSheetName": "VoiceRealLive_23"
+    },
+    {
+      "_id": 3400000000024,
+      "_cueSheetName": "VoiceRealLive_24"
+    },
+    {
+      "_id": 3400000000025,
+      "_cueSheetName": "VoiceRealLive_25"
+    },
+    {
       "_id": 3202001000051,
       "_cueSheetName": "VoiceGacha_01_00051"
     },
@@ -1663,6 +1691,18 @@
     {
       "_id": 3202016000084,
       "_cueSheetName": "VoiceGacha_16_00084"
+    },
+    {
+      "_id": 3202002000086,
+      "_cueSheetName": "VoiceGacha_02_00086"
+    },
+    {
+      "_id": 3202004000087,
+      "_cueSheetName": "VoiceGacha_04_00087"
+    },
+    {
+      "_id": 3202018000092,
+      "_cueSheetName": "VoiceGacha_18_00092"
     },
     {
       "_id": 2100000000001,
