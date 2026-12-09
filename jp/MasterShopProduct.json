@@ -721,6 +721,126 @@
       "_isBonus": false
     },
     {
+      "_id": 4601,
+      "_shopId": 46,
+      "_resourceType": 10,
+      "_resourceId": 14,
+      "_resourceCount": 1,
+      "_isBonus": false
+    },
+    {
+      "_id": 4602,
+      "_shopId": 46,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 320,
+      "_isBonus": false
+    },
+    {
+      "_id": 4701,
+      "_shopId": 47,
+      "_resourceType": 10,
+      "_resourceId": 15,
+      "_resourceCount": 1,
+      "_isBonus": false
+    },
+    {
+      "_id": 4702,
+      "_shopId": 47,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 760,
+      "_isBonus": false
+    },
+    {
+      "_id": 5101,
+      "_shopId": 51,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 2400,
+      "_isBonus": false
+    },
+    {
+      "_id": 5102,
+      "_shopId": 51,
+      "_resourceType": 1,
+      "_resourceId": 1,
+      "_resourceCount": 90,
+      "_isBonus": true
+    },
+    {
+      "_id": 5103,
+      "_shopId": 51,
+      "_resourceType": 1,
+      "_resourceId": 2000017,
+      "_resourceCount": 1,
+      "_isBonus": true
+    },
+    {
+      "_id": 5201,
+      "_shopId": 52,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 8000,
+      "_isBonus": false
+    },
+    {
+      "_id": 5202,
+      "_shopId": 52,
+      "_resourceType": 1,
+      "_resourceId": 1,
+      "_resourceCount": 450,
+      "_isBonus": true
+    },
+    {
+      "_id": 5203,
+      "_shopId": 52,
+      "_resourceType": 1,
+      "_resourceId": 2000018,
+      "_resourceCount": 1,
+      "_isBonus": true
+    },
+    {
+      "_id": 5301,
+      "_shopId": 53,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 120,
+      "_isBonus": false
+    },
+    {
+      "_id": 5302,
+      "_shopId": 53,
+      "_resourceType": 17,
+      "_resourceId": 292,
+      "_resourceCount": 1,
+      "_isBonus": true
+    },
+    {
+      "_id": 5303,
+      "_shopId": 53,
+      "_resourceType": 17,
+      "_resourceId": 293,
+      "_resourceCount": 1,
+      "_isBonus": true
+    },
+    {
+      "_id": 5401,
+      "_shopId": 54,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 400,
+      "_isBonus": false
+    },
+    {
+      "_id": 5402,
+      "_shopId": 54,
+      "_resourceType": 5,
+      "_resourceId": 17,
+      "_resourceCount": 1,
+      "_isBonus": true
+    },
+    {
       "_id": 70000001,
       "_shopId": 70000001,
       "_resourceType": 1,

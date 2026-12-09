@@ -74,11 +74,21 @@
       "_id": 8,
       "_nameTextId": "exchange_category_serial",
       "_displayTargetId": 0,
-      "_displayOrder": 8,
+      "_displayOrder": 9,
       "_hasSubCategory": true,
       "_isMusicShop": false,
       "_isRankMatch": false,
       "_bannerAsset": "SerialCode"
+    },
+    {
+      "_id": 9,
+      "_nameTextId": "exchange_category_sp_seal",
+      "_displayTargetId": 0,
+      "_displayOrder": 8,
+      "_hasSubCategory": true,
+      "_isMusicShop": false,
+      "_isRankMatch": false,
+      "_bannerAsset": "SpSeal"
     }
   ]
 }

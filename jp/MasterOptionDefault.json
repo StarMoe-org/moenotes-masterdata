@@ -834,6 +834,13 @@
       "_addedOptionVersion": 3
     },
     {
+      "_id": 1119,
+      "_presetId": 1,
+      "_optionItemType": 9,
+      "_valueString": "0",
+      "_addedOptionVersion": 3
+    },
+    {
       "_id": 2000,
       "_presetId": 2,
       "_optionItemType": 1,
@@ -1667,6 +1674,13 @@
       "_addedOptionVersion": 3
     },
     {
+      "_id": 2119,
+      "_presetId": 2,
+      "_optionItemType": 9,
+      "_valueString": "0",
+      "_addedOptionVersion": 3
+    },
+    {
       "_id": 3000,
       "_presetId": 3,
       "_optionItemType": 1,
@@ -2497,6 +2511,13 @@
       "_presetId": 3,
       "_optionItemType": 8,
       "_valueString": "FALSE",
+      "_addedOptionVersion": 3
+    },
+    {
+      "_id": 3119,
+      "_presetId": 3,
+      "_optionItemType": 9,
+      "_valueString": "0",
       "_addedOptionVersion": 3
     }
   ]

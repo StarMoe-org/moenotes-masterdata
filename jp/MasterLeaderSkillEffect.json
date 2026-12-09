@@ -7031,6 +7031,596 @@
       "_icon": ""
     },
     {
+      "_id": 471,
+      "_leaderSkillID": 71,
+      "_level": 1,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        6
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 2500,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 472,
+      "_leaderSkillID": 71,
+      "_level": 2,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        6
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 3500,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 473,
+      "_leaderSkillID": 71,
+      "_level": 3,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        6
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 4500,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 474,
+      "_leaderSkillID": 71,
+      "_level": 4,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        6
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 5500,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 475,
+      "_leaderSkillID": 71,
+      "_level": 5,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        6
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 8500,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 476,
+      "_leaderSkillID": 71,
+      "_level": 1,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 4000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 477,
+      "_leaderSkillID": 71,
+      "_level": 2,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 4000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 478,
+      "_leaderSkillID": 71,
+      "_level": 3,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 4000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 479,
+      "_leaderSkillID": 71,
+      "_level": 4,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 4000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 480,
+      "_leaderSkillID": 71,
+      "_level": 5,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 4000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 481,
+      "_leaderSkillID": 72,
+      "_level": 1,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 7000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 482,
+      "_leaderSkillID": 72,
+      "_level": 2,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 8000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 483,
+      "_leaderSkillID": 72,
+      "_level": 3,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 9000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 484,
+      "_leaderSkillID": 72,
+      "_level": 4,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 10000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 485,
+      "_leaderSkillID": 72,
+      "_level": 5,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 13000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 486,
+      "_leaderSkillID": 72,
+      "_level": 1,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 487,
+      "_leaderSkillID": 72,
+      "_level": 2,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 488,
+      "_leaderSkillID": 72,
+      "_level": 3,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 489,
+      "_leaderSkillID": 72,
+      "_level": 4,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 490,
+      "_leaderSkillID": 72,
+      "_level": 5,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1001,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 491,
+      "_leaderSkillID": 73,
+      "_level": 1,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 7000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 492,
+      "_leaderSkillID": 73,
+      "_level": 2,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 8000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 493,
+      "_leaderSkillID": 73,
+      "_level": 3,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 9000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 494,
+      "_leaderSkillID": 73,
+      "_level": 4,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 10000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 495,
+      "_leaderSkillID": 73,
+      "_level": 5,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 13000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 496,
+      "_leaderSkillID": 73,
+      "_level": 1,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 497,
+      "_leaderSkillID": 73,
+      "_level": 2,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 498,
+      "_leaderSkillID": 73,
+      "_level": 3,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 499,
+      "_leaderSkillID": 73,
+      "_level": 4,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 500,
+      "_leaderSkillID": 73,
+      "_level": 5,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        9
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 2000,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 501,
+      "_leaderSkillID": 74,
+      "_level": 1,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 4200,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 502,
+      "_leaderSkillID": 74,
+      "_level": 2,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 5200,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 503,
+      "_leaderSkillID": 74,
+      "_level": 3,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 6200,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 504,
+      "_leaderSkillID": 74,
+      "_level": 4,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 7200,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 505,
+      "_leaderSkillID": 74,
+      "_level": 5,
+      "_skillConditionGroup": 0,
+      "_skillTargetIDs": [
+        3
+      ],
+      "_skillEffectType": 1002,
+      "_effectValue": 10200,
+      "_skillCumulativeConditionID": 0,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 506,
+      "_leaderSkillID": 74,
+      "_level": 1,
+      "_skillConditionGroup": 422,
+      "_skillTargetIDs": [],
+      "_skillEffectType": 1502,
+      "_effectValue": 2400,
+      "_skillCumulativeConditionID": 74,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 507,
+      "_leaderSkillID": 74,
+      "_level": 2,
+      "_skillConditionGroup": 422,
+      "_skillTargetIDs": [],
+      "_skillEffectType": 1502,
+      "_effectValue": 2400,
+      "_skillCumulativeConditionID": 74,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 508,
+      "_leaderSkillID": 74,
+      "_level": 3,
+      "_skillConditionGroup": 422,
+      "_skillTargetIDs": [],
+      "_skillEffectType": 1502,
+      "_effectValue": 2400,
+      "_skillCumulativeConditionID": 74,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 509,
+      "_leaderSkillID": 74,
+      "_level": 4,
+      "_skillConditionGroup": 422,
+      "_skillTargetIDs": [],
+      "_skillEffectType": 1502,
+      "_effectValue": 2400,
+      "_skillCumulativeConditionID": 74,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
+      "_id": 510,
+      "_leaderSkillID": 74,
+      "_level": 5,
+      "_skillConditionGroup": 422,
+      "_skillTargetIDs": [],
+      "_skillEffectType": 1502,
+      "_effectValue": 2400,
+      "_skillCumulativeConditionID": 74,
+      "_effectExecuteLimitCount": 0,
+      "_effectExecuteLimitResetConditionGroup": 0,
+      "_icon": ""
+    },
+    {
       "_id": 90001,
       "_leaderSkillID": 90001,
       "_level": 1,

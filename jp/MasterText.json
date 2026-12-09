@@ -57,6 +57,22 @@
       "_korean": ""
     },
     {
+      "_id": "adv_chat_stamp_notice",
+      "_japanese": "{0}がスタンプを送信しました",
+      "_english": "{0} sent a stamp",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "adv_chat_image_notice",
+      "_japanese": "{0}が写真を送信しました",
+      "_english": "{0} sent a photo",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "ui_rank_1st",
       "_japanese": "１位",
       "_english": "1st",
@@ -8937,6 +8953,78 @@
       "_korean": ""
     },
     {
+      "_id": "Chapter_Title_1010",
+      "_japanese": "クリスマスライブ……？",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1011",
+      "_japanese": "らしさ、とは",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1012",
+      "_japanese": "案ずるより",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1013",
+      "_japanese": "わからない",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1014",
+      "_japanese": "クリスマスパーティin……",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1015",
+      "_japanese": "私なりの",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1016",
+      "_japanese": "今はまだ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1017",
+      "_japanese": "押してダメなら……？",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1018",
+      "_japanese": "クリスマスのあとに",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Chapter_Title_1199",
       "_japanese": "26年誕生日：馬橋 心玖(10/4)",
       "_english": "",
@@ -8963,6 +9051,14 @@
     {
       "_id": "Chapter_Title_1202",
       "_japanese": "26年誕生日：高松 燈(11/22)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Chapter_Title_1203",
+      "_japanese": "26年誕生日：琴平 凪(12/10)",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -9515,14 +9611,6 @@
     {
       "_id": "Arena_Season_Name_0002",
       "_japanese": "Season2",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Arena_Season_Name_0003",
-      "_japanese": "Season3",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -10323,6 +10411,14 @@
     {
       "_id": "Arranger_Name_100119",
       "_japanese": "藤井健太郎",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Arranger_Name_100120",
+      "_japanese": "長谷川大介(SUPA LOVE)",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -12186,7 +12282,7 @@
     },
     {
       "_id": "Help_Carousel_Title_10",
-      "_japanese": "チャレンジイベント",
+      "_japanese": "チャレンジライブイベント",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -12258,7 +12354,7 @@
     },
     {
       "_id": "Help_Carousel_Title_21",
-      "_japanese": "チャレンジイベント",
+      "_japanese": "チャレンジライブイベント",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -12273,8 +12369,16 @@
       "_korean": ""
     },
     {
-      "_id": "Help_Carousel_Title_23",
+      "_id": "Help_Carousel_Event_Title_1",
       "_japanese": "チャレンジライブイベント",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_Carousel_Event_Title_2",
+      "_japanese": "ライブトライイベント",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -21265,6 +21369,14 @@
       "_korean": ""
     },
     {
+      "_id": "Composer_Name_100120",
+      "_japanese": "小田和奏",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Content_Name_1",
       "_japanese": "スタジオ練習",
       "_english": "",
@@ -24649,6 +24761,38 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Description_282",
+      "_japanese": "「ルミエール・ド・ノエルガチャ」の交換所で獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_283",
+      "_japanese": "凪バースデーピック交換所で獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_284",
+      "_japanese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」開催記念 特別ログインボーナスで獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_285",
+      "_japanese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」シリアルコードで獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Degree_Description_287",
       "_japanese": "夢限大みゅーたいぷ バンド記念日ピック交換所で獲得",
       "_english": "",
@@ -24667,6 +24811,22 @@
     {
       "_id": "Degree_Description_289",
       "_japanese": "ブラックフライデー ステッカーパックで獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_292",
+      "_japanese": "クリスマス ステッカーパックで獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_293",
+      "_japanese": "クリスマス ステッカーパックで獲得",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -26401,6 +26561,46 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Description_20000217",
+      "_japanese": "イベント「聖なる灯の下、迷い子たちは」トライ目標コンプリート報酬で獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_20000218",
+      "_japanese": "イベント「聖なる灯の下、迷い子たちは」EXトライ目標セミコンプリート報酬で獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_20000219",
+      "_japanese": "イベント「聖なる灯の下、迷い子たちは」EXトライ目標コンプリート報酬で獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_20000220",
+      "_japanese": "イベント「聖なる灯の下、迷い子たちは」トータルハイスコア報酬で獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_20000221",
+      "_japanese": "イベント「聖なる灯の下、迷い子たちは」 プレミアムミッションパス報酬で獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Degree_Name_20000001",
       "_japanese": "[ステッカー]アイの奔流 AtoZ/夢我夢中 1位",
       "_english": "",
@@ -28129,6 +28329,46 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Name_20000217",
+      "_japanese": "[ステッカー]聖なる灯の下、迷い子たちは /トライ コンプリート",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_20000218",
+      "_japanese": "[ステッカー]聖なる灯の下、迷い子たちは /EXトライ セミコンプリート",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_20000219",
+      "_japanese": "[ステッカー]聖なる灯の下、迷い子たちは /EXトライ コンプリート",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_20000220",
+      "_japanese": "[ステッカー]聖なる灯の下、迷い子たちは /トライ楽曲 ハイスコア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_20000221",
+      "_japanese": "[ステッカー]聖なる灯の下、迷い子たちは",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Degree_Description_10000001",
       "_japanese": "「迷星叫」を100回クリアで獲得",
       "_english": "",
@@ -28923,6 +29163,14 @@
     {
       "_id": "Degree_Description_10000133",
       "_japanese": "「反照は背理」を100回クリアで獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_10000134",
+      "_japanese": "「叶有灯」を100回クリアで獲得",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -29729,6 +29977,14 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Name_10000134",
+      "_japanese": "[ステッカー]叶有灯ジャケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Degree_Description_30000001",
       "_japanese": "「[残したい詩、まっすぐに]高松 燈」を4回覚醒すると獲得",
       "_english": "",
@@ -30209,6 +30465,38 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Description_30000061",
+      "_japanese": "「[プレゼント・フォー・ユー！]千早 愛音」を4回覚醒すると獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_30000062",
+      "_japanese": "「[冬のひとひら]長崎 そよ」を4回覚醒すると獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_30000063",
+      "_japanese": "「[街の灯りに照らされて]椎名 立希」を4回覚醒すると獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_30000067",
+      "_japanese": "「[Happy Birthday 26-27]琴平 凪」を4回覚醒すると獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Degree_Name_30000001",
       "_japanese": "[ステッカー][残したい詩、まっすぐに]高松 燈",
       "_english": "",
@@ -30683,6 +30971,38 @@
     {
       "_id": "Degree_Name_30000060",
       "_japanese": "[ステッカー][瞳の奥に抱えるもの]浜崎 まほろ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_30000061",
+      "_japanese": "[ステッカー][プレゼント・フォー・ユー！]千早 愛音",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_30000062",
+      "_japanese": "[ステッカー][冬のひとひら]長崎 そよ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_30000063",
+      "_japanese": "[ステッカー][街の灯りに照らされて]椎名 立希",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_30000067",
+      "_japanese": "[ステッカー][Happy Birthday 26-27]琴平 凪",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -32633,6 +32953,38 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Name_282",
+      "_japanese": "[ステッカー]ルミエール・ド・ノエル",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_283",
+      "_japanese": "[ステッカー]琴平凪 Happy Birthday 26-27",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_284",
+      "_japanese": "[ステッカー]ピース＆グルーヴ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_285",
+      "_japanese": "[ステッカー]ピース＆グルーヴ(限定)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Degree_Name_287",
       "_japanese": "[ステッカー]夢限大みゅーたいぷ Band Anniversary 26",
       "_english": "",
@@ -32651,6 +33003,22 @@
     {
       "_id": "Degree_Name_289",
       "_japanese": "[ステッカー]ユノカスタム(元祖！バンドリちゃん)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_292",
+      "_japanese": "[ステッカー]クリスマスツリー",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_293",
+      "_japanese": "[ステッカー]サンタ帽",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -33161,6 +33529,38 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Description_40000064",
+      "_japanese": "「[一口あげる！]MyGO!!!!!」を4回上限解放すると獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_40000065",
+      "_japanese": "「[行き交う人々]高松 燈」を4回上限解放すると獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_40000066",
+      "_japanese": "「[野良猫は神出鬼没]楽奈&立希」を4回上限解放すると獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Description_40000067",
+      "_japanese": "「[ピース＆グルーヴ]一家Dumb Rock!」を4回上限解放すると獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Degree_Name_40000001",
       "_japanese": "[ステッカー][お気に入りのペンギンたち]高松 燈",
       "_english": "",
@@ -33665,6 +34065,38 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Name_40000064",
+      "_japanese": "[ステッカー][一口あげる！]MyGO!!!!!",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_40000065",
+      "_japanese": "[ステッカー][行き交う人々]高松 燈",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_40000066",
+      "_japanese": "[ステッカー][野良猫は神出鬼没]楽奈&立希",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_40000067",
+      "_japanese": "[ステッカー][ピース＆グルーヴ]一家Dumb Rock!",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Item_Source_Name_1",
       "_japanese": "タイトル",
       "_english": "",
@@ -33857,6 +34289,14 @@
       "_korean": ""
     },
     {
+      "_id": "Event_Name_0008",
+      "_japanese": "聖なる灯の下、迷い子たちは",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Exchange_Name_1",
       "_japanese": "アイの奔流　AtoZ イベント交換所",
       "_english": "",
@@ -33921,32 +34361,8 @@
       "_korean": ""
     },
     {
-      "_id": "Exchange_Name_10",
-      "_japanese": "[リリース記念]MyGO!!!!!ピックアップガチャ交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_11",
-      "_japanese": "[リリース記念]Ave Mujicaピックアップガチャ交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
       "_id": "Exchange_Name_12",
       "_japanese": "星のシール交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_13",
-      "_japanese": "ワタシが主役のサイバーナイトガチャ交換所",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -33977,22 +34393,6 @@
       "_korean": ""
     },
     {
-      "_id": "Exchange_Name_17",
-      "_japanese": "アワーノーツガチャ交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_18",
-      "_japanese": "馬橋心玖 Happy Birthday 26-27 ガチャ交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
       "_id": "Exchange_Name_19",
       "_japanese": "心玖バースデーピック交換所",
       "_english": "",
@@ -34003,22 +34403,6 @@
     {
       "_id": "Exchange_Name_20",
       "_japanese": "お願い、サイドスロー イベント交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_21",
-      "_japanese": "差し込む光、始まりのときガチャ交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_22",
-      "_japanese": "映画「BanG Dream! Ave Mujica prima aurora」公開記念 Ave Mujicaピックアップガチャ交換所",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -34041,14 +34425,6 @@
       "_korean": ""
     },
     {
-      "_id": "Exchange_Name_25",
-      "_japanese": "はじめてを奏でる光彩讃歌 ガチャ交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
       "_id": "Exchange_Name_26",
       "_japanese": "朋花バースデーピック交換所",
       "_english": "",
@@ -34059,6 +34435,134 @@
     {
       "_id": "Exchange_Name_27",
       "_japanese": "A day〜#HalloweenSnap〜 イベント交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_32",
+      "_japanese": "ユノバースデーピック交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_33",
+      "_japanese": "移ろう月のサルタティオ イベント交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_35",
+      "_japanese": "きみはまるくん イベント交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_38",
+      "_japanese": "燈バースデーピック交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_39",
+      "_japanese": "夢限大みゅーたいぷ バンド記念日 ピック交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_40",
+      "_japanese": "光、ゆびのすきまから。 イベント交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_42",
+      "_japanese": "聖なる灯の下、迷い子たちは イベント交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_45",
+      "_japanese": "凪バースデーピック交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_10",
+      "_japanese": "[リリース記念]MyGO!!!!!ピックアップガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_11",
+      "_japanese": "[リリース記念]Ave Mujicaピックアップガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_13",
+      "_japanese": "ワタシが主役のサイバーナイトガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_17",
+      "_japanese": "アワーノーツガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_18",
+      "_japanese": "馬橋心玖 Happy Birthday 26-27 ガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_21",
+      "_japanese": "差し込む光、始まりのときガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_22",
+      "_japanese": "映画「BanG Dream! Ave Mujica prima aurora」公開記念 Ave Mujicaピックアップガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_25",
+      "_japanese": "はじめてを奏でる光彩讃歌 ガチャ交換所",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -34097,32 +34601,8 @@
       "_korean": ""
     },
     {
-      "_id": "Exchange_Name_32",
-      "_japanese": "ユノバースデーピック交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_33",
-      "_japanese": "移ろう月のサルタティオ イベント交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
       "_id": "Exchange_Name_34",
       "_japanese": "光降る宮殿のエピソディウムガチャ交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_35",
-      "_japanese": "きみはまるくん イベント交換所",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -34145,32 +34625,32 @@
       "_korean": ""
     },
     {
-      "_id": "Exchange_Name_38",
-      "_japanese": "燈バースデーピック交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_39",
-      "_japanese": "夢限大みゅーたいぷ バンド記念日 ピック交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
-      "_id": "Exchange_Name_40",
-      "_japanese": "光、ゆびのすきまから。 イベント交換所",
-      "_english": "",
-      "_traditionalChinese": "",
-      "_simplifiedChinese": "",
-      "_korean": ""
-    },
-    {
       "_id": "Exchange_Name_41",
       "_japanese": "誰が為のサクリファイスガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_43",
+      "_japanese": "ルミエール・ド・ノエルガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_44",
+      "_japanese": "琴平凪 Happy Birthday 26-27 ガチャ交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Exchange_Name_200001",
+      "_japanese": "ルミエール・ド・ノエルガチャ SPシール交換所",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -34627,6 +35107,30 @@
     {
       "_id": "exchange_category_seal",
       "_japanese": "星のシール交換所",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "exchange_product_gacha_point_name",
+      "_japanese": "ガチャpt",
+      "_english": "Gacha pt",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "exchange_product_gacha_point_name_format",
+      "_japanese": "{0} ガチャpt",
+      "_english": "{0} Gacha pt",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "exchange_category_sp_seal",
+      "_japanese": "SPシール交換所",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -35337,6 +35841,14 @@
       "_korean": ""
     },
     {
+      "_id": "Gacha_Appeal_36",
+      "_japanese": "イベント報酬で獲得できるガチャチケットで引けるガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Gacha_Description_1",
       "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ",
       "_english": "",
@@ -35555,6 +36067,62 @@
     {
       "_id": "Gacha_Description_28",
       "_japanese": "SSRのメンバーまたはスナップを獲得できるガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Description_30",
+      "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Description_31",
+      "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ\n\n本ガチャをご利用いただくごとに、おまけアイテム「バースデーピック」を獲得することができます。\n（1回引く：5個／10回引く：50個）\n※本ガチャで獲得できる「バースデーピック」は、イベント交換所の「バースデーピック交換所」でご利用いただけます。\n※交換内容は、開催されている交換所によって異なります。内容は「交換所」をご確認ください。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Description_32",
+      "_japanese": "期間限定SSRのメンバーまたはスナップを獲得できるガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Description_33",
+      "_japanese": "SSRのメンバーを獲得できるガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Description_34",
+      "_japanese": "SSRのメンバーまたはスナップを獲得できるガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Description_35",
+      "_japanese": "期間限定SSRのメンバーまたはスナップを獲得できるガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Description_36",
+      "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ\n\nイベント「聖なる灯の下、迷い子たちは」報酬で獲得できるガチャチケットでご利用いただけます。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -36347,6 +36915,62 @@
     {
       "_id": "Gacha_Name_28",
       "_japanese": "撃奏アリーナ Season2 SSR確定チケットガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Name_30",
+      "_japanese": "ルミエール・ド・ノエルガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Name_31",
+      "_japanese": "琴平凪 Happy Birthday 26-27 ガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Name_32",
+      "_japanese": "ルミエール・ド・ノエル SPシール交換所チケット専用 PickUp SSR確定チケットガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Name_33",
+      "_japanese": "ルミエール・ド・ノエル SPシール交換所チケット専用 SSRメンバー確定チケットガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Name_34",
+      "_japanese": "クリスマス SSR確定チケットガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Name_35",
+      "_japanese": "クリスマス 期間限定SSR確定チケットガチャ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Name_36",
+      "_japanese": "ルミエール・ド・ノエル チケットガチャ",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -39338,7 +39962,7 @@
     },
     {
       "_id": "ui_hc_history_present_detail_26",
-      "_japanese": "イベントランキング報酬",
+      "_japanese": "イベントptランキング報酬",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -39467,6 +40091,22 @@
     {
       "_id": "ui_hc_history_present_detail_43",
       "_japanese": "メンテナンス延長のお詫び",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_hc_history_present_detail_44",
+      "_japanese": "トライLv.達成報酬",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_hc_history_present_detail_45",
+      "_japanese": "トータルハイスコア達成報酬",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -39643,6 +40283,14 @@
     {
       "_id": "Help_Category_Title_220",
       "_japanese": "【衣装変更】",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_Category_Title_230",
+      "_japanese": "【ライブトライイベント】",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -40537,6 +41185,38 @@
       "_korean": ""
     },
     {
+      "_id": "Help_SubCategory_Description_230001",
+      "_japanese": "イベント期間中にライブをクリアすると、「イベントpt」および「イベントバッジ」を獲得できます。\nまた、イベント期間中は様々な条件の「トライ目標」に挑戦することができ、達成することで「イベントpt」や豪華報酬を獲得できます。\n獲得した「イベントpt」に応じて、イベントストーリーの解放や達成報酬を獲得することができます。\n\n>>>トライ目標について\n「トライ目標」とは、イベント期間中に挑戦できる様々な条件の目標（ミッション）です。\nライブをクリアして目標の条件を達成すると、報酬として「イベントpt」「イベントバッジ」などの各種アイテムを獲得できます。\n\nトライ目標には「スコア」「ライフ」「判定」「コンボ」「撃奏」「JUST撃奏」「COMBO撃奏」「LUCK撃奏」の8つのカテゴリがあり、それぞれレベルごとに目標が設定されています。\n各カテゴリの現在のレベルの目標を達成すると、次のレベルの目標に挑戦できるようになります。\n※1回のライブで達成できる目標は、各カテゴリにつき1つまでです。\n※「撃奏」「JUST撃奏」「COMBO撃奏」「LUCK撃奏」カテゴリの目標は、「撃奏ライブ」または「撃奏アリーナ」をプレイした時のみ達成できます。\n\n>>>EXトライについて\n「トライ目標」の8つのカテゴリすべてで指定されたレベル（Lv.10）までの目標をすべて達成すると、さらに難易度の高い「EXトライ」が解放されます。\n「EXトライ」の目標を達成すると、イベント限定ステッカーなどの豪華報酬を獲得することができます。\n\n>>>トライ楽曲について\n「トライ楽曲」とは、ライブブーストを使用してイベント期間中にいつでも挑戦できる楽曲です。\n対象楽曲をクリアし、合計最高スコアが一定値に達すると、「トータルハイスコア報酬」を獲得できます。\n\n※イベントで獲得した「イベントpt」および「イベントバッジ」は、次回イベントへ持ち越すことはできません。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_SubCategory_Description_230002",
+      "_japanese": "イベントボーナスとは、イベント期間中に特定のメンバーやスナップを編成してライブをすることで\nイベントを有利に進めることができる機能です。\n\n>>>「イベントpt」と「イベントアイテム」獲得量アップ\nイベントボーナス対象のメンバーおよびスナップを編成してライブをクリアすると、\n「イベントpt」と「イベントアイテム」の獲得量にそれぞれボーナスが加算されます。\nボーナス対象メンバーおよびスナップ、ボーナス値は対象のイベント画面でご確認することができます。\nまた、編成したメンバーおよびスナップの各種ボーナス値はすべて合算され、イベントptとイベントアイテムの双方に適用されます。\n\n>>>「パラメータボーナス」\nイベントボーナス対象のメンバーおよびスナップの総合力がアップします。\nボーナス対象メンバーおよびスナップ、ボーナス値は対象のイベント画面でご確認することができます。\n※「パラメータボーナス」はトライ楽曲のみで発動します。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_SubCategory_Description_230003",
+      "_japanese": "イベント期間中にライブをクリアして獲得した「イベントバッジ」は、対象のイベント専用交換所にて、スナップや各種アイテム等と交換できます。\n\n※交換所の内容は開催中のイベントによって異なります。詳しくは対象の交換所をご確認ください。\n※期限までに使用されなかったイベントバッジはご利用いただけなくなります。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_SubCategory_Description_230004",
+      "_japanese": "イベント開催期間中、いつでも挑戦できる特別なミッションです。\n「パスミッション」をクリアしてパスptを獲得し、「パスLv」を上げることで、レベルに応じた報酬を獲得できます。\n\n>>>プレミアム報酬について\nイベントミッションパス画面より「プレミアムパス」を購入し、パスLvを達成することで解放・獲得できます。\nプレミアム報酬限定ステッカーや希望のプリズムなど、ノーマル報酬に加えてさらに豪華なアイテムが獲得することができます。\n\n※報酬の内容は開催中のイベントによって異なります。詳しくは対象のミッションパスをご確認ください。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Help_SubCategory_Title_10001",
       "_japanese": "ホームとは",
       "_english": "",
@@ -41419,6 +42099,38 @@
     {
       "_id": "Help_SubCategory_Title_220001",
       "_japanese": "衣装変更",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_SubCategory_Title_230001",
+      "_japanese": "ライブトライイベントとは",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_SubCategory_Title_230002",
+      "_japanese": "イベントボーナスについて",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_SubCategory_Title_230003",
+      "_japanese": "イベントバッジ交換所について",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Help_SubCategory_Title_230004",
+      "_japanese": "イベントミッションパスについて",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -42529,6 +43241,14 @@
       "_korean": ""
     },
     {
+      "_id": "Item_Description_73",
+      "_japanese": "イベント交換所で使用するアイテム",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Item_Description_74",
       "_japanese": "[Virtus]Ave Mujica",
       "_english": "",
@@ -42561,8 +43281,24 @@
       "_korean": ""
     },
     {
+      "_id": "Item_Description_3000003",
+      "_japanese": "イベント交換所で使用するアイテム",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Item_Description_3000004",
       "_japanese": "イベント交換所で使用するアイテム",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Description_3000005",
+      "_japanese": "SPシール交換所で使用するアイテム",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -42585,8 +43321,24 @@
       "_korean": ""
     },
     {
+      "_id": "Item_Name_3000003",
+      "_japanese": "凪バースデーピック",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Item_Name_3000004",
       "_japanese": "イベントバッジ(紺碧)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Name_3000005",
+      "_japanese": "ルミエール・ド・ノエルガチャ SPシール",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -42609,8 +43361,24 @@
       "_korean": ""
     },
     {
+      "_id": "Item_Phonetic_Name_3000003",
+      "_japanese": "なぎばーすでーぴっく",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Item_Phonetic_Name_3000004",
       "_japanese": "イベントバッジ(紺碧)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Phonetic_Name_3000005",
+      "_japanese": "ルミエール・ド・ノエルガチャ SPシール",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -42721,6 +43489,46 @@
       "_korean": ""
     },
     {
+      "_id": "Gacha_Ticket_Description_2000015",
+      "_japanese": "ルミエール・ド・ノエル SPシール交換所チケット専用 PickUp SSR確定チケットガチャが引けるチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Description_2000016",
+      "_japanese": "ルミエール・ド・ノエル SPシール交換所チケット専用 SSRメンバー確定チケットガチャが引けるチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Description_2000017",
+      "_japanese": "クリスマス SSR確定チケットガチャが引けるチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Description_2000018",
+      "_japanese": "クリスマス 期間限定SSR確定チケットガチャが引けるチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Description_2000019",
+      "_japanese": "ルミエール・ド・ノエル チケットガチャが引けるチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Gacha_Ticket_Name_2000001",
       "_japanese": "スターガチャチケット",
       "_english": "",
@@ -42825,6 +43633,46 @@
       "_korean": ""
     },
     {
+      "_id": "Gacha_Ticket_Name_2000015",
+      "_japanese": "ルミエール・ド・ノエル PickUp SSR確定ガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Name_2000016",
+      "_japanese": "ルミエール・ド・ノエル SSRメンバー確定ガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Name_2000017",
+      "_japanese": "クリスマス SSR確定ガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Name_2000018",
+      "_japanese": "クリスマス 期間限定SSR確定ガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Name_2000019",
+      "_japanese": "ルミエール・ド・ノエル ガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Gacha_Ticket_Phonetic_Name_2000001",
       "_japanese": "スターガチャチケット",
       "_english": "",
@@ -42923,6 +43771,46 @@
     {
       "_id": "Gacha_Ticket_Phonetic_Name_2000013",
       "_japanese": "げきそうアリーナ しーずん2 SSRかくていガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Phonetic_Name_2000015",
+      "_japanese": "ルミエール・ド・ノエル PickUp SSRかくていガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Phonetic_Name_2000016",
+      "_japanese": "ルミエール・ド・ノエル SSRメンバーかくていガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Phonetic_Name_2000017",
+      "_japanese": "クリスマス SSRかくていガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Phonetic_Name_2000018",
+      "_japanese": "クリスマス きかんげんていSSRかくていガチャチケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Gacha_Ticket_Phonetic_Name_2000019",
+      "_japanese": "ルミエール・ド・ノエル ガチャチケット",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -43609,6 +44497,38 @@
       "_korean": ""
     },
     {
+      "_id": "Item_Description_10000086",
+      "_japanese": "[プレゼント・フォー・ユー！]千早 愛音の覚醒に使用するアイテム",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Description_10000087",
+      "_japanese": "[冬のひとひら]長崎 そよの覚醒に使用するアイテム",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Description_10000088",
+      "_japanese": "[街の灯りに照らされて]椎名 立希の覚醒に使用するアイテム",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Description_10000092",
+      "_japanese": "[Happy Birthday 26-27]琴平 凪の覚醒に使用するアイテム",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Item_Name_10000001",
       "_japanese": "メンバーピース([今、ここにいる]高松 燈)",
       "_english": "",
@@ -44283,6 +45203,38 @@
     {
       "_id": "Item_Name_10000085",
       "_japanese": "メンバーピース([瞳の奥に抱えるもの]浜崎 まほろ)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Name_10000086",
+      "_japanese": "メンバーピース([プレゼント・フォー・ユー！]千早 愛音)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Name_10000087",
+      "_japanese": "メンバーピース([冬のひとひら]長崎 そよ)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Name_10000088",
+      "_japanese": "メンバーピース([街の灯りに照らされて]椎名 立希)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Name_10000092",
+      "_japanese": "メンバーピース([Happy Birthday 26-27]琴平 凪)",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -44969,6 +45921,38 @@
       "_korean": ""
     },
     {
+      "_id": "Item_Phonetic_Name_10000086",
+      "_japanese": "めんばーぴーす10000086",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Phonetic_Name_10000087",
+      "_japanese": "めんばーぴーす10000087",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Phonetic_Name_10000088",
+      "_japanese": "めんばーぴーす10000088",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Phonetic_Name_10000092",
+      "_japanese": "めんばーぴーす10000092",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Item_Name_1",
       "_japanese": "スター",
       "_english": "",
@@ -45475,6 +46459,14 @@
     {
       "_id": "Item_Name_72",
       "_japanese": "ユノバースデーピック",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Item_Name_73",
+      "_japanese": "イベントバッジ(クリスマス)",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -46009,6 +47001,14 @@
       "_korean": ""
     },
     {
+      "_id": "Item_Phonetic_Name_73",
+      "_japanese": "イベントバッジ(クリスマス)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Item_Phonetic_Name_74",
       "_japanese": "[Virtus]Ave Mujica",
       "_english": "",
@@ -46474,7 +47474,7 @@
     },
     {
       "_id": "Leader_Skill_Name_Description_57",
-      "_japanese": "山吹のメンバーはテクニックが<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに一家Dumb Rock!メンバーのテクニックが{effects[1].value/100:F1}%UP",
+      "_japanese": "山吹のメンバーはテクニック<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに一家Dumb Rock!メンバーのテクニック{effects[1].value/100:F1}%UP",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -46482,7 +47482,7 @@
     },
     {
       "_id": "Leader_Skill_Name_Description_58",
-      "_japanese": "一家Dumb Rock!メンバーのパフォーマンスが<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに撃奏スキルが【LUCK】のメンバーはパフォーマンスが{effects[1].value/100:F1}%UP",
+      "_japanese": "一家Dumb Rock!メンバーのパフォーマンス<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに撃奏スキル【LUCK】のメンバーはパフォーマンス{effects[1].value/100:F1}%UP",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -46490,7 +47490,7 @@
     },
     {
       "_id": "Leader_Skill_Name_Description_59",
-      "_japanese": "一家Dumb Rock!メンバーのパフォーマンスが<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに紫苑のメンバーはパフォーマンスが{effects[1].value/100:F1}%UP",
+      "_japanese": "一家Dumb Rock!メンバーのパフォーマンス<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに紫苑のメンバーはパフォーマンス{effects[1].value/100:F1}%UP",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -46498,7 +47498,7 @@
     },
     {
       "_id": "Leader_Skill_Name_Description_60",
-      "_japanese": "millsageメンバーのパフォーマンスが<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに紺碧のメンバーはパフォーマンスが{effects[1].value/100:F1}%UP",
+      "_japanese": "millsageメンバーのパフォーマンス<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに紺碧のメンバーはパフォーマンス{effects[1].value/100:F1}%UP",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -46538,7 +47538,7 @@
     },
     {
       "_id": "Leader_Skill_Name_Description_65",
-      "_japanese": "Ave Mujicaメンバーのパフォーマンス<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに撃奏スキル【LUCK】のメンバーはパフォーマンスが{effects[1].value/100:F1}%UP",
+      "_japanese": "Ave Mujicaメンバーのパフォーマンス<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに撃奏スキル【LUCK】のメンバーはパフォーマンス{effects[1].value/100:F1}%UP",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -46579,6 +47579,38 @@
     {
       "_id": "Leader_Skill_Name_Description_70",
       "_japanese": "millsageメンバーの全パラメータ<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに撃奏スキル【JUST】のメンバーは全パラメータ{effects[1].value/100:F1}%UP",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Leader_Skill_Name_Description_71",
+      "_japanese": "millsageメンバーのビジュアル<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに紺碧のメンバーはビジュアル{effects[1].value/100:F1}%UP",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Leader_Skill_Name_Description_72",
+      "_japanese": "MyGO!!!!!メンバーのテクニック<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに紺碧メンバーはテクニック{effects[1].value/100:F1}%UP",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Leader_Skill_Name_Description_73",
+      "_japanese": "MyGO!!!!!メンバーのビジュアル<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに紺碧メンバーはビジュアル{effects[1].value/100:F1}%UP",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Leader_Skill_Name_Description_74",
+      "_japanese": "MyGO!!!!!メンバーのビジュアル<color=#66FF8C>{effects[0].value/100:F1}%UP</color>\nさらに撃奏スキル【COMBO】と異なるメンバーを1人編成するごとに(最大2人まで)\nメンバー全員のビジュアル24%UP(最大48%)",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -48435,6 +49467,38 @@
     {
       "_id": "Leader_Skill_Name_70",
       "_japanese": "millsage&撃奏スキル【JUST】&全パラメータUP",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Leader_Skill_Name_71",
+      "_japanese": "millsage&紺碧ビジュアルUP",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Leader_Skill_Name_72",
+      "_japanese": "MyGO!!!!!&紺碧テクニックUP",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Leader_Skill_Name_73",
+      "_japanese": "MyGO!!!!!&紺碧ビジュアルUP",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Leader_Skill_Name_74",
+      "_japanese": "MyGO!!!!!&COMBO以外ビジュアルUP",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -54626,7 +55690,7 @@
     },
     {
       "_id": "Live_Skill_Name_Description_10",
-      "_japanese": "【ライフ】5秒間 スコア<color=#66FF8C>{effects[0].value/100:F1}%UP</color>\n発動時にライフが900以上の場合\nスコア<color=#66FF8C>{effects[1].value/100:F1}%UP</color>",
+      "_japanese": "【ライフ】5秒間 スコア<color=#66FF8C>{effects[0].value/100:F1}%UP</color>\n発動時にLIFEが900以上の場合\nスコア<color=#66FF8C>{effects[1].value/100:F1}%UP</color>",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -56265,6 +57329,30 @@
       "_korean": ""
     },
     {
+      "_id": "LoginBonus_Name_14",
+      "_japanese": "クリスマス特別ログインボーナス",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "LoginBonus_Name_15",
+      "_japanese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」開催記念 特別ログインボーナス",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "LoginBonus_Name_17",
+      "_japanese": "クリスマス プレミアムログインボーナス",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Lyricist_Name_100001",
       "_japanese": "藤原優樹(SUPA LOVE)",
       "_english": "",
@@ -57065,6 +58153,14 @@
       "_korean": ""
     },
     {
+      "_id": "Lyricist_Name_100120",
+      "_japanese": "藤原優樹(SUPA LOVE)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "MemberGachaVoice_51",
       "_japanese": "私の……心の叫び……！",
       "_english": "",
@@ -57283,6 +58379,30 @@
     {
       "_id": "MemberGachaVoice_84",
       "_japanese": "光を……届けなきゃ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "MemberGachaVoice_86",
+      "_japanese": "今日は私がサンタさんだよ～！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "MemberGachaVoice_87",
+      "_japanese": "ふふ、綺麗だね",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "MemberGachaVoice_92",
+      "_japanese": "……伝わってるよ",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -57963,6 +59083,38 @@
     {
       "_id": "MemberSubtitle_85",
       "_japanese": "瞳の奥に抱えるもの",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "MemberSubtitle_86",
+      "_japanese": "プレゼント・フォー・ユー！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "MemberSubtitle_87",
+      "_japanese": "冬のひとひら",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "MemberSubtitle_88",
+      "_japanese": "街の灯りに照らされて",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "MemberSubtitle_92",
+      "_japanese": "Happy Birthday 26-27",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -59211,6 +60363,126 @@
     {
       "_id": "Mission_Description_SupportCardUniqueRank",
       "_japanese": "「{SupportCardId.SubTitle} {SupportCardId}」の上限解放段階を{AchievementCount}にしよう",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_Score",
+      "_japanese": "スコア{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_LiveClearLife",
+      "_japanese": "LIFEを{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_LiveClearJudgementOrLess",
+      "_japanese": "{NotesJudgement}判定以下を{AchievementCount}回以内でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_LiveClearMaxCombo",
+      "_japanese": "最大コンボ{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_BattleLiveRankOrHigher",
+      "_japanese": "みんなでライブで{AchievementCount}位以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_GekisouSectionJust",
+      "_japanese": "みんなでライブの撃奏区間(1回)でJUST数を{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_GekisouSectionCombo",
+      "_japanese": "みんなでライブの撃奏区間(1回)で撃奏COMBO数を{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_GekisouSectionLuck",
+      "_japanese": "みんなでライブの撃奏区間(1回)でLUCK ptを{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_LiveClearMaxCombo_FULL",
+      "_japanese": "FULL COMBOでライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_Score_Battle",
+      "_japanese": "みんなでライブでスコア{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_GekisouTotalJust",
+      "_japanese": "1回のライブでJUST数を{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_GekisouTotalCombo",
+      "_japanese": "1回のライブで撃奏COMBO数を{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_GekisouTotalLuck",
+      "_japanese": "1回のライブでLUCK ptを{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_GekisouScore",
+      "_japanese": "みんなでライブのスコア{AchievementCount}以上でライブクリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "TryMission_Description_LiveClearFull",
+      "_japanese": "FULL COMBOでライブクリア",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -60481,6 +61753,14 @@
       "_korean": ""
     },
     {
+      "_id": "Music_Tilte_100120",
+      "_japanese": "叶有灯",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Music_Category_1",
       "_japanese": "オリジナル",
       "_english": "Original",
@@ -61329,6 +62609,14 @@
       "_korean": ""
     },
     {
+      "_id": "Music_Phonetic_Tilte_100120",
+      "_japanese": "きゃんどる",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Music_Ruby_Tilte_100001",
       "_japanese": "<r=まよいうた>迷星叫</r>",
       "_english": "Music_Tilte_1",
@@ -62129,6 +63417,14 @@
       "_korean": ""
     },
     {
+      "_id": "Music_Ruby_Tilte_100120",
+      "_japanese": "<r=キャンドル>叶有灯</r>",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Option_Preset_Default_Name_1",
       "_japanese": "デフォルト",
       "_english": "",
@@ -62498,7 +63794,7 @@
     },
     {
       "_id": "Present_26",
-      "_japanese": "イベントランキング報酬です。",
+      "_japanese": "イベントptランキング報酬です。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -62602,7 +63898,7 @@
     },
     {
       "_id": "Present_33",
-      "_japanese": "イベント楽曲ランキング報酬です。",
+      "_japanese": "イベント楽曲スコアランキング報酬です。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -62683,6 +63979,22 @@
     {
       "_id": "Present_43",
       "_japanese": "システム障害に伴う補填です。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Present_44",
+      "_japanese": "ライブトライイベント トライLv.{0}の達成報酬です。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Present_45",
+      "_japanese": "ライブトライイベント トータルハイスコア{0}の達成報酬です。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -63003,6 +64315,22 @@
     {
       "_id": "Season_Pass_Description_Season_Pass_Name_13",
       "_japanese": "シーズンミッションパス Season 2プレミアムミッションパスが解放されます。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Season_Pass_Description_Season_Pass_Name_14",
+      "_japanese": "聖なる灯の下、迷い子たちはプレミアムミッションパスが解放されます。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Season_Pass_Description_Season_Pass_Name_15",
+      "_japanese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」開催記念 プレミアムミッションパスが解放されます。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -63425,6 +64753,22 @@
       "_korean": ""
     },
     {
+      "_id": "Season_Pass_Name_14",
+      "_japanese": "聖なる灯の下、迷い子たちはミッションパス",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Season_Pass_Name_15",
+      "_japanese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」開催記念 ミッションパス",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Shop_Name_2",
       "_japanese": "スター×120",
       "_english": "",
@@ -63745,6 +65089,54 @@
       "_korean": ""
     },
     {
+      "_id": "Shop_Name_46",
+      "_japanese": "聖なる灯の下、迷い子たちはプレミアムミッションパス",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Name_47",
+      "_japanese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」開催記念 プレミアムミッションパス",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Name_51",
+      "_japanese": "クリスマス SSR確定ガチャチケットパック",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Name_52",
+      "_japanese": "クリスマス 期間限定SSR確定ガチャチケットパック",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Name_53",
+      "_japanese": "クリスマス ステッカーパック",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Name_54",
+      "_japanese": "クリスマス プレミアムログインボーナスパック",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Shop_Description_2",
       "_japanese": "スター120個(有償120個)を購入できます。",
       "_english": "",
@@ -64059,6 +65451,54 @@
     {
       "_id": "Shop_Description_44",
       "_japanese": "スターガチャチケット、奇跡のクリスタル\nSPスキル強化チケットを購入できます。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Description_46",
+      "_japanese": "ミッションパスのプレミアムパスを購入できます。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Description_47",
+      "_japanese": "スター760個(有償760個)とミッションパスのプレミアムパスを購入できます。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Description_51",
+      "_japanese": "スター2490個(有償2400個+無償おまけ90個)と\nガチャチケットを購入できます。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Description_52",
+      "_japanese": "スター8450個(有償8000個+無償おまけ450個)と\nガチャチケットを購入できます。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Description_53",
+      "_japanese": "スター120個(有償120個)とステッカーを購入できます。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Shop_Description_54",
+      "_japanese": "スター400個(有償400個)とログインボーナス(無償1600個)を購入できます。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64538,7 +65978,7 @@
     },
     {
       "_id": "Shop_Warning_BuyLimitOnce",
-      "_japanese": "※「{NameTextId}」は、1回だけ購入することができます。",
+      "_japanese": "※「{NameTextId}」は、1回だけ購入することができます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64546,7 +65986,7 @@
     },
     {
       "_id": "Shop_Warning_BuyLimitCount",
-      "_japanese": "※「{NameTextId}」は、{LimitConsumeCount}回まで購入することができます。",
+      "_japanese": "※「{NameTextId}」は、{LimitConsumeCount}回まで購入することができます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64554,7 +65994,7 @@
     },
     {
       "_id": "Shop_Warning_GetDaily",
-      "_japanese": "※「{NameTextId}」は、1日に{LimitConsumeCount}回獲得することができます。",
+      "_japanese": "※「{NameTextId}」は、1日に{LimitConsumeCount}回獲得することができます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64562,7 +66002,7 @@
     },
     {
       "_id": "Shop_Warning_GetWeekly",
-      "_japanese": "※「{NameTextId}」は、1週間に{LimitConsumeCount}回獲得することができます。",
+      "_japanese": "※「{NameTextId}」は、1週間に{LimitConsumeCount}回獲得することができます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64570,7 +66010,7 @@
     },
     {
       "_id": "Shop_Warning_ResetDaily",
-      "_japanese": "※「{NameTextId}」は、毎日「{DailyResetTime}」にリセットされます。",
+      "_japanese": "※「{NameTextId}」は、毎日「{DailyResetTime}」にリセットされます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64578,7 +66018,7 @@
     },
     {
       "_id": "Shop_Warning_ResetWeekly",
-      "_japanese": "※「{NameTextId}」は、毎週{WeeklyResetDateTime}にリセットされます。",
+      "_japanese": "※「{NameTextId}」は、毎週{WeeklyResetDateTime}にリセットされます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64586,7 +66026,7 @@
     },
     {
       "_id": "Shop_Warning_GetMonthly",
-      "_japanese": "※「{NameTextId}」は、1ヶ月に{LimitConsumeCount}回獲得することができます。",
+      "_japanese": "※「{NameTextId}」は、1ヶ月に{LimitConsumeCount}回獲得することができます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64594,7 +66034,7 @@
     },
     {
       "_id": "Shop_Warning_ResetMonthly",
-      "_japanese": "※「{NameTextId}」は、{MonthlyResetDateTime}にリセットされます。",
+      "_japanese": "※「{NameTextId}」は、{MonthlyResetDateTime}にリセットされます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64602,7 +66042,7 @@
     },
     {
       "_id": "Shop_Warning_AddDirect",
-      "_japanese": "※購入したアイテムは、直接所持数に加算されます。",
+      "_japanese": "※購入したアイテムは、直接所持数に加算されます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64610,7 +66050,7 @@
     },
     {
       "_id": "Shop_Warning_OverflowPresent",
-      "_japanese": "※購入したアイテムが所持上限を超過する場合は、プレゼントに送られます。",
+      "_japanese": "※購入したアイテムが所持上限を超過する場合は、プレゼントに送られます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64618,7 +66058,7 @@
     },
     {
       "_id": "Shop_Warning_PassEffectDays",
-      "_japanese": "※ご購入から{ExpireDays}日間有効な特典は、「{NameTextId}」をご購入した日を含め、{ExpireDays}日間効果が得られます。",
+      "_japanese": "※ご購入から{ExpireDays}日間有効な特典は、「{NameTextId}」をご購入した日を含め、{ExpireDays}日間効果が得られます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64626,7 +66066,7 @@
     },
     {
       "_id": "Shop_Warning_PassDataTransfer",
-      "_japanese": "※データ引き継ぎを行った場合でも、購入情報は引き継がれ、継続して特典をお受け取りいただけます。",
+      "_japanese": "※データ引き継ぎを行った場合でも、購入情報は引き継がれ、継続して特典をお受け取りいただけます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64634,7 +66074,7 @@
     },
     {
       "_id": "Shop_Warning_PassExclusive",
-      "_japanese": "※「{NameTextId}」の有効期間中は他のプラン{SameGroupProductNames}を購入できません。",
+      "_japanese": "※「{NameTextId}」の有効期間中は他のプラン{SameGroupProductNames}を購入できません",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64642,7 +66082,7 @@
     },
     {
       "_id": "Shop_Warning_PassRepurchase",
-      "_japanese": "※「{NameTextId}」の有効期間中終了後、再度{SameGroupProductNames}のいずれかをご購入いただけます。",
+      "_japanese": "※「{NameTextId}」の有効期間中終了後、再度{SameGroupProductNames}のいずれかをご購入いただけます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64650,7 +66090,7 @@
     },
     {
       "_id": "Shop_Warning_PassExtend",
-      "_japanese": "※旧パスの有効期間中も「{NameTextId}」を新たに購入することで期間の延長をすることができます。効果は重複しませんので予めご了承ください。",
+      "_japanese": "※旧パスの有効期間中も「{NameTextId}」を新たに購入することで期間の延長をすることができます。効果は重複しませんので予めご了承ください",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64658,7 +66098,7 @@
     },
     {
       "_id": "Shop_Warning_ShopResetDaily",
-      "_japanese": "※「{NameTextId}」は、毎日「{ShopResetTime}」にリセットされます。",
+      "_japanese": "※「{NameTextId}」は、毎日「{ShopResetTime}」にリセットされます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64666,7 +66106,7 @@
     },
     {
       "_id": "Shop_Warning_ShopResetWeekly",
-      "_japanese": "※「{NameTextId}」は、毎週{ShopWeeklyResetDateTime}にリセットされます。",
+      "_japanese": "※「{NameTextId}」は、毎週{ShopWeeklyResetDateTime}にリセットされます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -64674,7 +66114,7 @@
     },
     {
       "_id": "Shop_Warning_ShopResetMonthly",
-      "_japanese": "※「{NameTextId}」は、{ShopMonthlyResetDateTime}にリセットされます。",
+      "_japanese": "※「{NameTextId}」は、{ShopMonthlyResetDateTime}にリセットされます",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -66545,6 +67985,14 @@
       "_korean": ""
     },
     {
+      "_id": "Stamp_Name_90",
+      "_japanese": "聖なる灯の下、迷い子たちは 報酬スタンプ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Story_Chapter_Description_1",
       "_japanese": "とある事情により遅れて羽丘女子学園に入学した愛音。\n校内でバンドが流行っていることを知り、クラスメイトの燈を\nバンドに誘おうとするが、燈は過去の傷を抱えたままで――",
       "_english": "",
@@ -66627,6 +68075,14 @@
     {
       "_id": "Story_Chapter_Description_11",
       "_japanese": "<Size=21>彗星ライジング一次審査に向け、音源を録音することになったmillsage。\n気合いが入る一同の中、朋花の蛍を見つめるまなざしはどこか尋常ではなく——</Size>",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Chapter_Description_13",
+      "_japanese": "RiNGのクリスマスライブに出演することになったMyGO!!!!!。\nクリスマスにちなんだ新曲を作ることになるが、燈にはわからないことがあり……",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -66723,6 +68179,14 @@
     {
       "_id": "Story_Chapter_Name_11",
       "_japanese": "光、ゆびのすきまから。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Chapter_Name_13",
+      "_japanese": "聖なる灯の下、迷い子たちは",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -68241,6 +69705,78 @@
       "_korean": ""
     },
     {
+      "_id": "Story_Episode_Description_1301",
+      "_japanese": "というわけでみんな、クリスマスライブ出るよ！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_1302",
+      "_japanese": "（クリスマスらしさって何だろう……？）",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_1303",
+      "_japanese": "クリスマスの特別さを伝えるなら、\nやっぱりみんなで回らないとね！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_1304",
+      "_japanese": "私にはクリスマスの特別さ、わからないのかも……",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_1305",
+      "_japanese": "よーし、それじゃあみんなクラッカー持って〜！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_1306",
+      "_japanese": "燈にはクリスマスってこんな風に見えてるんだ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_1307",
+      "_japanese": "私が感じたクリスマスも間違いじゃないのかもって……",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_1308",
+      "_japanese": "そうやってごねれば、私が折れると思ってない……？",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_1309",
+      "_japanese": "またいいライブにしよう",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Story_Episode_Description_3301",
       "_japanese": "26年誕生日：馬橋 心玖(10/4)",
       "_english": "",
@@ -68267,6 +69803,14 @@
     {
       "_id": "Story_Episode_Description_3304",
       "_japanese": "26年誕生日：高松 燈(11/22)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Story_Episode_Description_3305",
+      "_japanese": "26年誕生日：琴平 凪(12/10)",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -68627,6 +70171,14 @@
     {
       "_id": "Snap_Name_Ritsu_Arale_Yuno",
       "_japanese": "律&あられ&ユノ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Snap_Name_Rana_Taki",
+      "_japanese": "楽奈&立希",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -69123,6 +70675,38 @@
     {
       "_id": "SupportDiary_88",
       "_japanese": "あーもう　こうなると思った\n\n嬉しいことがあると　全力で喜んで\nほんと無邪気なんだから\n\n気持ちはわかるけど　私にまでやらせないでほしいな\n\nなんて言っても　まほろは絶対\n一緒にやろうって言ってくるだろうけど\n\n私だって　嬉しくないわけじゃないよ\n\nでも――\nたぶん　それだけじゃないから\n\nいや　やっぱ\n嬉しいってだけだったとしても\nばんざいは勘弁かな",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "SupportDiary_89",
+      "_japanese": "クリスマスの特別さ、かぁ……\n考えたことなかったけど\nこれでちゃんと伝わってるのかな～？\n\n……ま、でもみんな楽しそうだし？\nともりんも楽しそう……に見えるし！\n\nチキンもあるし！　ブッシュ・ド・ノエルもある！\n飾り付けも　きらきらで完璧だし！\nこれならきっと伝わるでしょ！\n\nこのパーティがともりんにとって\n特別な１日になったらいいな～！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "SupportDiary_90",
+      "_japanese": "道ゆく人、人\nみんな、楽しそう\n\n特別ってなんだろう\nらしさってなんだろう\nわからないから\nひとりで　立ち止まってる\n\nもしも　わかったら\nこの一部に　なれるのかな",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "SupportDiary_91",
+      "_japanese": "クリスマスマーケットなんて\n柄じゃなかったけど\n来てみたら案外、悪くないかも……\n\nこのサンタパンダとか　結構可愛いし……\nそのうちまた来てみてもいいかも……\n\n「なにみてるの？」\n「……うわぁ！」\n……今度来るとしても１人がいいかな",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "SupportDiary_92",
+      "_japanese": "Coming soon",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -69833,6 +71417,38 @@
       "_korean": ""
     },
     {
+      "_id": "SupportSubtitle_89",
+      "_japanese": "一口あげる！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "SupportSubtitle_90",
+      "_japanese": "行き交う人々",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "SupportSubtitle_91",
+      "_japanese": "野良猫は神出鬼没",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "SupportSubtitle_92",
+      "_japanese": "ピース＆グルーヴ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Support_Skill_Description_1",
       "_japanese": "セットしたメンバーのライブスキル発動時間<color=#66FF8C>{effects[0].value/1000:F2}秒</color>延長\n「{effects[1].con[0][0].targets[0].name}」メンバーの場合\nライブスキル発動時間<color=#66FF8C>{effects[1].value/1000:F2}秒</color>延長",
       "_english": "When you achieve {effects[0].tCon[0].values1[0]} PERFECT(s): Notes Score +{effects[0].value}% (Chance {effects[0].con[0].values1[0]}%)",
@@ -70338,7 +71954,7 @@
     },
     {
       "_id": "Support_Skill_Description_74",
-      "_japanese": "セットしたメンバーのライブスキル発動中、PERFECT{effects[0].cCon.values[0]}回ごとに\nスコア<color=#66FF8C>{effects[0].value/100:F0}%ずつ</color>UP（最大<color=#66FF8C>{effects[0].maxValue/100:F0}%</color>）\n「{effects[1].con[0][0].targets[0].name}」メンバーの場合\nPERFECT<color=#66FF8C>{effects[1].cCon.values[0]}回ごと</color>（最大<color=#66FF8C>{effects[1].maxValue/100:F0}%</color>）",
+      "_japanese": "セットしたメンバーのライブスキル発動中、PERFECT{effects[0].cCon.values[0]}回ごとに\nスコア<color=#66FF8C>{effects[0].value/100:F0}%ずつ</color>UP（最大<color=#66FF8C>{effects[0].maxValue/100:F0}%</color>）\n「{effects[1].con[0][0].targets[0].name}」メンバーの場合\nPERFECT{effects[1].cCon.values[0]}回ごと（最大<color=#66FF8C>{effects[1].maxValue/100:F0}%</color>）",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -70347,6 +71963,22 @@
     {
       "_id": "Support_Skill_Description_75",
       "_japanese": "BAD以下をGOODに変換(<color=#66FF8C>{effects[0].limitCount}回</color>まで)\n「{effects[1].con[0][0].targets[0].name}」メンバーの場合、<color=#66FF8C>{effects[1].limitCount}回</color>まで発動",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Support_Skill_Description_76",
+      "_japanese": "セットしたメンバーのライブスキル発動中、PERFECT{effects[0].cCon.values[0]}回ごとに\nスコア<color=#66FF8C>{effects[0].value/100:F0}%ずつ</color>UP（最大<color=#66FF8C>{effects[0].maxValue/100:F0}%</color>）\n「{effects[1].con[0][0].targets[0].name}」メンバーの場合\nPERFECT{effects[1].cCon.values[0]}回ごと（最大<color=#66FF8C>{effects[1].maxValue/100:F0}%</color>）",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Support_Skill_Description_77",
+      "_japanese": "BAD以下を出すと発動(1回まで)\n<color=#66FF8C>{effects[0].time:F1}秒間</color>BAD以下でもLIFEが減少しない\n「{effects[1].con[0][0].targets[0].name}」メンバーの場合\n<color=#66FF8C>{effects[1].time:F1}秒間</color>BAD以下でもLIFEが減少しない",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -70867,6 +72499,22 @@
     {
       "_id": "Support_Skill_Name_75",
       "_japanese": "COMBOサポート(MyGO!!!!!ボーナス)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Support_Skill_Name_76",
+      "_japanese": "PERFECTスコアUP(MyGO!!!!!ボーナス)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Support_Skill_Name_77",
+      "_japanese": "LIFE減少無効(MyGO!!!!!ボーナス)",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -74281,6 +75929,22 @@
       "_korean": ""
     },
     {
+      "_id": "Talk_Text_435",
+      "_japanese": "準備はできてるよね？　マイ・ファミリー！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Talk_Text_436",
+      "_japanese": "次は私たちの出番！　みんなで最高のライブにしよう！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Talk_Text_437",
       "_japanese": "ありがと〜！　ファミリーからのお祝いが一番嬉しい！",
       "_english": "",
@@ -74427,6 +76091,22 @@
     {
       "_id": "Talk_Text_455",
       "_japanese": "チョコ？　クラスメイトには作ったよ♪",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Talk_Text_456",
+      "_japanese": "替えの弦もあるし……うん、ライブの準備はOK",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Talk_Text_457",
+      "_japanese": "今日も騒がしくなりそう。ま、いつものことか",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -74585,6 +76265,22 @@
       "_korean": ""
     },
     {
+      "_id": "Talk_Text_477",
+      "_japanese": "ライブのことを考えると、心臓が破裂しそうです〜！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Talk_Text_478",
+      "_japanese": "も、もう本番……！　息の根が止まりそうです〜……！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Talk_Text_479",
       "_japanese": "へへへ……誕生日、覚えててくれたんですね〜",
       "_english": "",
@@ -74737,6 +76433,22 @@
       "_korean": ""
     },
     {
+      "_id": "Talk_Text_498",
+      "_japanese": "ちえりはもう準備万端です、すごいでしょう！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Talk_Text_499",
+      "_japanese": "ちえりのウルトラすごいドラムを見せてきます！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Talk_Text_500",
       "_japanese": "今日はちえりの誕生日。国民の祝日にします！",
       "_english": "",
@@ -74883,6 +76595,22 @@
     {
       "_id": "Talk_Text_518",
       "_japanese": "友達にチョコを配る文化があると、心玖に教わった",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Talk_Text_519",
+      "_japanese": "日々の積み重ねが本番の結果になる。母にそう教わった",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Talk_Text_520",
+      "_japanese": "今日は、どんな世界が見られるだろうか",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -78682,7 +80410,7 @@
     },
     {
       "_id": "ui_option_before_live_assist_mode_detail",
-      "_japanese": "リズムゲーム初心者におすすめです。\nプレイ状況に応じて判定を補助します。",
+      "_japanese": "リズムゲーム初心者におすすめです。\nノーツの判定を補助し、コンボが継続しやすくなります。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -79858,7 +81586,7 @@
     },
     {
       "_id": "ui_character_detail_character_max_rank",
-      "_japanese": "Lv上限です。",
+      "_japanese": "ランク上限です",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -81858,7 +83586,7 @@
     },
     {
       "_id": "ui_option_basic_live_assist_description",
-      "_japanese": "リズムゲーム初心者におすすめです。\nプレイ状況に応じて判定を補助します。",
+      "_japanese": "リズムゲーム初心者におすすめです。\nノーツの判定を補助し、コンボが継続しやすくなります。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -81874,7 +83602,7 @@
     },
     {
       "_id": "ui_option_basic_live_assist_info_message1",
-      "_japanese": "ONにするとノーツの判定が取りやすくなります。\n補助はプレイ状況に応じて変化し、判定精度が上がると補助が減ります。\n\nその他にもスライドがなぞりやすくなり、画面に触れていると自動でフリックします。",
+      "_japanese": "ONにするとノーツの判定が取りやすくなります。\n\nその他にもスライドがなぞりやすくなり、画面に触れていると自動でフリックします。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -81907,6 +83635,46 @@
     {
       "_id": "ui_option_basic_live_assist_info_attention2",
       "_japanese": "FULL COMBOとALL PERFECT判定は取得できません。",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_option_basic_live_assist_info_subtitle3",
+      "_japanese": "アシストレベル",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_option_basic_live_assist_info_message3",
+      "_japanese": "補助の強さを次の2種類から選べます。\n\n<b>・自動調整：プレイ状況に応じて補助の強さが変化します。判定精度が上がると補助が減ります。</b>\n\n<b>・最大固定：プレイ状況にかかわらず、常に最も強い補助がかかります。</b>",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_option_basic_live_assist_level",
+      "_japanese": "アシストレベル",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_option_basic_live_assist_level_auto",
+      "_japanese": "自動調整",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_option_basic_live_assist_level_fixed_max",
+      "_japanese": "最大固定",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -82210,7 +83978,7 @@
     },
     {
       "_id": "ui_option_detail_system_fc_ac_challenge_assist_infomation",
-      "_japanese": "オートリトライは以下の条件でライブを強制リスタートします。\n\n・FULL COMBO挑戦時：BAD以下の判定が発生\n・ALL PERFECT挑戦時：GREAT以下の判定が発生\n\nフリーライブのみで適用されます。\n一時停止中にOFFにすることも可能です。",
+      "_japanese": "オートリトライは以下の条件でライブを強制リスタートします。\n\n<b>・FULL COMBO挑戦時：BAD以下の判定が発生</b>\n<b>・ALL PERFECT挑戦時：GREAT以下の判定が発生</b>\n\nフリーライブのみで適用されます。\n一時停止中にOFFにすることも可能です。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -88578,7 +90346,7 @@
     },
     {
       "_id": "ui_title_event_ranking",
-      "_japanese": "スコアランキング",
+      "_japanese": "イベントランキング",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -88738,7 +90506,7 @@
     },
     {
       "_id": "ui_event_archievements",
-      "_japanese": "達成",
+      "_japanese": "累計イベントpt達成",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -93226,7 +94994,7 @@
     },
     {
       "_id": "ui_title_try_event",
-      "_japanese": "トライイベント",
+      "_japanese": "ライブトライイベント",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -93258,7 +95026,7 @@
     },
     {
       "_id": "ui_event_try_music",
-      "_japanese": "課題曲トライ",
+      "_japanese": "トライ楽曲",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -93490,7 +95258,7 @@
     },
     {
       "_id": "ui_try_type_battle",
-      "_japanese": "対戦トライ",
+      "_japanese": "撃奏トライ",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -93762,7 +95530,7 @@
     },
     {
       "_id": "ui_event_top_try_mission_all_cleared",
-      "_japanese": "すべてのトライ目標をクリアしました",
+      "_japanese": "すべてのトライ目標をクリアしました。",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -93971,6 +95739,222 @@
     {
       "_id": "ui_event_top_reward_card_detail_button",
       "_japanese": "メンバー/スナップ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_character_detail_character_max_level",
+      "_japanese": "Lv上限です",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_music_type_red",
+      "_japanese": "紅赤",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_music_type_blue",
+      "_japanese": "紺碧",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_music_type_green",
+      "_japanese": "翡翠",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_music_type_yellow",
+      "_japanese": "山吹",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_music_type_purple",
+      "_japanese": "紫苑",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_music_type_title",
+      "_japanese": "楽曲タイプ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_no_condition",
+      "_japanese": "指定なし",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_favorite_title",
+      "_japanese": "お気に入り",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_favorite_1",
+      "_japanese": "お気に入り1",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_favorite_2",
+      "_japanese": "お気に入り2",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_favorite_3",
+      "_japanese": "お気に入り3",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_difficulty_title",
+      "_japanese": "難易度",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_music_level_title",
+      "_japanese": "楽曲レベル",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_title",
+      "_japanese": "プレイ状況",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_not_cleared",
+      "_japanese": "未クリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_not_cleared_ss",
+      "_japanese": "未スコアSS",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_not_full_combo",
+      "_japanese": "未FULL COMBO",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_not_all_perfect",
+      "_japanese": "未ALL PERFECT",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_cleared",
+      "_japanese": "クリア",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_cleared_ss",
+      "_japanese": "スコアSS",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_full_combo",
+      "_japanese": "FULL COMBO",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_play_status_all_perfect",
+      "_japanese": "ALL PERFECT",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_music_tag_title",
+      "_japanese": "楽曲タグ",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_live_effect_title",
+      "_japanese": "ライブ演出",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_live_effect_has_mv",
+      "_japanese": "MVあり",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_live_music_select_filter_reset_button",
+      "_japanese": "リセット",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -94291,6 +96275,14 @@
     {
       "_id": "ui_vip_bonus_value_time_seconds",
       "_japanese": "s",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "ui_vip_rank_up_reward_title",
+      "_japanese": "RANK UP報酬",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",

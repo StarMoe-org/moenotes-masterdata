@@ -67,31 +67,31 @@
       }
     },
     "jp": {
-      "version": "1.2.0.100/b4cd892e41d10a1da982a36544ec4c72",
-      "resource_version": "1.2.0.100",
-      "resource_hash": "0e6bf05bbea883d85b56f991784f0da5",
+      "version": "1.3.0.100/9929ef221cc189e47b9e73046505300e",
+      "resource_version": "1.3.0.100",
+      "resource_hash": "df823557f5e2e4853de2bf3e3f9292ba",
       "resource_version_source": "x-asset-version",
-      "client_version": "1.2.0",
+      "client_version": "1.3.0",
       "upstream": {
         "api_root": "https://api.bang-dream-on.jp",
         "cdn_root": "https://static.bang-dream-on.jp",
         "source": "version_response_headers"
       },
-      "verified_at": "2026-12-02T02:57:38.043904+00:00",
-      "table_count": 248,
-      "record_count": 51949,
-      "manifest_sha256": "22cde7da7eaa9739f5c476e301f5e8dcfe303e753ef4e97a715bcbe36d5988b4",
+      "verified_at": "2026-12-09T09:12:37.188276+00:00",
+      "table_count": 249,
+      "record_count": 53178,
+      "manifest_sha256": "2077e0591687582ad86cc50c8bab6d95fdab9c1ad0f061f0e03c13ebdfd5080e",
       "snapshot_path": "jp",
       "data_path": "jp",
       "assets": {
         "provider": "jp",
         "platform": "Android",
-        "version": "1.2.0.100",
-        "hash": "0e6bf05bbea883d85b56f991784f0da5",
-        "catalog_url": "https://static.bang-dream-on.jp/asset/1.2.0.100/Android/0e6bf05bbea883d85b56f991784f0da5/catalog_main.bin",
-        "bundle_root": "https://static.bang-dream-on.jp/asset/1.2.0.100/Android/0e6bf05bbea883d85b56f991784f0da5",
+        "version": "1.3.0.100",
+        "hash": "df823557f5e2e4853de2bf3e3f9292ba",
+        "catalog_url": "https://static.bang-dream-on.jp/asset/1.3.0.100/Android/df823557f5e2e4853de2bf3e3f9292ba/catalog_main.bin",
+        "bundle_root": "https://static.bang-dream-on.jp/asset/1.3.0.100/Android/df823557f5e2e4853de2bf3e3f9292ba",
         "api_root": "https://api.bang-dream-on.jp",
-        "client_version": "1.2.0"
+        "client_version": "1.3.0"
       }
     }
   }
