@@ -971,6 +971,24 @@
       "_costumeID": 103,
       "_isDefault": false,
       "_live2dPath": "001_live/live2d_tomori_001_birthday2627_01/model/live2d_tomori_001_birthday2627_01"
+    },
+    {
+      "_id": 18102,
+      "_characterID": 18,
+      "_groupID": 80,
+      "_costumeType": 1,
+      "_costumeID": 102,
+      "_isDefault": false,
+      "_live2dPath": "018_live/live2d_nagi_018_birthday2627_01_low/model/live2d_nagi_018_birthday2627_01_low"
+    },
+    {
+      "_id": 18103,
+      "_characterID": 18,
+      "_groupID": 80,
+      "_costumeType": 2,
+      "_costumeID": 103,
+      "_isDefault": false,
+      "_live2dPath": "018_live/live2d_nagi_018_birthday2627_01/model/live2d_nagi_018_birthday2627_01"
     }
   ]
 }

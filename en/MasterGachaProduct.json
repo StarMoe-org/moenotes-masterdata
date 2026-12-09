@@ -164,7 +164,7 @@
       "_resetType": 1,
       "_limitConsumeCount": 0,
       "_gachaPoint": 0,
-      "_appealImageAsset": "",
+      "_appealImageAsset": "guarantee_sr",
       "_ratesLabelTextId": "gacha_rates_label_draw_ten",
       "_monthlyPassIds": []
     },
@@ -200,7 +200,7 @@
       "_resetType": 1,
       "_limitConsumeCount": 0,
       "_gachaPoint": 0,
-      "_appealImageAsset": "",
+      "_appealImageAsset": "guarantee_ssr",
       "_ratesLabelTextId": "gacha_rates_label_draw_ten",
       "_monthlyPassIds": []
     },
@@ -458,6 +458,24 @@
       "_gachaPoint": 0,
       "_appealImageAsset": "guarantee_limitedssr",
       "_ratesLabelTextId": "gacha_rates_label_draw_one",
+      "_monthlyPassIds": []
+    },
+    {
+      "_id": 26,
+      "_drawCountType": 1,
+      "_drawCount": 10,
+      "_itemType": 2,
+      "_price": 10,
+      "_firstTimePrice": 0,
+      "_ensuredCount": 1,
+      "_ensuredType": 1,
+      "_ensuredRarity": 3,
+      "_isEnsuredNew": false,
+      "_resetType": 1,
+      "_limitConsumeCount": 0,
+      "_gachaPoint": 0,
+      "_appealImageAsset": "guarantee_sr",
+      "_ratesLabelTextId": "gacha_rates_label_draw_ten",
       "_monthlyPassIds": []
     }
   ]

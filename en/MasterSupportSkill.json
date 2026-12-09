@@ -526,6 +526,20 @@
       "_displaySkillCategories": []
     },
     {
+      "_id": 76,
+      "_nameTextID": "Support_Skill_Name_76",
+      "_descriptionTextFormatID": "Support_Skill_Description_76",
+      "_skillIconID": 7,
+      "_displaySkillCategories": []
+    },
+    {
+      "_id": 77,
+      "_nameTextID": "Support_Skill_Name_77",
+      "_descriptionTextFormatID": "Support_Skill_Description_77",
+      "_skillIconID": 14,
+      "_displaySkillCategories": []
+    },
+    {
       "_id": 1002,
       "_nameTextID": "Support_Skill_Name_1",
       "_descriptionTextFormatID": "Support_Skill_Description_1",

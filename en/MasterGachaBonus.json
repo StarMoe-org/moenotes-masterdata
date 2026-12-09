@@ -59,6 +59,30 @@
       "_bonusDrawTiming": 1,
       "_requiredGachaDrawCount": 1,
       "_bonusDrawCount": 1
+    },
+    {
+      "_id": 11,
+      "_bonusDrawTiming": 1,
+      "_requiredGachaDrawCount": 1,
+      "_bonusDrawCount": 1
+    },
+    {
+      "_id": 12,
+      "_bonusDrawTiming": 1,
+      "_requiredGachaDrawCount": 1,
+      "_bonusDrawCount": 1
+    },
+    {
+      "_id": 13,
+      "_bonusDrawTiming": 1,
+      "_requiredGachaDrawCount": 1,
+      "_bonusDrawCount": 1
+    },
+    {
+      "_id": 14,
+      "_bonusDrawTiming": 1,
+      "_requiredGachaDrawCount": 1,
+      "_bonusDrawCount": 1
     }
   ]
 }

@@ -8001,6 +8001,78 @@
       "_playbackMode": 0
     },
     {
+      "_id": 11009,
+      "_sheetName": "adv_script_eventstory_13_01",
+      "_advEpisodeAsset": "adv_script_eventstory_13_01",
+      "_titleTextId": "Chapter_Title_1010",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11010,
+      "_sheetName": "adv_script_eventstory_13_02",
+      "_advEpisodeAsset": "adv_script_eventstory_13_02",
+      "_titleTextId": "Chapter_Title_1011",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11011,
+      "_sheetName": "adv_script_eventstory_13_03",
+      "_advEpisodeAsset": "adv_script_eventstory_13_03",
+      "_titleTextId": "Chapter_Title_1012",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11012,
+      "_sheetName": "adv_script_eventstory_13_04",
+      "_advEpisodeAsset": "adv_script_eventstory_13_04",
+      "_titleTextId": "Chapter_Title_1013",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11013,
+      "_sheetName": "adv_script_eventstory_13_05",
+      "_advEpisodeAsset": "adv_script_eventstory_13_05",
+      "_titleTextId": "Chapter_Title_1014",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11014,
+      "_sheetName": "adv_script_eventstory_13_06",
+      "_advEpisodeAsset": "adv_script_eventstory_13_06",
+      "_titleTextId": "Chapter_Title_1015",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11015,
+      "_sheetName": "adv_script_eventstory_13_07",
+      "_advEpisodeAsset": "adv_script_eventstory_13_07",
+      "_titleTextId": "Chapter_Title_1016",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11016,
+      "_sheetName": "adv_script_anotherstory_11016",
+      "_advEpisodeAsset": "adv_script_anotherstory_11016",
+      "_titleTextId": "Chapter_Title_1017",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11017,
+      "_sheetName": "adv_script_anotherstory_11017",
+      "_advEpisodeAsset": "adv_script_anotherstory_11017",
+      "_titleTextId": "Chapter_Title_1018",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
       "_id": 11198,
       "_sheetName": "adv_script_surprise_11198",
       "_advEpisodeAsset": "adv_script_surprise_11198",
@@ -8029,6 +8101,14 @@
       "_sheetName": "adv_script_surprise_11201",
       "_advEpisodeAsset": "adv_script_surprise_11201",
       "_titleTextId": "Chapter_Title_1202",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11202,
+      "_sheetName": "adv_script_surprise_11202",
+      "_advEpisodeAsset": "adv_script_surprise_11202",
+      "_titleTextId": "Chapter_Title_1203",
       "_rubyTitleTextId": "",
       "_playbackMode": 0
     },
