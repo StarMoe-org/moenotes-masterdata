@@ -48,6 +48,27 @@
       "_order": 7,
       "_startAt": "2026/11/27 17:00:00",
       "_endAt": "2026/12/04 14:59:59"
+    },
+    {
+      "_id": 8,
+      "_imageAsset": "Image/HomeLanding/Event/HomeLanding_Event_00008",
+      "_order": 8,
+      "_startAt": "2026/12/09 12:00:00",
+      "_endAt": "2026/12/18 14:59:59"
+    },
+    {
+      "_id": 9,
+      "_imageAsset": "Image/HomeLanding/Promo/HomeLanding_Shop_00051",
+      "_order": 9,
+      "_startAt": "2026/12/09 12:00:00",
+      "_endAt": "2026/12/18 14:59:59"
+    },
+    {
+      "_id": 10,
+      "_imageAsset": "Image/HomeLanding/Gacha/HomeLanding_SpSeal_00001",
+      "_order": 10,
+      "_startAt": "2026/12/09 12:00:00",
+      "_endAt": ""
     }
   ]
 }

@@ -10,7 +10,8 @@
       "_acceptText": false,
       "_acceptStamp": true,
       "_acceptEntertain": true,
-      "_acceptGachaResult": "TRUE"
+      "_acceptGachaResult": true,
+      "_acceptLiveResult": true
     }
   ]
 }

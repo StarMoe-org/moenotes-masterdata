@@ -796,6 +796,18 @@
         46
       ],
       "_maxCumulativeCount": 12
+    },
+    {
+      "_id": 74,
+      "_skillCumulativeConditionType": 3000,
+      "_conditionValues": [
+        1
+      ],
+      "_conditionTargetIDs": [
+        51,
+        53
+      ],
+      "_maxCumulativeCount": 2
     }
   ]
 }

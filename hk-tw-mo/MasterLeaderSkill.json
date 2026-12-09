@@ -421,6 +421,30 @@
       "_skillIconID": 16
     },
     {
+      "_id": 71,
+      "_nameTextID": "Leader_Skill_Name_71",
+      "_descriptionTextFormatID": "Leader_Skill_Name_Description_71",
+      "_skillIconID": 16
+    },
+    {
+      "_id": 72,
+      "_nameTextID": "Leader_Skill_Name_72",
+      "_descriptionTextFormatID": "Leader_Skill_Name_Description_72",
+      "_skillIconID": 18
+    },
+    {
+      "_id": 73,
+      "_nameTextID": "Leader_Skill_Name_73",
+      "_descriptionTextFormatID": "Leader_Skill_Name_Description_73",
+      "_skillIconID": 18
+    },
+    {
+      "_id": 74,
+      "_nameTextID": "Leader_Skill_Name_74",
+      "_descriptionTextFormatID": "Leader_Skill_Name_Description_74",
+      "_skillIconID": 20
+    },
+    {
       "_id": 90001,
       "_nameTextID": "Leader_Skill_Name_90001",
       "_descriptionTextFormatID": "Leader_Skill_Name_Description_90001",

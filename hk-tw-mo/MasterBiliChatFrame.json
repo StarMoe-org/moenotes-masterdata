@@ -142,6 +142,17 @@
       "_startAt": "2026/10/28 00:00:00",
       "_endAt": "2046/07/01 00:00:00",
       "_isShowWhenLocked": true
+    },
+    {
+      "_id": 1008,
+      "_assetName": "BiliUI/BiliChatFrame/Chat_Frame_1008",
+      "_skinNameTextId": "ChatFrameName_1008",
+      "_skinDescTextId": "ChatFrameDesc_1008",
+      "_isInitialOwnership": false,
+      "_iconAssetPath": "BiliUI/BiliChatResourceIcon/IconFrame",
+      "_startAt": "2026/12/09 12:00:00",
+      "_endAt": "2046/07/01 00:00:00",
+      "_isShowWhenLocked": true
     }
   ]
 }

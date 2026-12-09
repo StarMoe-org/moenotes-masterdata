@@ -1363,10 +1363,34 @@
       "_resourceCount": 1
     },
     {
+      "_id": 228,
+      "_resourceType": 17,
+      "_resourceId": 20000221,
+      "_resourceCount": 1
+    },
+    {
       "_id": 229,
       "_resourceType": 18,
       "_resourceId": 31,
       "_resourceCount": 1
+    },
+    {
+      "_id": 230,
+      "_resourceType": 3,
+      "_resourceId": 92,
+      "_resourceCount": 1
+    },
+    {
+      "_id": 231,
+      "_resourceType": 3,
+      "_resourceId": 92,
+      "_resourceCount": 2
+    },
+    {
+      "_id": 232,
+      "_resourceType": 1,
+      "_resourceId": 32,
+      "_resourceCount": 130
     }
   ]
 }

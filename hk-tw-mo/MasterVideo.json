@@ -1201,13 +1201,13 @@
       "_displayNameTextId": ""
     },
     {
-      "_id": 1000000101,
-      "_assetName": "live/MV/music_mv_002_100107",
+      "_id": 1000000030,
+      "_assetName": "HomeLanding/Gacha/home_gacha_00030",
       "_autoStop": false,
       "_width": 1920,
-      "_height": 1080,
+      "_height": 1440,
       "_hasAudio": false,
-      "_overrideShaderName": "Sirius/Live/LiveSofdecPrimeYuv",
+      "_overrideShaderName": "",
       "_displayNameTextId": ""
     },
     {
@@ -1218,6 +1218,16 @@
       "_height": 1440,
       "_hasAudio": false,
       "_overrideShaderName": "",
+      "_displayNameTextId": ""
+    },
+    {
+      "_id": 1000000101,
+      "_assetName": "live/MV/music_mv_002_100107",
+      "_autoStop": false,
+      "_width": 1920,
+      "_height": 1080,
+      "_hasAudio": false,
+      "_overrideShaderName": "Sirius/Live/LiveSofdecPrimeYuv",
       "_displayNameTextId": ""
     }
   ]

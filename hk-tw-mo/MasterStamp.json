@@ -1089,6 +1089,20 @@
       "_endAt": ""
     },
     {
+      "_id": 90,
+      "_nameTextId": "Stamp_Name_90",
+      "_stampCategory": 3,
+      "_priority": 90,
+      "_characterIds": [
+        2
+      ],
+      "_isInitialOwnership": false,
+      "_stampAsset": "Stamp/illust/stamp_illust_anon_003",
+      "_voiceAsset": "",
+      "_startAt": "2026/12/09 12:00:00",
+      "_endAt": ""
+    },
+    {
       "_id": 1000000001,
       "_nameTextId": "Stamp_Name_1000000001",
       "_stampCategory": 2,

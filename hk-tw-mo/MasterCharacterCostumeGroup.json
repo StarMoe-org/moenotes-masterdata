@@ -789,6 +789,16 @@
       "_isChangeable": true,
       "_specialConditionMemberCardId": 82,
       "_startAt": "2026/11/22 0:00:00"
+    },
+    {
+      "_id": 80,
+      "_characterID": 18,
+      "_costumeNameTextId": "Costume_Name_Birthday_2627",
+      "_iconPath": "Character/costume/18/icon_costume_birthday_2627",
+      "_isInitial": false,
+      "_isChangeable": true,
+      "_specialConditionMemberCardId": 92,
+      "_startAt": "2026/12/10 0:00:00"
     }
   ]
 }
