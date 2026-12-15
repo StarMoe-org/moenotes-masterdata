@@ -1,6 +1,6 @@
 {
-    "version": "942eb22fedbb47397a5153774cdbfe3e",
-    "releaseVersion": "1.3.0.100",
+    "version": "4abd2c47a16b5b991869e599703ccdb6",
+    "releaseVersion": "1.3.0.200",
     "files": [
         {
             "name": "MasterAdv.bin",
@@ -294,7 +294,7 @@
         },
         {
             "name": "MasterDegree.bin",
-            "hash": "3c1f164c9dadb9dc5b89779cdd70e7e33778204d13da2f20f4614fd65e658bca",
+            "hash": "14cb8470282c9dfa4fe093ab02f8ac87b8f4ac576959c0d73988b246f19dffe9",
             "size": 13888
         },
         {
@@ -379,7 +379,7 @@
         },
         {
             "name": "MasterGacha.bin",
-            "hash": "b8f95c711ba55ef62d3c52270c3c8b2ca07b2ea72eb1031ca23d027849b3b2cb",
+            "hash": "727a678e73094a7cd2fe65cffede79b2bf2e994f4d0c8d825560e83113b51f4f",
             "size": 2368
         },
         {
@@ -494,7 +494,7 @@
         },
         {
             "name": "MasterHomeBanner.bin",
-            "hash": "99cad3ec184259ad2283eaaa0413dc2987b592be12fe799cc32dc01766f9e09e",
+            "hash": "61d4397a73b8b2937686a25f35477f814024eb2c938d0c7b57dc065323e2c866",
             "size": 1504
         },
         {
@@ -684,8 +684,8 @@
         },
         {
             "name": "MasterLiveMusic.bin",
-            "hash": "52bada585e7afd4b23837e25f2087ee42ca6bfad4c5c536f685dd1378261d1e6",
-            "size": 8928
+            "hash": "c6933f6c813918d0ab557e043f36a0e7cb6c3a03378fd926a064b69f3ac76184",
+            "size": 9024
         },
         {
             "name": "MasterLiveMusicAnotherVocal.bin",
@@ -724,13 +724,13 @@
         },
         {
             "name": "MasterLiveMusicReleaseEffect.bin",
-            "hash": "17aceca6f04ddbd57efd9f42d7c46c82cd5ade0346215f62ca68d9c72f633a9e",
+            "hash": "599a692c2a6b3afc4923970a1be249f5651be836e6b78d4b78bfae62907f3ffa",
             "size": 416
         },
         {
             "name": "MasterLiveMusicScore.bin",
-            "hash": "158e9712cc9947351407830c66a28003c0c9c645b67da6a8571dd404907e7aed",
-            "size": 4896
+            "hash": "cd28837c96d56406278e33cdc1aee80b2cc0935b61a6ee21995c380529054ba8",
+            "size": 4960
         },
         {
             "name": "MasterLiveMusicScoreReward.bin",
@@ -769,8 +769,8 @@
         },
         {
             "name": "MasterLiveScoreRank.bin",
-            "hash": "3910716968c8195785015a29041c742b50bcb1930fa2da84b8c0dfa95fc81d79",
-            "size": 9728
+            "hash": "639874d3bcce31c83204207b9cbce88b4a788715ad9de293c87f36110380b6f6",
+            "size": 9824
         },
         {
             "name": "MasterLiveSe.bin",
@@ -889,8 +889,8 @@
         },
         {
             "name": "MasterMission.bin",
-            "hash": "5fdd578ca8cce6a4157a15e68180182fb5d93c143c3dc3205ac903409d48b9e7",
-            "size": 11104
+            "hash": "b42a6b32a67da3c5ec1b38b2a66032733967691bc0ad1cca07ab77976706158f",
+            "size": 11136
         },
         {
             "name": "MasterMissionLiveChapter.bin",
@@ -914,7 +914,7 @@
         },
         {
             "name": "MasterMissionReward.bin",
-            "hash": "a5ee0040397e4f01e9e5d12e3ecb7c1502ce034aba965c638acd13e0312a1452",
+            "hash": "6857e8f9a23aafd5697fddaa8c4018f202ecafd2e3868b87713aa0a8086ef603",
             "size": 3904
         },
         {
@@ -1019,7 +1019,7 @@
         },
         {
             "name": "MasterPromoVideoLanding.bin",
-            "hash": "2d194f017161c336796052be1ec7c8fbed8bc486e856dc5f79cf0cae464114e8",
+            "hash": "27a3c56e733e79c1008d36fd764fc845f478cb2d6d78d4e893c0dbeda566df52",
             "size": 352
         },
         {
@@ -1124,12 +1124,12 @@
         },
         {
             "name": "MasterSound.bin",
-            "hash": "8e3611abbd49a2935d463d4b8a52e471ca74bbb64f8fb663f6183dbe43811c48",
-            "size": 33280
+            "hash": "17b067d81036c9ebbf5e2389666a77b5c5bb54b239591fc150a5f090ecf75550",
+            "size": 33312
         },
         {
             "name": "MasterSoundCueSheet.bin",
-            "hash": "a2cc280de3ae1623ea328d55784380e4b8e36785302b8255c1f243367d094912",
+            "hash": "1574833824bd2b5e9531d8f040bbff6a2625089491a8e792c8a6355b03626795",
             "size": 4096
         },
         {
@@ -1209,8 +1209,8 @@
         },
         {
             "name": "MasterText.bin",
-            "hash": "81cbf2cffc393cd44822b9bf9f57523670721dfea23047242a8ae6ee821d1132",
-            "size": 1046656
+            "hash": "3a1e4faae2dffbcd73160520dce3929a7837246c002e0f3af9295038bf973ade",
+            "size": 1046400
         },
         {
             "name": "MasterTitle.bin",

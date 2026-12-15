@@ -2827,6 +2827,34 @@
       "_musicScoreLevel": 19,
       "_musicScoreDisplayLevel": 19.0,
       "_fullComboCount": 560
+    },
+    {
+      "_id": 10012100,
+      "_musicScoreTextFileName": "0121/0121_00",
+      "_musicScoreLevel": 10,
+      "_musicScoreDisplayLevel": 10.0,
+      "_fullComboCount": 343
+    },
+    {
+      "_id": 10012101,
+      "_musicScoreTextFileName": "0121/0121_01",
+      "_musicScoreLevel": 15,
+      "_musicScoreDisplayLevel": 15.0,
+      "_fullComboCount": 491
+    },
+    {
+      "_id": 10012102,
+      "_musicScoreTextFileName": "0121/0121_02",
+      "_musicScoreLevel": 21,
+      "_musicScoreDisplayLevel": 21.0,
+      "_fullComboCount": 660
+    },
+    {
+      "_id": 10012103,
+      "_musicScoreTextFileName": "0121/0121_03",
+      "_musicScoreLevel": 29,
+      "_musicScoreDisplayLevel": 29.0,
+      "_fullComboCount": 1077
     }
   ]
 }
