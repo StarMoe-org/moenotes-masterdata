@@ -9032,6 +9032,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 1300000000121,
+      "_category": 0,
+      "_soundCueSheetID": 1300000000121,
+      "_cueName": "A_DIVINE",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": true,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 1400000000001,
       "_category": 0,
       "_soundCueSheetID": 1400000000001,
@@ -10136,6 +10147,17 @@
       "_category": 0,
       "_soundCueSheetID": 1400000000120,
       "_cueName": "M_Candle_short",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 1400000000121,
+      "_category": 0,
+      "_soundCueSheetID": 1400000000121,
+      "_cueName": "A_DIVINE_short",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,

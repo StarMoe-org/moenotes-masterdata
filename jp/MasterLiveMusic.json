@@ -6274,6 +6274,67 @@
       "_comboNormalLiveMusicRewardID": 7,
       "_comboHardLiveMusicRewardID": 8,
       "_comboExpertLiveMusicRewardID": 9
+    },
+    {
+      "_id": 100121,
+      "_phoneticTextID": "Music_Phonetic_Tilte_100121",
+      "_rubyTitleTextID": "Music_Ruby_Tilte_100121",
+      "_sortOrder": 10210121,
+      "_titleTextID": "Music_Tilte_100121",
+      "_bandIDs": [
+        2
+      ],
+      "_bandNameTextID": "",
+      "_vocalCharacterIDs": [
+        6
+      ],
+      "_musicType": 1,
+      "_musicCategories": [
+        1
+      ],
+      "_bestMusicTagIDs": [
+        2
+      ],
+      "_musicSoundID": 1300000000121,
+      "_jingleSoundID": 1400000000121,
+      "_easyID": 10012100,
+      "_normalID": 10012101,
+      "_hardID": 10012102,
+      "_expertID": 10012103,
+      "_liveScoreRankGroup": 1100121,
+      "_defaultUnlock": true,
+      "_unlockConditionID": 0,
+      "_liveMusicPenLightColorID": 201,
+      "_startAt": "2026/12/16 15:00:00",
+      "_lyricistTextID": "Lyricist_Name_100121",
+      "_composerTextID": "Composer_Name_100121",
+      "_arrangerTextID": "Arranger_Name_100121",
+      "_jacketAssetName": "jkt_002_100121",
+      "_musicVideoIDs": [],
+      "_vjVideoPattern": 3,
+      "_anotherVocalIDs": [],
+      "_scoreRankRewardGroup": 1,
+      "_comboRewardGroup": 1,
+      "_gekisouMission1": 2,
+      "_gekisouMission2": 2,
+      "_gekisouMission3": 2,
+      "_gekisouCallSe": 1,
+      "_backgroundCameraType": 1,
+      "_musicLightColorIDNormal": 3,
+      "_musicLightColorIDChorus": 3,
+      "_lazerLightMotionNormal": 3,
+      "_lazerLightMotionChorus": 3,
+      "_stageLightMotionNormal": 3,
+      "_stageLightMotionChorus": 3,
+      "_scoreCLiveMusicRewardID": 1,
+      "_scoreBLiveMusicRewardID": 2,
+      "_scoreALiveMusicRewardID": 3,
+      "_scoreSLiveMusicRewardID": 4,
+      "_scoreSSLiveMusicRewardID": 5,
+      "_comboEasyLiveMusicRewardID": 6,
+      "_comboNormalLiveMusicRewardID": 7,
+      "_comboHardLiveMusicRewardID": 8,
+      "_comboExpertLiveMusicRewardID": 9
     }
   ]
 }

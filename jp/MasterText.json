@@ -10425,6 +10425,14 @@
       "_korean": ""
     },
     {
+      "_id": "Arranger_Name_100121",
+      "_japanese": "高橋涼(SUPA LOVE)",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "AutoPostPresent_1",
       "_japanese": "事前登録10万人達成のプレゼントです。",
       "_english": "",
@@ -21377,6 +21385,14 @@
       "_korean": ""
     },
     {
+      "_id": "Composer_Name_100121",
+      "_japanese": "高橋涼(SUPA LOVE)、Diggy-MO’",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Content_Name_1",
       "_japanese": "スタジオ練習",
       "_english": "",
@@ -29177,6 +29193,14 @@
       "_korean": ""
     },
     {
+      "_id": "Degree_Description_10000135",
+      "_japanese": "「DIVINE」を100回クリアで獲得",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Degree_Name_10000001",
       "_japanese": "[ステッカー]迷星叫ジャケット",
       "_english": "",
@@ -29979,6 +30003,14 @@
     {
       "_id": "Degree_Name_10000134",
       "_japanese": "[ステッカー]叶有灯ジャケット",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Degree_Name_10000135",
+      "_japanese": "[ステッカー]DIVINEジャケット",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -58161,6 +58193,14 @@
       "_korean": ""
     },
     {
+      "_id": "Lyricist_Name_100121",
+      "_japanese": "Diggy-MO’",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "MemberGachaVoice_51",
       "_japanese": "私の……心の叫び……！",
       "_english": "",
@@ -61761,6 +61801,14 @@
       "_korean": ""
     },
     {
+      "_id": "Music_Tilte_100121",
+      "_japanese": "DIVINE",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Music_Category_1",
       "_japanese": "オリジナル",
       "_english": "Original",
@@ -62617,6 +62665,14 @@
       "_korean": ""
     },
     {
+      "_id": "Music_Phonetic_Tilte_100121",
+      "_japanese": "でぃゔぁいん",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Music_Ruby_Tilte_100001",
       "_japanese": "<r=まよいうた>迷星叫</r>",
       "_english": "Music_Tilte_1",
@@ -63419,6 +63475,14 @@
     {
       "_id": "Music_Ruby_Tilte_100120",
       "_japanese": "<r=キャンドル>叶有灯</r>",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "Music_Ruby_Tilte_100121",
+      "_japanese": "DIVINE",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
