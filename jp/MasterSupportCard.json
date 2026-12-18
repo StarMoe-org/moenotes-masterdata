@@ -21,6 +21,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 31,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -44,6 +45,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 31002,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -67,6 +69,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 1,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -90,6 +93,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 1004,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -113,6 +117,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 16,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -136,6 +141,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 17,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -159,6 +165,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 2,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -182,6 +189,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 32,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -205,6 +213,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 17009,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -228,6 +237,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 2010,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -251,6 +261,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 33,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -274,6 +285,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 3,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -297,6 +309,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 18,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -320,6 +333,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 33014,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -343,6 +357,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 3015,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -366,6 +381,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 4,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -389,6 +405,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 34,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -412,6 +429,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 19,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -435,6 +453,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 19019,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -458,6 +477,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 34020,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -481,6 +501,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 5,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -504,6 +525,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 35,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -527,6 +549,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 20,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -550,6 +573,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 35024,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -573,6 +597,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 5025,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -596,6 +621,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 56,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -619,6 +645,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 76,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -642,6 +669,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 36,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -665,6 +693,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 76029,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -688,6 +717,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 36030,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -711,6 +741,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 47,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -734,6 +765,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 47032,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -757,6 +789,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 37,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -780,6 +813,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 22,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -803,6 +837,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 87,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -826,6 +861,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 88,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -849,6 +885,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 68,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -872,6 +909,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 78,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -895,6 +933,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 8,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -918,6 +957,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 38,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -941,6 +981,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 9,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -964,6 +1005,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 69,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -987,6 +1029,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 89,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1010,6 +1053,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 99,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1033,6 +1077,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 24,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1056,6 +1101,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 40,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1079,6 +1125,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 40047,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1102,6 +1149,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 80,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1125,6 +1173,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 50,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1148,6 +1197,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 90,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1175,6 +1225,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 41,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1199,6 +1250,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 81,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1226,6 +1278,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 27,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1250,6 +1303,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 52,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1277,6 +1331,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 43,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1302,6 +1357,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 13,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1325,6 +1381,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 94,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1351,6 +1408,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 29,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1374,6 +1432,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 45,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1401,6 +1460,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 95,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1428,6 +1488,7 @@
       "_supportSkillId02": 73,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-01-01 0:00:00"
     },
     {
@@ -1451,6 +1512,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 13062,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-09-30 18:00:00"
     },
     {
@@ -1477,6 +1539,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 53,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-09-30 18:00:00"
     },
     {
@@ -1501,6 +1564,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 48,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-09-30 18:00:00"
     },
     {
@@ -1524,6 +1588,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 29065,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-09 15:00:00"
     },
     {
@@ -1548,6 +1613,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 64,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-09 15:00:00"
     },
     {
@@ -1571,6 +1637,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 24067,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-09 15:00:00"
     },
     {
@@ -1598,6 +1665,7 @@
       "_supportSkillId02": 72,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-11 21:00:00"
     },
     {
@@ -1625,6 +1693,7 @@
       "_supportSkillId02": 73069,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-16 15:00:00"
     },
     {
@@ -1652,6 +1721,7 @@
       "_supportSkillId02": 72070,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-31 15:00:00"
     },
     {
@@ -1675,6 +1745,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 45071,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-18 15:00:00"
     },
     {
@@ -1700,6 +1771,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 105,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-18 15:00:00"
     },
     {
@@ -1723,6 +1795,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 40073,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-18 15:00:00"
     },
     {
@@ -1750,6 +1823,7 @@
       "_supportSkillId02": 72074,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-25 21:00:00"
     },
     {
@@ -1774,6 +1848,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 71,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-28 0:00:00"
     },
     {
@@ -1799,6 +1874,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 92,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-28 0:00:00"
     },
     {
@@ -1823,6 +1899,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 87,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-10-28 12:00:00"
     },
     {
@@ -1846,6 +1923,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 102,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-08 15:00:00"
     },
     {
@@ -1869,6 +1947,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 42,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-08 15:00:00"
     },
     {
@@ -1893,6 +1972,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 37,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-08 15:00:00"
     },
     {
@@ -1920,6 +2000,7 @@
       "_supportSkillId02": 73,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-14 12:00:00"
     },
     {
@@ -1943,6 +2024,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 93,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-18 15:00:00"
     },
     {
@@ -1968,6 +2050,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 28,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-18 15:00:00"
     },
     {
@@ -1991,6 +2074,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 88,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-18 15:00:00"
     },
     {
@@ -2018,6 +2102,7 @@
       "_supportSkillId02": 73,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-18 0:00:00"
     },
     {
@@ -2041,6 +2126,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 54,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-29 15:00:00"
     },
     {
@@ -2064,6 +2150,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 14,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-29 15:00:00"
     },
     {
@@ -2088,6 +2175,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 9,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-11-29 15:00:00"
     },
     {
@@ -2115,6 +2203,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 61,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-12-09 15:00:00"
     },
     {
@@ -2138,6 +2227,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 91,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-12-09 15:00:00"
     },
     {
@@ -2162,6 +2252,7 @@
       "_supportSkillId02": 0,
       "_gekisouSupportSkillId01": 21,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-12-09 15:00:00"
     },
     {
@@ -2189,7 +2280,109 @@
       "_supportSkillId02": 72,
       "_gekisouSupportSkillId01": 0,
       "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
       "_startAt": "2026-12-12 12:00:00"
+    },
+    {
+      "_id": 93,
+      "_assetID": 93,
+      "_nameTextID": "Snap_Name_Chieri",
+      "_descriptionTextID": "SupportSubtitle_93",
+      "_diaryTextID": "SupportDiary_93",
+      "_diarySoundId": 1200000000008,
+      "_characterIDs": [
+        24
+      ],
+      "_rarity": 4,
+      "_cardType": 3,
+      "_performancePowerMax": 3100,
+      "_technicPowerMax": 2900,
+      "_visualPowerMax": 4200,
+      "_supportCardLevelGroup": 3,
+      "_supportCardRankGroup": 3,
+      "_supportSkillId01": 15,
+      "_supportSkillId02": 0,
+      "_gekisouSupportSkillId01": 30,
+      "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
+      "_startAt": "2026-12-19 15:00:00"
+    },
+    {
+      "_id": 94,
+      "_assetID": 94,
+      "_nameTextID": "Snap_Name_Raika_Chieri",
+      "_descriptionTextID": "SupportSubtitle_94",
+      "_diaryTextID": "SupportDiary_94",
+      "_diarySoundId": 1200000000008,
+      "_characterIDs": [
+        21,
+        24
+      ],
+      "_rarity": 4,
+      "_cardType": 3,
+      "_performancePowerMax": 4100,
+      "_technicPowerMax": 2900,
+      "_visualPowerMax": 3200,
+      "_supportCardLevelGroup": 3,
+      "_supportCardRankGroup": 3,
+      "_supportSkillId01": 40,
+      "_supportSkillId02": 0,
+      "_gekisouSupportSkillId01": 65,
+      "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
+      "_startAt": "2026-12-19 15:00:00"
+    },
+    {
+      "_id": 95,
+      "_assetID": 95,
+      "_nameTextID": "Snap_Name_Yomogi",
+      "_descriptionTextID": "SupportSubtitle_95",
+      "_diaryTextID": "SupportDiary_95",
+      "_diarySoundId": 1200000000008,
+      "_characterIDs": [
+        23
+      ],
+      "_rarity": 3,
+      "_cardType": 3,
+      "_performancePowerMax": 2100,
+      "_technicPowerMax": 1400,
+      "_visualPowerMax": 1600,
+      "_supportCardLevelGroup": 2,
+      "_supportCardRankGroup": 2,
+      "_supportSkillId01": 10,
+      "_supportSkillId02": 0,
+      "_gekisouSupportSkillId01": 25,
+      "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
+      "_startAt": "2026-12-19 15:00:00"
+    },
+    {
+      "_id": 96,
+      "_assetID": 96,
+      "_nameTextID": "Snap_Name_millsage",
+      "_descriptionTextID": "SupportSubtitle_96",
+      "_diaryTextID": "SupportDiary_96",
+      "_diarySoundId": 1200000000007,
+      "_characterIDs": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "_rarity": 10,
+      "_cardType": 5,
+      "_performancePowerMax": 1300,
+      "_technicPowerMax": 1400,
+      "_visualPowerMax": 1200,
+      "_supportCardLevelGroup": 5,
+      "_supportCardRankGroup": 5,
+      "_supportSkillId01": 71,
+      "_supportSkillId02": 72,
+      "_gekisouSupportSkillId01": 0,
+      "_gekisouSupportSkillId02": 0,
+      "_displayTargetIds": [],
+      "_startAt": "2026-12-25 12:00:00"
     }
   ]
 }

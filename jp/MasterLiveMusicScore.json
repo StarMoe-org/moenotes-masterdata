@@ -1569,6 +1569,34 @@
       "_fullComboCount": 802
     },
     {
+      "_id": 10006500,
+      "_musicScoreTextFileName": "0065/0065_00",
+      "_musicScoreLevel": 8,
+      "_musicScoreDisplayLevel": 8.0,
+      "_fullComboCount": 183
+    },
+    {
+      "_id": 10006501,
+      "_musicScoreTextFileName": "0065/0065_01",
+      "_musicScoreLevel": 13,
+      "_musicScoreDisplayLevel": 13.0,
+      "_fullComboCount": 238
+    },
+    {
+      "_id": 10006502,
+      "_musicScoreTextFileName": "0065/0065_02",
+      "_musicScoreLevel": 18,
+      "_musicScoreDisplayLevel": 18.0,
+      "_fullComboCount": 444
+    },
+    {
+      "_id": 10006503,
+      "_musicScoreTextFileName": "0065/0065_03",
+      "_musicScoreLevel": 24,
+      "_musicScoreDisplayLevel": 24.0,
+      "_fullComboCount": 668
+    },
+    {
       "_id": 10006600,
       "_musicScoreTextFileName": "0066/0066_00",
       "_musicScoreLevel": 8,
@@ -2855,6 +2883,34 @@
       "_musicScoreLevel": 29,
       "_musicScoreDisplayLevel": 29.0,
       "_fullComboCount": 1077
+    },
+    {
+      "_id": 10012200,
+      "_musicScoreTextFileName": "0122/0122_00",
+      "_musicScoreLevel": 8,
+      "_musicScoreDisplayLevel": 8.0,
+      "_fullComboCount": 277
+    },
+    {
+      "_id": 10012201,
+      "_musicScoreTextFileName": "0122/0122_01",
+      "_musicScoreLevel": 13,
+      "_musicScoreDisplayLevel": 13.0,
+      "_fullComboCount": 404
+    },
+    {
+      "_id": 10012202,
+      "_musicScoreTextFileName": "0122/0122_02",
+      "_musicScoreLevel": 19,
+      "_musicScoreDisplayLevel": 19.0,
+      "_fullComboCount": 640
+    },
+    {
+      "_id": 10012203,
+      "_musicScoreTextFileName": "0122/0122_03",
+      "_musicScoreLevel": 26,
+      "_musicScoreDisplayLevel": 26.0,
+      "_fullComboCount": 831
     }
   ]
 }

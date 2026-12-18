@@ -1255,6 +1255,86 @@
       "_resourceTypeConstraint": 3,
       "_prizeGroupId": 63,
       "_weight": 6667
+    },
+    {
+      "_id": 159,
+      "_lotGroupId": 36,
+      "_rarityConstraint": 4,
+      "_resourceTypeConstraint": 2,
+      "_prizeGroupId": 64,
+      "_weight": 300
+    },
+    {
+      "_id": 160,
+      "_lotGroupId": 36,
+      "_rarityConstraint": 3,
+      "_resourceTypeConstraint": 2,
+      "_prizeGroupId": 2,
+      "_weight": 850
+    },
+    {
+      "_id": 161,
+      "_lotGroupId": 36,
+      "_rarityConstraint": 2,
+      "_resourceTypeConstraint": 2,
+      "_prizeGroupId": 3,
+      "_weight": 3850
+    },
+    {
+      "_id": 162,
+      "_lotGroupId": 36,
+      "_rarityConstraint": 4,
+      "_resourceTypeConstraint": 3,
+      "_prizeGroupId": 65,
+      "_weight": 600
+    },
+    {
+      "_id": 163,
+      "_lotGroupId": 36,
+      "_rarityConstraint": 3,
+      "_resourceTypeConstraint": 3,
+      "_prizeGroupId": 5,
+      "_weight": 1700
+    },
+    {
+      "_id": 164,
+      "_lotGroupId": 36,
+      "_rarityConstraint": 2,
+      "_resourceTypeConstraint": 3,
+      "_prizeGroupId": 6,
+      "_weight": 2700
+    },
+    {
+      "_id": 165,
+      "_lotGroupId": 37,
+      "_rarityConstraint": 4,
+      "_resourceTypeConstraint": 2,
+      "_prizeGroupId": 66,
+      "_weight": 5000
+    },
+    {
+      "_id": 166,
+      "_lotGroupId": 37,
+      "_rarityConstraint": 4,
+      "_resourceTypeConstraint": 3,
+      "_prizeGroupId": 67,
+      "_weight": 5000
+    },
+    {
+      "_id": 167,
+      "_lotGroupId": 38,
+      "_rarityConstraint": 4,
+      "_resourceTypeConstraint": 2,
+      "_prizeGroupId": 68,
+      "_weight": 1670
+    },
+    {
+      "_id": 168,
+      "_lotGroupId": 38,
+      "_rarityConstraint": 4,
+      "_resourceTypeConstraint": 2,
+      "_prizeGroupId": 69,
+      "_weight": 8330
     }
   ]
 }

@@ -232,6 +232,27 @@
       "_background": ""
     },
     {
+      "_id": 12,
+      "_nameTextId": "Story_Chapter_Name_12",
+      "_descriptionTextId": "Story_Chapter_Description_12",
+      "_bandId": 5,
+      "_isSpecialStory": false,
+      "_mainCharacterIds": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "_musicId": 100122,
+      "_startAt": "2026/12/28 15:00:00",
+      "_endAt": "",
+      "_banner": "ui_banner_chapter_12",
+      "_image": "ui_image_chapter_12",
+      "_icon": "ui_icon_chapter_event_00009",
+      "_background": ""
+    },
+    {
       "_id": 13,
       "_nameTextId": "Story_Chapter_Name_13",
       "_descriptionTextId": "Story_Chapter_Description_13",

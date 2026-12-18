@@ -753,6 +753,38 @@
       "_isBonus": false
     },
     {
+      "_id": 4801,
+      "_shopId": 48,
+      "_resourceType": 10,
+      "_resourceId": 16,
+      "_resourceCount": 1,
+      "_isBonus": false
+    },
+    {
+      "_id": 4802,
+      "_shopId": 48,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 320,
+      "_isBonus": false
+    },
+    {
+      "_id": 4901,
+      "_shopId": 49,
+      "_resourceType": 10,
+      "_resourceId": 17,
+      "_resourceCount": 1,
+      "_isBonus": false
+    },
+    {
+      "_id": 4902,
+      "_shopId": 49,
+      "_resourceType": 1,
+      "_resourceId": 2,
+      "_resourceCount": 760,
+      "_isBonus": false
+    },
+    {
       "_id": 5101,
       "_shopId": 51,
       "_resourceType": 1,

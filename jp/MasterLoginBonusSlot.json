@@ -738,6 +738,28 @@
       "_thumbnailAsset": ""
     },
     {
+      "_id": 70,
+      "_loginBonusID": 16,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 17,
+      "_resourceId": 290,
+      "_resourceCount": 1,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
+      "_id": 71,
+      "_loginBonusID": 16,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 1,
+      "_resourceId": 1,
+      "_resourceCount": 50,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
       "_id": 72,
       "_loginBonusID": 17,
       "_sheetNo": 1,
@@ -811,6 +833,83 @@
       "_resourceType": 1,
       "_resourceId": 1,
       "_resourceCount": 200,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
+      "_id": 79,
+      "_loginBonusID": 18,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 18,
+      "_resourceId": 32,
+      "_resourceCount": 1,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
+      "_id": 80,
+      "_loginBonusID": 18,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 17,
+      "_resourceId": 294,
+      "_resourceCount": 1,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
+      "_id": 81,
+      "_loginBonusID": 18,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 17,
+      "_resourceId": 295,
+      "_resourceCount": 1,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
+      "_id": 82,
+      "_loginBonusID": 18,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 17,
+      "_resourceId": 296,
+      "_resourceCount": 1,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
+      "_id": 83,
+      "_loginBonusID": 18,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 17,
+      "_resourceId": 297,
+      "_resourceCount": 1,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
+      "_id": 84,
+      "_loginBonusID": 18,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 17,
+      "_resourceId": 298,
+      "_resourceCount": 1,
+      "_isDecorated": false,
+      "_thumbnailAsset": ""
+    },
+    {
+      "_id": 85,
+      "_loginBonusID": 18,
+      "_sheetNo": 1,
+      "_slotNo": 1,
+      "_resourceType": 1,
+      "_resourceId": 1,
+      "_resourceCount": 50,
       "_isDecorated": false,
       "_thumbnailAsset": ""
     }
