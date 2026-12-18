@@ -105,6 +105,14 @@
       "_difficulty": 0
     },
     {
+      "_id": 15,
+      "_liveMusicId": 100065,
+      "_startAt": "2026/12/24 15:00:00",
+      "_endAt": "2026/12/31 0:00:00",
+      "_releaseEffectType": 0,
+      "_difficulty": 0
+    },
+    {
       "_id": 1000000001,
       "_liveMusicId": 100107,
       "_startAt": "2026/09/24 00:00:00",
