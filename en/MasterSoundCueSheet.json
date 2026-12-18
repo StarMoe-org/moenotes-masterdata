@@ -533,6 +533,10 @@
       "_cueSheetName": "I_HohoeminoBakudan"
     },
     {
+      "_id": 1300000000065,
+      "_cueSheetName": "Y_Zuuttoissho"
+    },
+    {
       "_id": 1300000000070,
       "_cueSheetName": "Mi_Everscape"
     },
@@ -687,6 +691,10 @@
     {
       "_id": 1300000000121,
       "_cueSheetName": "A_DIVINE"
+    },
+    {
+      "_id": 1300000000122,
+      "_cueSheetName": "I_RideOnPride"
     },
     {
       "_id": 1400000000001,
@@ -897,6 +905,10 @@
       "_cueSheetName": "Y_Undead_short"
     },
     {
+      "_id": 1400000000065,
+      "_cueSheetName": "Y_Zuuttoissho_short"
+    },
+    {
       "_id": 1400000000069,
       "_cueSheetName": "Mi_Kishikaisen_short"
     },
@@ -1095,6 +1107,10 @@
     {
       "_id": 1400000000121,
       "_cueSheetName": "A_DIVINE_short"
+    },
+    {
+      "_id": 1400000000122,
+      "_cueSheetName": "I_RideOnPride_short"
     },
     {
       "_id": 2301001000001,
@@ -1569,6 +1585,26 @@
       "_cueSheetName": "VoiceRealLive_15"
     },
     {
+      "_id": 3400000000016,
+      "_cueSheetName": "VoiceRealLive_16"
+    },
+    {
+      "_id": 3400000000017,
+      "_cueSheetName": "VoiceRealLive_17"
+    },
+    {
+      "_id": 3400000000018,
+      "_cueSheetName": "VoiceRealLive_18"
+    },
+    {
+      "_id": 3400000000019,
+      "_cueSheetName": "VoiceRealLive_19"
+    },
+    {
+      "_id": 3400000000020,
+      "_cueSheetName": "VoiceRealLive_20"
+    },
+    {
       "_id": 3400000000021,
       "_cueSheetName": "VoiceRealLive_21"
     },
@@ -1711,6 +1747,14 @@
     {
       "_id": 3202018000092,
       "_cueSheetName": "VoiceGacha_18_00092"
+    },
+    {
+      "_id": 3202024000089,
+      "_cueSheetName": "VoiceGacha_24_00089"
+    },
+    {
+      "_id": 3202022000090,
+      "_cueSheetName": "VoiceGacha_22_00090"
     },
     {
       "_id": 2100000000001,
