@@ -8614,6 +8614,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 1300000000065,
+      "_category": 0,
+      "_soundCueSheetID": 1300000000065,
+      "_cueName": "Y_Zuuttoissho",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": true,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 1300000000070,
       "_category": 0,
       "_soundCueSheetID": 1300000000070,
@@ -9036,6 +9047,17 @@
       "_category": 0,
       "_soundCueSheetID": 1300000000121,
       "_cueName": "A_DIVINE",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": true,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 1300000000122,
+      "_category": 0,
+      "_soundCueSheetID": 1300000000122,
+      "_cueName": "I_RideOnPride",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": true,
       "_isRandomPitch": false,
@@ -9615,6 +9637,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 1400000000065,
+      "_category": 0,
+      "_soundCueSheetID": 1400000000065,
+      "_cueName": "Y_Zuuttoissho_short",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 1400000000069,
       "_category": 0,
       "_soundCueSheetID": 1400000000069,
@@ -10158,6 +10191,17 @@
       "_category": 0,
       "_soundCueSheetID": 1400000000121,
       "_cueName": "A_DIVINE_short",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 1400000000122,
+      "_category": 0,
+      "_soundCueSheetID": 1400000000122,
+      "_cueName": "I_RideOnPride_short",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,
@@ -23035,6 +23079,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 3201601000016,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000016,
+      "_cueName": "BandTop_Hotaru_RealLive_02",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 3201601000017,
       "_category": 2,
       "_soundCueSheetID": 3201016000001,
@@ -23574,6 +23629,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 3201601000067,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000016,
+      "_cueName": "BandTop_Hotaru_RealLive_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 3201602000001,
       "_category": 2,
       "_soundCueSheetID": 3202016000084,
@@ -23743,6 +23809,17 @@
       "_category": 2,
       "_soundCueSheetID": 3201017000001,
       "_cueName": "BandTop_Natsume_Valentine_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 3201701000016,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000017,
+      "_cueName": "BandTop_Natsume_RealLive_02",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,
@@ -24289,6 +24366,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 3201701000067,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000017,
+      "_cueName": "BandTop_Natsume_RealLive_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 3201702000001,
       "_category": 2,
       "_soundCueSheetID": 3202017000066,
@@ -24458,6 +24546,17 @@
       "_category": 2,
       "_soundCueSheetID": 3201018000001,
       "_cueName": "BandTop_Nagi_Valentine_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 3201801000016,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000018,
+      "_cueName": "BandTop_Nagi_RealLive_02",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,
@@ -25004,6 +25103,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 3201801000067,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000018,
+      "_cueName": "BandTop_Nagi_RealLive_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 3201802000001,
       "_category": 2,
       "_soundCueSheetID": 3202018000065,
@@ -25184,6 +25294,17 @@
       "_category": 2,
       "_soundCueSheetID": 3201019000001,
       "_cueName": "BandTop_Mahoro_Valentine_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 3201901000016,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000019,
+      "_cueName": "BandTop_Mahoro_RealLive_02",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,
@@ -25730,6 +25851,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 3201901000067,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000019,
+      "_cueName": "BandTop_Mahoro_RealLive_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 3202001000001,
       "_category": 2,
       "_soundCueSheetID": 3201020000001,
@@ -25888,6 +26020,17 @@
       "_category": 2,
       "_soundCueSheetID": 3201020000001,
       "_cueName": "BandTop_Houka_Valentine_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 3202001000016,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000020,
+      "_cueName": "BandTop_Houka_RealLive_02",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,
@@ -26427,6 +26570,17 @@
       "_category": 2,
       "_soundCueSheetID": 3201020000001,
       "_cueName": "Growth_Houka_LevelUP_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 3202001000067,
+      "_category": 2,
+      "_soundCueSheetID": 3400000000020,
+      "_cueName": "BandTop_Houka_RealLive_01",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,
@@ -27930,6 +28084,17 @@
       "_maxPitch": 0.0
     },
     {
+      "_id": 3202202000002,
+      "_category": 2,
+      "_soundCueSheetID": 3202022000090,
+      "_cueName": "Member_Miku_Gacha_090",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
       "_id": 3202301000001,
       "_category": 2,
       "_soundCueSheetID": 3201023000001,
@@ -29375,6 +29540,17 @@
       "_category": 2,
       "_soundCueSheetID": 3400000000024,
       "_cueName": "BandTop_Chieri_RealLive_01",
+      "_cacheType": 0,
+      "_audioSyncedTimerEnabled": false,
+      "_isRandomPitch": false,
+      "_minPitch": 0.0,
+      "_maxPitch": 0.0
+    },
+    {
+      "_id": 3202402000001,
+      "_category": 2,
+      "_soundCueSheetID": 3202024000089,
+      "_cueName": "Member_Chieri_Gacha_089",
       "_cacheType": 0,
       "_audioSyncedTimerEnabled": false,
       "_isRandomPitch": false,

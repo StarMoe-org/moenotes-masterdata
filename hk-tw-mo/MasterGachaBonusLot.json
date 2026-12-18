@@ -209,6 +209,20 @@
       "_bonusPrizeId": 3000005,
       "_bonusPrizeCount": 10,
       "_weight": 1
+    },
+    {
+      "_id": 31,
+      "_bonusPrizeType": 1,
+      "_bonusPrizeId": 3000006,
+      "_bonusPrizeCount": 1,
+      "_weight": 1
+    },
+    {
+      "_id": 32,
+      "_bonusPrizeType": 1,
+      "_bonusPrizeId": 3000006,
+      "_bonusPrizeCount": 10,
+      "_weight": 1
     }
   ]
 }

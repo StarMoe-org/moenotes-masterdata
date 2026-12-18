@@ -8001,6 +8001,78 @@
       "_playbackMode": 0
     },
     {
+      "_id": 11000,
+      "_sheetName": "adv_script_eventstory_12_01",
+      "_advEpisodeAsset": "adv_script_eventstory_12_01",
+      "_titleTextId": "Chapter_Title_1001",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11001,
+      "_sheetName": "adv_script_eventstory_12_02",
+      "_advEpisodeAsset": "adv_script_eventstory_12_02",
+      "_titleTextId": "Chapter_Title_1002",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11002,
+      "_sheetName": "adv_script_eventstory_12_03",
+      "_advEpisodeAsset": "adv_script_eventstory_12_03",
+      "_titleTextId": "Chapter_Title_1003",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11003,
+      "_sheetName": "adv_script_eventstory_12_04",
+      "_advEpisodeAsset": "adv_script_eventstory_12_04",
+      "_titleTextId": "Chapter_Title_1004",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11004,
+      "_sheetName": "adv_script_eventstory_12_05",
+      "_advEpisodeAsset": "adv_script_eventstory_12_05",
+      "_titleTextId": "Chapter_Title_1005",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11005,
+      "_sheetName": "adv_script_eventstory_12_06",
+      "_advEpisodeAsset": "adv_script_eventstory_12_06",
+      "_titleTextId": "Chapter_Title_1006",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11006,
+      "_sheetName": "adv_script_eventstory_12_07",
+      "_advEpisodeAsset": "adv_script_eventstory_12_07",
+      "_titleTextId": "Chapter_Title_1007",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11007,
+      "_sheetName": "adv_script_anotherstory_11007",
+      "_advEpisodeAsset": "adv_script_anotherstory_11007",
+      "_titleTextId": "Chapter_Title_1008",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
+      "_id": 11008,
+      "_sheetName": "adv_script_anotherstory_11008",
+      "_advEpisodeAsset": "adv_script_anotherstory_11008",
+      "_titleTextId": "Chapter_Title_1009",
+      "_rubyTitleTextId": "",
+      "_playbackMode": 0
+    },
+    {
       "_id": 11009,
       "_sheetName": "adv_script_eventstory_13_01",
       "_advEpisodeAsset": "adv_script_eventstory_13_01",

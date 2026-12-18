@@ -95,6 +95,18 @@
       "_eventId": 8,
       "_resourceType": 3,
       "_resourceId": 91
+    },
+    {
+      "_id": 17,
+      "_eventId": 9,
+      "_resourceType": 2,
+      "_resourceId": 91
+    },
+    {
+      "_id": 18,
+      "_eventId": 9,
+      "_resourceType": 3,
+      "_resourceId": 95
     }
   ]
 }

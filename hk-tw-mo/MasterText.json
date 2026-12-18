@@ -8953,6 +8953,78 @@
       "_korean": "이 걸음의 끝에는"
     },
     {
+      "_id": "Chapter_Title_1001",
+      "_japanese": "嵐の予感！？",
+      "_english": "A Storm Is Brewing!?",
+      "_traditionalChinese": "暴風雨的預感！？",
+      "_simplifiedChinese": "风暴将至！？",
+      "_korean": "폭풍이 몰아칠 예감!?"
+    },
+    {
+      "_id": "Chapter_Title_1002",
+      "_japanese": "やめてやります！！",
+      "_english": "I'll Quit!!",
+      "_traditionalChinese": "那千櫻梨不做了！！",
+      "_simplifiedChinese": "不打了！！",
+      "_korean": "다 때려치울 거예요!!"
+    },
+    {
+      "_id": "Chapter_Title_1003",
+      "_japanese": "仲直りしようよ！！",
+      "_english": "Let's make up!!",
+      "_traditionalChinese": "好好把話說開吧！！",
+      "_simplifiedChinese": "我们和好吧！！",
+      "_korean": "우리 화해하자!!"
+    },
+    {
+      "_id": "Chapter_Title_1004",
+      "_japanese": "それぞれの理由！！",
+      "_english": "Each of Their Reasons!!",
+      "_traditionalChinese": "各自的理由！！",
+      "_simplifiedChinese": "各自的理由！！",
+      "_korean": "저마다의 이유!!"
+    },
+    {
+      "_id": "Chapter_Title_1005",
+      "_japanese": "ちえりにぴったり！！",
+      "_english": "Perfect for Chieri!!",
+      "_traditionalChinese": "非常適合千櫻梨！！",
+      "_simplifiedChinese": "和千樱梨最配了！！",
+      "_korean": "치에리한테 딱이잖아!!"
+    },
+    {
+      "_id": "Chapter_Title_1006",
+      "_japanese": "『可哀想なエリ』",
+      "_english": "\"Poor Erie\"",
+      "_traditionalChinese": "「可憐的櫻梨」",
+      "_simplifiedChinese": "『可怜的樱梨』",
+      "_korean": "「불쌍한 에리」"
+    },
+    {
+      "_id": "Chapter_Title_1007",
+      "_japanese": "ハングリー・チェリ！！",
+      "_english": "Hungry Cherie!!",
+      "_traditionalChinese": "大胃口千梨！！",
+      "_simplifiedChinese": "Hangry・千梨！！",
+      "_korean": "헝그리 체리!!"
+    },
+    {
+      "_id": "Chapter_Title_1008",
+      "_japanese": "もどかしい！！",
+      "_english": "So Frustrating!!",
+      "_traditionalChinese": "心急如焚！！",
+      "_simplifiedChinese": "急死人了！！",
+      "_korean": "답답하단 말이야!!"
+    },
+    {
+      "_id": "Chapter_Title_1009",
+      "_japanese": "届かなくなる前に！！",
+      "_english": "Before It's Out of Reach!!",
+      "_traditionalChinese": "在無法傳達之前！！",
+      "_simplifiedChinese": "在触不可及之前！！",
+      "_korean": "못 닿을 만큼 멀어지기 전에!!"
+    },
+    {
       "_id": "Chapter_Title_1010",
       "_japanese": "クリスマスライブ……？",
       "_english": "Christmas Live...?",
@@ -10065,6 +10137,14 @@
       "_korean": "DjeDje, Kazuki Mimura"
     },
     {
+      "_id": "Arranger_Name_100065",
+      "_japanese": "白神真志朗",
+      "_english": "Mashiro Shirakami",
+      "_traditionalChinese": "白神真志朗",
+      "_simplifiedChinese": "白神真志朗",
+      "_korean": "시라카미 마시로"
+    },
+    {
       "_id": "Arranger_Name_100066",
       "_japanese": "白神真志朗",
       "_english": "Mashiro Shirakami",
@@ -10431,6 +10511,14 @@
       "_traditionalChinese": "高橋涼(SUPA LOVE)",
       "_simplifiedChinese": "高橋涼(SUPA LOVE)",
       "_korean": "타카하시 료 (SUPA LOVE)"
+    },
+    {
+      "_id": "Arranger_Name_100122",
+      "_japanese": "藤井健太郎",
+      "_english": "藤井健太郎",
+      "_traditionalChinese": "藤井健太郎",
+      "_simplifiedChinese": "藤井健太郎",
+      "_korean": "藤井健太郎"
     },
     {
       "_id": "AutoPostPresent_1",
@@ -11121,6 +11209,14 @@
       "_korean": "프로필 카드에서 사용할 수 있는 프레임입니다."
     },
     {
+      "_id": "Background_Description_32",
+      "_japanese": "プロフィールカードで使用できる背景",
+      "_english": "Background available for use on the Profile Card.",
+      "_traditionalChinese": "可使用於名片的背景",
+      "_simplifiedChinese": "可在名片中使用的背景",
+      "_korean": "프로필 카드에서 사용할 수 있는 배경입니다."
+    },
+    {
       "_id": "Background_Name_1",
       "_japanese": "[背景]ブラック",
       "_english": "[Background] Black",
@@ -11367,6 +11463,14 @@
       "_traditionalChinese": "[邊框]紅葉",
       "_simplifiedChinese": "[边框]红叶",
       "_korean": "[프레임] 단풍잎"
+    },
+    {
+      "_id": "Background_Name_32",
+      "_japanese": "[背景]クリスマスカード",
+      "_english": "[Background] Christmas Card",
+      "_traditionalChinese": "[背景]聖誕節卡片",
+      "_simplifiedChinese": "[背景]圣诞贺卡",
+      "_korean": "[배경] 크리스마스카드"
     },
     {
       "_id": "Band_Name_mygo",
@@ -24225,6 +24329,14 @@
       "_korean": "Ayase"
     },
     {
+      "_id": "Composer_Name_100065",
+      "_japanese": "キタニタツヤ",
+      "_english": "Tatsuya Kitani",
+      "_traditionalChinese": "キタニタツヤ",
+      "_simplifiedChinese": "キタニタツヤ",
+      "_korean": "Tatsuya Kitani"
+    },
+    {
       "_id": "Composer_Name_100066",
       "_japanese": "真部 脩一",
       "_english": "Shuichi Mabe",
@@ -24591,6 +24703,14 @@
       "_traditionalChinese": "高橋涼(SUPA LOVE)、Diggy-MO’",
       "_simplifiedChinese": "高橋涼(SUPA LOVE)、Diggy-MO’",
       "_korean": "타카하시 료 (SUPA LOVE), Diggy-MO’"
+    },
+    {
+      "_id": "Composer_Name_100122",
+      "_japanese": "藤井健太郎",
+      "_english": "藤井健太郎",
+      "_traditionalChinese": "藤井健太郎",
+      "_simplifiedChinese": "藤井健太郎",
+      "_korean": "藤井健太郎"
     },
     {
       "_id": "Content_Name_1",
@@ -28009,6 +28129,14 @@
       "_korean": "일가 Dumb Rock! 1st GIG 「ピース＆グルーヴ」 교환 코드로 획득"
     },
     {
+      "_id": "Degree_Description_286",
+      "_japanese": "「限界を穿つAMBITIOUS ROCKガチャ」の交換所で獲得",
+      "_english": "Obtained at the Exchange Shop for the \"Limit-Breaking AMBITIOUS ROCK Gacha.\"",
+      "_traditionalChinese": "透過「突破界限的AMBITIOUS ROCK轉蛋」的兌換所獲得",
+      "_simplifiedChinese": "通过「突破极限的AMBITIOUS ROCK招募」的交换所获得",
+      "_korean": "「한계를 돌파하는 AMBITIOUS ROCK 뽑기」 교환소에서 획득"
+    },
+    {
       "_id": "Degree_Description_287",
       "_japanese": "夢限大みゅーたいぷ バンド記念日ピック交換所で獲得",
       "_english": "Obtained at the Mugendai MewType Band Anniversary Pick Exchange Shop.",
@@ -28033,6 +28161,22 @@
       "_korean": "블랙프라이데이 스티커 패키지에서 획득"
     },
     {
+      "_id": "Degree_Description_290",
+      "_japanese": "millsage LIVE 001「極夜」開催記念 特別ログインボーナスで獲得",
+      "_english": "Obtained via millsage LIVE 001 \"極夜\" Celebration Special Login Bonus.",
+      "_traditionalChinese": "透過millsage LIVE 001「極夜」舉辦紀念 特別登入獎勵獲得",
+      "_simplifiedChinese": "通过millsage LIVE 001「極夜」举办纪念 特别登录奖励获得",
+      "_korean": "millsage LIVE 001 「極夜」 개최 기념 특별 로그인 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_291",
+      "_japanese": "millsage LIVE 001「極夜」シリアルコードで獲得",
+      "_english": "Obtained via millsage LIVE 001 \"極夜\" Serial Code.",
+      "_traditionalChinese": "透過millsage LIVE 001「極夜」特典序號獲得",
+      "_simplifiedChinese": "使用millsage LIVE 001「極夜」兑换码获得",
+      "_korean": "millsage LIVE 001 「極夜」 교환 코드로 획득"
+    },
+    {
       "_id": "Degree_Description_292",
       "_japanese": "クリスマス ステッカーパックで獲得",
       "_english": "Obtained from the Christmas Sticker Pack.",
@@ -28047,6 +28191,46 @@
       "_traditionalChinese": "透過聖誕貼紙禮包獲得",
       "_simplifiedChinese": "通过圣诞贴纸礼包获得",
       "_korean": "크리스마스 스티커 패키지에서 획득"
+    },
+    {
+      "_id": "Degree_Description_294",
+      "_japanese": "クリスマス スペシャルログインボーナスで獲得",
+      "_english": "Obtained via Christmas Special Login Bonus.",
+      "_traditionalChinese": "透過聖誕節 特別登入獎勵獲得",
+      "_simplifiedChinese": "通过圣诞节特别登录奖励获得",
+      "_korean": "크리스마스 특별 로그인 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_295",
+      "_japanese": "クリスマス スペシャルログインボーナスで獲得",
+      "_english": "Obtained via Christmas Special Login Bonus.",
+      "_traditionalChinese": "透過聖誕節 特別登入獎勵獲得",
+      "_simplifiedChinese": "通过圣诞节特别登录奖励获得",
+      "_korean": "크리스마스 특별 로그인 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_296",
+      "_japanese": "クリスマス スペシャルログインボーナスで獲得",
+      "_english": "Obtained via Christmas Special Login Bonus.",
+      "_traditionalChinese": "透過聖誕節 特別登入獎勵獲得",
+      "_simplifiedChinese": "通过圣诞节特别登录奖励获得",
+      "_korean": "크리스마스 특별 로그인 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_297",
+      "_japanese": "クリスマス スペシャルログインボーナスで獲得",
+      "_english": "Obtained via Christmas Special Login Bonus.",
+      "_traditionalChinese": "透過聖誕節 特別登入獎勵獲得",
+      "_simplifiedChinese": "通过圣诞节特别登录奖励获得",
+      "_korean": "크리스마스 특별 로그인 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_298",
+      "_japanese": "クリスマス スペシャルログインボーナスで獲得",
+      "_english": "Obtained via Christmas Special Login Bonus.",
+      "_traditionalChinese": "透過聖誕節 特別登入獎勵獲得",
+      "_simplifiedChinese": "通过圣诞节特别登录奖励获得",
+      "_korean": "크리스마스 특별 로그인 보상으로 획득"
     },
     {
       "_id": "Degree_Description_1000000001",
@@ -29833,6 +30017,270 @@
       "_korean": "이벤트 「성스러운 불빛 아래, 길 잃은 아이들은」 프리미엄 미션 패스 보상으로 획득"
     },
     {
+      "_id": "Degree_Description_20000249",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ライド・オン・プライド！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Ride on Pride!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Ride on Pride!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Ride on Pride!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「라이드 온 프라이드!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000250",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ライド・オン・プライド！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Ride on Pride!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Ride on Pride!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Ride on Pride!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「라이드 온 프라이드!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000251",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ライド・オン・プライド！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Ride on Pride!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Ride on Pride!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Ride on Pride!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「라이드 온 프라이드!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000252",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ライド・オン・プライド！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Ride on Pride!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Ride on Pride!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Ride on Pride!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「라이드 온 프라이드!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000253",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ライド・オン・プライド！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Ride on Pride!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Ride on Pride!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Ride on Pride!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「라이드 온 프라이드!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000254",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ライド・オン・プライド！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Ride on Pride!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Ride on Pride!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Ride on Pride!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「라이드 온 프라이드!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000255",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ライド・オン・プライド！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Ride on Pride!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Ride on Pride!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Ride on Pride!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「라이드 온 프라이드!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000256",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ライド・オン・プライド！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Ride on Pride!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Ride on Pride!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Ride on Pride!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「라이드 온 프라이드!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000257",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ホーミー・タイッ！！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Homie's Tie!!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Homie’s Tie!!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Homie’s Tie!!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「호미 타이!!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000258",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ホーミー・タイッ！！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Homie's Tie!!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Homie’s Tie!!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Homie’s Tie!!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「호미 타이!!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000259",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ホーミー・タイッ！！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Homie's Tie!!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Homie’s Tie!!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Homie’s Tie!!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「호미 타이!!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000260",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ホーミー・タイッ！！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Homie's Tie!!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Homie’s Tie!!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Homie’s Tie!!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「호미 타이!!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000261",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ホーミー・タイッ！！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Homie's Tie!!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Homie’s Tie!!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Homie’s Tie!!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「호미 타이!!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000262",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ホーミー・タイッ！！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Homie's Tie!!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Homie’s Tie!!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Homie’s Tie!!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「호미 타이!!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000263",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ホーミー・タイッ！！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Homie's Tie!!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Homie’s Tie!!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Homie’s Tie!!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「호미 타이!!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000264",
+      "_japanese": "イベント「Hangry 野心 Session!!」「ホーミー・タイッ！！」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Homie's Tie!!\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「Homie’s Tie!!」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「Homie’s Tie!!」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「호미 타이!!」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000265",
+      "_japanese": "イベント「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Samurai Heart (Some Like It Hot!!).\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「サムライハート(Some Like It Hot!!)」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「사무라이 하트(Some Like It Hot!!)」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000266",
+      "_japanese": "イベント「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Samurai Heart (Some Like It Hot!!).\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「サムライハート(Some Like It Hot!!)」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「사무라이 하트(Some Like It Hot!!)」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000267",
+      "_japanese": "イベント「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Samurai Heart (Some Like It Hot!!).\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「サムライハート(Some Like It Hot!!)」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「사무라이 하트(Some Like It Hot!!)」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000268",
+      "_japanese": "イベント「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Samurai Heart (Some Like It Hot!!).\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「サムライハート(Some Like It Hot!!)」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「사무라이 하트(Some Like It Hot!!)」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000269",
+      "_japanese": "イベント「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Samurai Heart (Some Like It Hot!!).\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「サムライハート(Some Like It Hot!!)」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「사무라이 하트(Some Like It Hot!!)」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000270",
+      "_japanese": "イベント「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Samurai Heart (Some Like It Hot!!).\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「サムライハート(Some Like It Hot!!)」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「사무라이 하트(Some Like It Hot!!)」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000271",
+      "_japanese": "イベント「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Samurai Heart (Some Like It Hot!!).\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「サムライハート(Some Like It Hot!!)」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「사무라이 하트(Some Like It Hot!!)」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000272",
+      "_japanese": "イベント「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」スコアランキング報酬で獲得",
+      "_english": "Obtained via the Score Ranking Rewards for Hangry Ambition Session!! \"Samurai Heart (Some Like It Hot!!).\"",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，樂曲「サムライハート(Some Like It Hot!!)」分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」「サムライハート(Some Like It Hot!!)」分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 「사무라이 하트(Some Like It Hot!!)」 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000273",
+      "_japanese": "イベント「Hangry 野心 Session!!」総合スコアランキング報酬で獲得",
+      "_english": "Obtained via the Total Score Ranking Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，綜合分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」综合分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 종합 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000274",
+      "_japanese": "イベント「Hangry 野心 Session!!」総合スコアランキング報酬で獲得",
+      "_english": "Obtained via the Total Score Ranking Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，綜合分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」综合分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 종합 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000275",
+      "_japanese": "イベント「Hangry 野心 Session!!」総合スコアランキング報酬で獲得",
+      "_english": "Obtained via the Total Score Ranking Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，綜合分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」综合分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 종합 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000276",
+      "_japanese": "イベント「Hangry 野心 Session!!」総合スコアランキング報酬で獲得",
+      "_english": "Obtained via the Total Score Ranking Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，綜合分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」综合分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 종합 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000277",
+      "_japanese": "イベント「Hangry 野心 Session!!」総合スコアランキング報酬で獲得",
+      "_english": "Obtained via the Total Score Ranking Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，綜合分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」综合分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 종합 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000278",
+      "_japanese": "イベント「Hangry 野心 Session!!」総合スコアランキング報酬で獲得",
+      "_english": "Obtained via the Total Score Ranking Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，綜合分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」综合分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 종합 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000279",
+      "_japanese": "イベント「Hangry 野心 Session!!」総合スコアランキング報酬で獲得",
+      "_english": "Obtained via the Total Score Ranking Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，綜合分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」综合分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 종합 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000280",
+      "_japanese": "イベント「Hangry 野心 Session!!」総合スコアランキング報酬で獲得",
+      "_english": "Obtained via the Total Score Ranking Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」，綜合分數排行榜報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」综合分数排名奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 종합 스코어 랭킹 보상으로 획득"
+    },
+    {
+      "_id": "Degree_Description_20000281",
+      "_japanese": "イベント「Hangry 野心 Session!!」 プレミアムミッションパス報酬で獲得",
+      "_english": "Obtained via the Premium Mission Pass Rewards for Hangry Ambition Session!!",
+      "_traditionalChinese": "透過活動「Hangry 野心 Session!!」Premium任務通行證報酬獲得",
+      "_simplifiedChinese": "通过活动「Hangry 野心 Session!!」高级任务通行证奖励获得",
+      "_korean": "이벤트 「Hangry 야심 Session!!」 프리미엄 미션 패스 보상으로 획득"
+    },
+    {
       "_id": "Degree_Name_20000001",
       "_japanese": "[ステッカー]アイの奔流 AtoZ/夢我夢中 1位",
       "_english": "[Sticker] Love Rush A to Z/mugamuchu 1st place",
@@ -31601,6 +32049,270 @@
       "_korean": "[스티커] 성스러운 불빛 아래, 길 잃은 아이들은"
     },
     {
+      "_id": "Degree_Name_20000249",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ライド・オン・プライド！ 1位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Ride on Pride! 1st Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Ride on Pride! 第1名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Ride on Pride! 第1名",
+      "_korean": "[스티커] Hangry 야심 Session!!/라이드 온 프라이드! 1위"
+    },
+    {
+      "_id": "Degree_Name_20000250",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ライド・オン・プライド！ 2位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Ride on Pride! 2nd Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Ride on Pride! 第2名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Ride on Pride! 第2名",
+      "_korean": "[스티커] Hangry 야심 Session!!/라이드 온 프라이드! 2위"
+    },
+    {
+      "_id": "Degree_Name_20000251",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ライド・オン・プライド！ 3位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Ride on Pride! 3rd Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Ride on Pride! 第3名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Ride on Pride! 第3名",
+      "_korean": "[스티커] Hangry 야심 Session!!/라이드 온 프라이드! 3위"
+    },
+    {
+      "_id": "Degree_Name_20000252",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ライド・オン・プライド！ TOP10",
+      "_english": "[Sticker] Hangry Ambition Session!!/Ride on Pride! TOP10",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Ride on Pride! TOP10",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Ride on Pride! TOP10",
+      "_korean": "[스티커] Hangry 야심 Session!!/라이드 온 프라이드! TOP10"
+    },
+    {
+      "_id": "Degree_Name_20000253",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ライド・オン・プライド！ TOP100",
+      "_english": "[Sticker] Hangry Ambition Session!!/Ride on Pride! TOP100",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Ride on Pride! TOP100",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Ride on Pride! TOP100",
+      "_korean": "[스티커] Hangry 야심 Session!!/라이드 온 프라이드! TOP100"
+    },
+    {
+      "_id": "Degree_Name_20000254",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ライド・オン・プライド！ TOP1000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Ride on Pride! TOP1000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Ride on Pride! TOP1000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Ride on Pride! TOP1000",
+      "_korean": "[스티커] Hangry 야심 Session!!/라이드 온 프라이드! TOP1000"
+    },
+    {
+      "_id": "Degree_Name_20000255",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ライド・オン・プライド！ TOP5000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Ride on Pride! TOP5000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Ride on Pride! TOP5000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Ride on Pride! TOP5000",
+      "_korean": "[스티커] Hangry 야심 Session!!/라이드 온 프라이드! TOP5000"
+    },
+    {
+      "_id": "Degree_Name_20000256",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ライド・オン・プライド！ TOP10000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Ride on Pride! TOP10000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Ride on Pride! TOP10000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Ride on Pride! TOP10000",
+      "_korean": "[스티커] Hangry 야심 Session!!/라이드 온 프라이드! TOP10000"
+    },
+    {
+      "_id": "Degree_Name_20000257",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ホーミー・タイッ！！ 1位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Homie's Tie!! 1st Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Homie’s Tie!! 第1名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Homie’s Tie!! 第1名",
+      "_korean": "[스티커] Hangry 야심 Session!!/호미 타이!! 1위"
+    },
+    {
+      "_id": "Degree_Name_20000258",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ホーミー・タイッ！！ 2位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Homie's Tie!! 2nd Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Homie’s Tie!! 第2名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Homie’s Tie!! 第2名",
+      "_korean": "[스티커] Hangry 야심 Session!!/호미 타이!! 2위"
+    },
+    {
+      "_id": "Degree_Name_20000259",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ホーミー・タイッ！！ 3位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Homie's Tie!! 3rd Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Homie’s Tie!! 第3名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Homie’s Tie!! 第3名",
+      "_korean": "[스티커] Hangry 야심 Session!!/호미 타이!! 3위"
+    },
+    {
+      "_id": "Degree_Name_20000260",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ホーミー・タイッ！！ TOP10",
+      "_english": "[Sticker] Hangry Ambition Session!!/Homie's Tie!! TOP10",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Homie’s Tie!! TOP10",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Homie’s Tie!! TOP10",
+      "_korean": "[스티커] Hangry 야심 Session!!/호미 타이!! TOP10"
+    },
+    {
+      "_id": "Degree_Name_20000261",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ホーミー・タイッ！！ TOP100",
+      "_english": "[Sticker] Hangry Ambition Session!!/Homie's Tie!! TOP100",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Homie’s Tie!! TOP100",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Homie’s Tie!! TOP100",
+      "_korean": "[스티커] Hangry 야심 Session!!/호미 타이!! TOP100"
+    },
+    {
+      "_id": "Degree_Name_20000262",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ホーミー・タイッ！！ TOP1000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Homie's Tie!! TOP1000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Homie’s Tie!! TOP1000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Homie’s Tie!! TOP1000",
+      "_korean": "[스티커] Hangry 야심 Session!!/호미 타이!! TOP1000"
+    },
+    {
+      "_id": "Degree_Name_20000263",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ホーミー・タイッ！！ TOP5000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Homie's Tie!! TOP5000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Homie’s Tie!! TOP5000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Homie’s Tie!! TOP5000",
+      "_korean": "[스티커] Hangry 야심 Session!!/호미 타이!! TOP5000"
+    },
+    {
+      "_id": "Degree_Name_20000264",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/ホーミー・タイッ！！ TOP10000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Homie's Tie!! TOP10000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ Homie’s Tie!! TOP10000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/Homie’s Tie!! TOP10000",
+      "_korean": "[스티커] Hangry 야심 Session!!/호미 타이!! TOP10000"
+    },
+    {
+      "_id": "Degree_Name_20000265",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) 1位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Samurai Heart (Some Like It Hot!!) 1st Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ サムライハート(Some Like It Hot!!) 第1名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) 第1名",
+      "_korean": "[스티커] Hangry 야심 Session!!/사무라이 하트(Some Like It Hot!!) 1위"
+    },
+    {
+      "_id": "Degree_Name_20000266",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) 2位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Samurai Heart (Some Like It Hot!!) 2nd Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ サムライハート(Some Like It Hot!!) 第2名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) 第2名",
+      "_korean": "[스티커] Hangry 야심 Session!!/사무라이 하트(Some Like It Hot!!) 2위"
+    },
+    {
+      "_id": "Degree_Name_20000267",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) 3位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Samurai Heart (Some Like It Hot!!) 3rd Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ サムライハート(Some Like It Hot!!) 第3名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) 第3名",
+      "_korean": "[스티커] Hangry 야심 Session!!/사무라이 하트(Some Like It Hot!!) 3위"
+    },
+    {
+      "_id": "Degree_Name_20000268",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP10",
+      "_english": "[Sticker] Hangry Ambition Session!!/Samurai Heart (Some Like It Hot!!) TOP10",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ サムライハート(Some Like It Hot!!) TOP10",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP10",
+      "_korean": "[스티커] Hangry 야심 Session!!/사무라이 하트(Some Like It Hot!!) TOP10"
+    },
+    {
+      "_id": "Degree_Name_20000269",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP100",
+      "_english": "[Sticker] Hangry Ambition Session!!/Samurai Heart (Some Like It Hot!!) TOP100",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ サムライハート(Some Like It Hot!!) TOP100",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP100",
+      "_korean": "[스티커] Hangry 야심 Session!!/사무라이 하트(Some Like It Hot!!) TOP100"
+    },
+    {
+      "_id": "Degree_Name_20000270",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP1000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Samurai Heart (Some Like It Hot!!) TOP1000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ サムライハート(Some Like It Hot!!) TOP1000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP1000",
+      "_korean": "[스티커] Hangry 야심 Session!!/사무라이 하트(Some Like It Hot!!) TOP1000"
+    },
+    {
+      "_id": "Degree_Name_20000271",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP5000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Samurai Heart (Some Like It Hot!!) TOP5000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ サムライハート(Some Like It Hot!!) TOP5000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP5000",
+      "_korean": "[스티커] Hangry 야심 Session!!/사무라이 하트(Some Like It Hot!!) TOP5000"
+    },
+    {
+      "_id": "Degree_Name_20000272",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP10000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Samurai Heart (Some Like It Hot!!) TOP10000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/ サムライハート(Some Like It Hot!!) TOP10000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/サムライハート(Some Like It Hot!!) TOP10000",
+      "_korean": "[스티커] Hangry 야심 Session!!/사무라이 하트(Some Like It Hot!!) TOP10000"
+    },
+    {
+      "_id": "Degree_Name_20000273",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/総合ランキング 1位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Total Ranking 1st Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/綜合排行榜 第1名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/综合排名 第1名",
+      "_korean": "[스티커] Hangry 야심 Session!!/종합 랭킹 1위"
+    },
+    {
+      "_id": "Degree_Name_20000274",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/総合ランキング 2位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Total Ranking 2nd Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/綜合排行榜 第2名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/综合排名 第2名",
+      "_korean": "[스티커] Hangry 야심 Session!!/종합 랭킹 2위"
+    },
+    {
+      "_id": "Degree_Name_20000275",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/総合ランキング 3位",
+      "_english": "[Sticker] Hangry Ambition Session!!/Total Ranking 3rd Place",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/綜合排行榜 第3名",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/综合排名 第3名",
+      "_korean": "[스티커] Hangry 야심 Session!!/종합 랭킹 3위"
+    },
+    {
+      "_id": "Degree_Name_20000276",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/総合ランキング TOP10",
+      "_english": "[Sticker] Hangry Ambition Session!!/Total Ranking TOP10",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/綜合排行榜 TOP10",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/综合排名 TOP10",
+      "_korean": "[스티커] Hangry 야심 Session!!/종합 랭킹 TOP10"
+    },
+    {
+      "_id": "Degree_Name_20000277",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/総合ランキング TOP100",
+      "_english": "[Sticker] Hangry Ambition Session!!/Total Ranking TOP100",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/綜合排行榜 TOP100",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/综合排名 TOP100",
+      "_korean": "[스티커] Hangry 야심 Session!!/종합 랭킹 TOP100"
+    },
+    {
+      "_id": "Degree_Name_20000278",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/総合ランキング TOP1000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Total Ranking TOP1000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/綜合排行榜 TOP1000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/综合排名 TOP1000",
+      "_korean": "[스티커] Hangry 야심 Session!!/종합 랭킹 TOP1000"
+    },
+    {
+      "_id": "Degree_Name_20000279",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/総合ランキング TOP5000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Total Ranking TOP5000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/綜合排行榜 TOP5000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/综合排名 TOP5000",
+      "_korean": "[스티커] Hangry 야심 Session!!/종합 랭킹 TOP5000"
+    },
+    {
+      "_id": "Degree_Name_20000280",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!/総合ランキング TOP10000",
+      "_english": "[Sticker] Hangry Ambition Session!!/Total Ranking TOP10000",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!/綜合排行榜 TOP10000",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!/综合排名 TOP10000",
+      "_korean": "[스티커] Hangry 야심 Session!!/종합 랭킹 TOP10000"
+    },
+    {
+      "_id": "Degree_Name_20000281",
+      "_japanese": "[ステッカー]Hangry 野心 Session!!",
+      "_english": "[Sticker] Hangry Ambition Session!!",
+      "_traditionalChinese": "[貼紙]Hangry 野心 Session!!",
+      "_simplifiedChinese": "[贴纸]Hangry 野心 Session!!",
+      "_korean": "[스티커] Hangry 야심 Session!!"
+    },
+    {
       "_id": "Degree_Description_10000001",
       "_japanese": "「迷星叫」を100回クリアで獲得",
       "_english": "Obtained by clearing \"Mayoiuta\" 100 times.",
@@ -32049,6 +32761,14 @@
       "_korean": "「UNDEAD」 100회 클리어 시 획득"
     },
     {
+      "_id": "Degree_Description_10000065",
+      "_japanese": "「ずうっといっしょ！」を100回クリアで獲得",
+      "_english": "Obtained by clearing \"ALWAYS BE WITH YOU XD\" 100 times.",
+      "_traditionalChinese": "通關「ずうっといっしょ！」100次即獲得",
+      "_simplifiedChinese": "完成「ずうっといっしょ！」100次时获得",
+      "_korean": "「쭈욱 함께!」 100회 클리어 시 획득"
+    },
+    {
       "_id": "Degree_Description_10000066",
       "_japanese": "「ちゅ、多様性。」を100回クリアで獲得",
       "_english": "Obtained by clearing \"Chu, Tayousei.\" 100 times.",
@@ -32415,6 +33135,14 @@
       "_traditionalChinese": "通關「DIVINE」100次即獲得",
       "_simplifiedChinese": "完成「DIVINE」100次时获得",
       "_korean": "「DIVINE」 100회 클리어 시 획득"
+    },
+    {
+      "_id": "Degree_Description_10000136",
+      "_japanese": "「ライド・オン・プライド！」を100回クリアで獲得",
+      "_english": "Obtained by clearing \"Ride on Pride!\" 100 times.",
+      "_traditionalChinese": "通關「Ride on Pride!」100次即獲得",
+      "_simplifiedChinese": "完成「Ride on Pride!」100次时获得",
+      "_korean": "「라이드 온 프라이드!」 100회 클리어 시 획득"
     },
     {
       "_id": "Degree_Name_10000001",
@@ -32865,6 +33593,14 @@
       "_korean": "[스티커] UNDEAD 재킷"
     },
     {
+      "_id": "Degree_Name_10000065",
+      "_japanese": "[ステッカー]ずうっといっしょ！ジャケット",
+      "_english": "[Sticker] ALWAYS BE WITH YOU XD Jacket",
+      "_traditionalChinese": "[貼紙]ずうっといっしょ！封面",
+      "_simplifiedChinese": "[贴纸]ずうっといっしょ！封面",
+      "_korean": "[스티커] 쭈욱 함께! 재킷"
+    },
+    {
       "_id": "Degree_Name_10000066",
       "_japanese": "[ステッカー]ちゅ、多様性。ジャケット",
       "_english": "[Sticker] Chu, Tayousei. Jacket",
@@ -33231,6 +33967,14 @@
       "_traditionalChinese": "[貼紙]DIVINE封面",
       "_simplifiedChinese": "[贴纸]DIVINE封面",
       "_korean": "[스티커] DIVINE 재킷"
+    },
+    {
+      "_id": "Degree_Name_10000136",
+      "_japanese": "[ステッカー]ライド・オン・プライド！ジャケット",
+      "_english": "[Sticker] Ride on Pride! Jacket",
+      "_traditionalChinese": "[貼紙]Ride on Pride!封面",
+      "_simplifiedChinese": "[贴纸]Ride on Pride!封面",
+      "_korean": "[스티커] 라이드 온 프라이드! 재킷"
     },
     {
       "_id": "Degree_Description_30000001",
@@ -33735,6 +34479,30 @@
       "_traditionalChinese": "「[沐浴在街燈下]椎名立希」覺醒4次後獲得",
       "_simplifiedChinese": "「[沐浴在街边的灯光下]椎名立希」觉醒4次后获得",
       "_korean": "「[거리의 불빛 아래서] 시이나 타키」 4회 각성 시 획득"
+    },
+    {
+      "_id": "Degree_Description_30000064",
+      "_japanese": "「[天崩サンダー・ビート]梅里 ちえり」を4回覚醒すると獲得",
+      "_english": "Obtained by awakening \"Chieri Umezato [Sky-Shattering Thunder Beat]\" 4 times.",
+      "_traditionalChinese": "「[天崩雷霆・節拍]梅里千櫻梨」覺醒4次後獲得",
+      "_simplifiedChinese": "「[崩天・惊雷节拍]梅里千樱梨」觉醒4次后获得",
+      "_korean": "「[하늘을 가르는 썬더 비트] 우메자토 치에리」 4회 각성 시 획득"
+    },
+    {
+      "_id": "Degree_Description_30000065",
+      "_japanese": "「[蒼天クリア・サウンド]馬橋 心玖」を4回覚醒すると獲得",
+      "_english": "Obtained by awakening \"Miku Mahashi [Azure Sky Clear Sound]\" 4 times.",
+      "_traditionalChinese": "「[蒼天澄澈・弦音]馬橋心玖」覺醒4次後獲得",
+      "_simplifiedChinese": "「[苍天・澄澈之声]马桥心玖」觉醒4次后获得",
+      "_korean": "「[푸른 하늘의 클리어 사운드] 마하시 미쿠」 4회 각성 시 획득"
+    },
+    {
+      "_id": "Degree_Description_30000066",
+      "_japanese": "「[白翼スカイワード]四宮 寧月」を4回覚醒すると獲得",
+      "_english": "Obtained by awakening \"Shizuku Shinomiya [Skyward on White Wings]\" 4 times.",
+      "_traditionalChinese": "「[翱翔天際的白翼]四宮寧月」覺醒4次後獲得",
+      "_simplifiedChinese": "「[翱翔天际的白翼]四宫宁月」觉醒4次后获得",
+      "_korean": "「[하얀 날개의 스카이워드] 시노미야 시즈쿠」 4회 각성 시 획득"
     },
     {
       "_id": "Degree_Description_30000067",
@@ -34247,6 +35015,30 @@
       "_traditionalChinese": "[貼紙][沐浴在街燈下]椎名立希",
       "_simplifiedChinese": "[贴纸][沐浴在街边的灯光下]椎名立希",
       "_korean": "[스티커] [거리의 불빛 아래서] 시이나 타키"
+    },
+    {
+      "_id": "Degree_Name_30000064",
+      "_japanese": "[ステッカー][天崩サンダー・ビート]梅里 ちえり",
+      "_english": "[Sticker] Chieri Umezato [Sky-Shattering Thunder Beat]",
+      "_traditionalChinese": "[貼紙][天崩雷霆・節拍]梅里千櫻梨",
+      "_simplifiedChinese": "[贴纸][崩天・惊雷节拍]梅里千樱梨",
+      "_korean": "[스티커] [하늘을 가르는 썬더 비트] 우메자토 치에리"
+    },
+    {
+      "_id": "Degree_Name_30000065",
+      "_japanese": "[ステッカー][蒼天クリア・サウンド]馬橋 心玖",
+      "_english": "[Sticker] Miku Mahashi [Azure Sky Clear Sound]",
+      "_traditionalChinese": "[貼紙][蒼天澄澈・弦音]馬橋心玖",
+      "_simplifiedChinese": "[贴纸][苍天・澄澈之声]马桥心玖",
+      "_korean": "[스티커] [푸른 하늘의 클리어 사운드] 마하시 미쿠"
+    },
+    {
+      "_id": "Degree_Name_30000066",
+      "_japanese": "[ステッカー][白翼スカイワード]四宮 寧月",
+      "_english": "[Sticker] Shizuku Shinomiya [Skyward on White Wings]",
+      "_traditionalChinese": "[貼紙][翱翔天際的白翼]四宮寧月",
+      "_simplifiedChinese": "[贴纸][翱翔天际的白翼]四宫宁月",
+      "_korean": "[스티커] [하얀 날개의 스카이워드] 시노미야 시즈쿠"
     },
     {
       "_id": "Degree_Name_30000067",
@@ -36233,6 +37025,14 @@
       "_korean": "[스티커] ピース＆グルーヴ(한정)"
     },
     {
+      "_id": "Degree_Name_286",
+      "_japanese": "[ステッカー]限界を穿つAMBITIOUS ROCK",
+      "_english": "[Sticker] Limit-Breaking AMBITIOUS ROCK",
+      "_traditionalChinese": "[貼紙]突破界限的AMBITIOUS ROCK",
+      "_simplifiedChinese": "[贴纸]突破极限的AMBITIOUS ROCK",
+      "_korean": "[스티커] 한계를 돌파하는 AMBITIOUS ROCK"
+    },
+    {
       "_id": "Degree_Name_287",
       "_japanese": "[ステッカー]夢限大みゅーたいぷ Band Anniversary 26",
       "_english": "[Sticker] Mugendai MewType Band Anniversary 26",
@@ -36257,6 +37057,22 @@
       "_korean": "[스티커] 유노 커스텀 (원조! 뱅드림짱)"
     },
     {
+      "_id": "Degree_Name_290",
+      "_japanese": "[ステッカー]極夜",
+      "_english": "[Sticker] 極夜",
+      "_traditionalChinese": "[貼紙]極夜",
+      "_simplifiedChinese": "[贴纸]極夜",
+      "_korean": "[스티커] 極夜"
+    },
+    {
+      "_id": "Degree_Name_291",
+      "_japanese": "[ステッカー]極夜(限定)",
+      "_english": "[Sticker] 極夜 (Limited)",
+      "_traditionalChinese": "[貼紙]極夜（限定）",
+      "_simplifiedChinese": "[贴纸]極夜(限定)",
+      "_korean": "[스티커] 極夜(한정)"
+    },
+    {
       "_id": "Degree_Name_292",
       "_japanese": "[ステッカー]クリスマスツリー",
       "_english": "[Sticker] Christmas Tree",
@@ -36271,6 +37087,46 @@
       "_traditionalChinese": "[貼紙]聖誕帽",
       "_simplifiedChinese": "[贴纸]圣诞帽",
       "_korean": "[스티커] 산타 모자"
+    },
+    {
+      "_id": "Degree_Name_294",
+      "_japanese": "[ステッカー]オーナメント MyGO!!!!! ver.",
+      "_english": "[Sticker] オーナメント MyGO!!!!! ver.",
+      "_traditionalChinese": "[貼紙]裝飾 MyGO!!!!! ver.",
+      "_simplifiedChinese": "[贴纸]挂饰 MyGO!!!!!版",
+      "_korean": "[스티커] 오너먼트 MyGO!!!!! ver."
+    },
+    {
+      "_id": "Degree_Name_295",
+      "_japanese": "[ステッカー]オーナメント Ave Mujica ver.",
+      "_english": "[Sticker] オーナメント Ave Mujica ver.",
+      "_traditionalChinese": "[貼紙]裝飾 Ave Mujica ver.",
+      "_simplifiedChinese": "[贴纸]挂饰 Ave Mujica版",
+      "_korean": "[스티커] 오너먼트 Ave Mujica ver."
+    },
+    {
+      "_id": "Degree_Name_296",
+      "_japanese": "[ステッカー]オーナメント 夢限大みゅーたいぷ ver.",
+      "_english": "[Sticker] オーナメント Mugendai MewType ver.",
+      "_traditionalChinese": "[貼紙]裝飾 夢限大MewType ver.",
+      "_simplifiedChinese": "[贴纸]挂饰 梦限大MewType版",
+      "_korean": "[스티커] 오너먼트 무겐다이 뮤타입 ver."
+    },
+    {
+      "_id": "Degree_Name_297",
+      "_japanese": "[ステッカー]オーナメント millsage ver.",
+      "_english": "[Sticker] オーナメント millsage ver.",
+      "_traditionalChinese": "[貼紙]裝飾 millsage ver.",
+      "_simplifiedChinese": "[贴纸]挂饰 millsage版",
+      "_korean": "[스티커] 오너먼트 millsage ver."
+    },
+    {
+      "_id": "Degree_Name_298",
+      "_japanese": "[ステッカー]オーナメント 一家Dumb Rock! ver.",
+      "_english": "[Sticker] オーナメント Ikka Dumb Rock! ver.",
+      "_traditionalChinese": "[貼紙]裝飾 一家Dumb Rock! ver.",
+      "_simplifiedChinese": "[贴纸]挂饰 一家Dumb Rock!版",
+      "_korean": "[스티커] 오너먼트 일가 Dumb Rock! ver."
     },
     {
       "_id": "Degree_Name_1000000001",
@@ -36825,6 +37681,38 @@
       "_korean": "「[ピース＆グルーヴ] 일가 Dumb Rock!」 4회 상한 해제 시 획득"
     },
     {
+      "_id": "Degree_Description_40000068",
+      "_japanese": "「[ビッグに鳴らせ！！]梅里 ちえり」を4回上限解放すると獲得",
+      "_english": "Obtained by limit breaking \"Chieri Umezato [Play It Big and Loud!!]\" 4 times.",
+      "_traditionalChinese": "「[大聲敲響！！]梅里千櫻梨」開放上限4次後獲得",
+      "_simplifiedChinese": "「[大声敲响！！]梅里千樱梨」上限解锁4次后获得",
+      "_korean": "「[크게 울려라!!] 우메자토 치에리」 4회 상한 해제 시 획득"
+    },
+    {
+      "_id": "Degree_Description_40000069",
+      "_japanese": "「[壁・どーーーん！！]蕾叶&ちえり」を4回上限解放すると獲得",
+      "_english": "Obtained by limit breaking \"Raika & Chieri [Kabedon────!!]\" 4 times.",
+      "_traditionalChinese": "「[壁・咚────！！]蕾葉&千櫻梨」開放上限4次後獲得",
+      "_simplifiedChinese": "「[壁、咚────！！]蕾叶&千樱梨」上限解锁4次后获得",
+      "_korean": "「[벽쿵ーーー!!] 라이카&치에리」 4회 상한 해제 시 획득"
+    },
+    {
+      "_id": "Degree_Description_40000070",
+      "_japanese": "「[ミッション：バレずに連れ出せ！！]矢倉 蓬咲」を4回上限解放すると獲得",
+      "_english": "Obtained by limit breaking \"Yomogi Yakura [Mission: Sneak Out!!]\" 4 times.",
+      "_traditionalChinese": "「[任務：偷渡大作戰！！]矢倉蓬咲」開放上限4次後獲得",
+      "_simplifiedChinese": "「[任务：偷偷带出去！！]矢仓蓬咲」上限解锁4次后获得",
+      "_korean": "「[미션: 몰래 데리고 나가라!!] 야쿠라 요모기」 4회 상한 해제 시 획득"
+    },
+    {
+      "_id": "Degree_Description_40000071",
+      "_japanese": "「[極夜]millsage」を4回上限解放すると獲得",
+      "_english": "Obtained by limit breaking \"millsage [極夜]\" 4 times.",
+      "_traditionalChinese": "「[極夜]millsage」開放上限4次後獲得",
+      "_simplifiedChinese": "「[極夜]millsage」上限解锁4次后获得",
+      "_korean": "「[極夜] millsage」 4회 상한 해제 시 획득"
+    },
+    {
       "_id": "Degree_Name_40000001",
       "_japanese": "[ステッカー][お気に入りのペンギンたち]高松 燈",
       "_english": "[Sticker] Tomori Takamatsu [Favorite Penguins]",
@@ -37361,6 +38249,38 @@
       "_korean": "[스티커] [ピース＆グルーヴ] 일가 Dumb Rock!"
     },
     {
+      "_id": "Degree_Name_40000068",
+      "_japanese": "[ステッカー][ビッグに鳴らせ！！]梅里 ちえり",
+      "_english": "[Sticker] Chieri Umezato [Play It Big and Loud!!]",
+      "_traditionalChinese": "[貼紙][大聲敲響！！]梅里千櫻梨",
+      "_simplifiedChinese": "[贴纸][大声敲响！！]梅里千樱梨",
+      "_korean": "[스티커] [크게 울려라!!] 우메자토 치에리"
+    },
+    {
+      "_id": "Degree_Name_40000069",
+      "_japanese": "[ステッカー][壁・どーーーん！！]蕾叶&ちえり",
+      "_english": "[Sticker] Raika & Chieri [Kabedon────!!]",
+      "_traditionalChinese": "[貼紙][壁・咚────！！]蕾葉&千櫻梨",
+      "_simplifiedChinese": "[贴纸][壁、咚────！！]蕾叶&千樱梨",
+      "_korean": "[스티커] [벽쿵ーーー!!] 라이카&치에리"
+    },
+    {
+      "_id": "Degree_Name_40000070",
+      "_japanese": "[ステッカー][ミッション：バレずに連れ出せ！！]矢倉 蓬咲",
+      "_english": "[Sticker] Yomogi Yakura [Mission: Sneak Out!!]",
+      "_traditionalChinese": "[貼紙][任務：偷渡大作戰！！]矢倉蓬咲",
+      "_simplifiedChinese": "[贴纸][任务：偷偷带出去！！]矢仓蓬咲",
+      "_korean": "[스티커] [미션: 몰래 데리고 나가라!!] 야쿠라 요모기"
+    },
+    {
+      "_id": "Degree_Name_40000071",
+      "_japanese": "[ステッカー][極夜]millsage",
+      "_english": "[Sticker] millsage [極夜]",
+      "_traditionalChinese": "[貼紙][極夜]millsage",
+      "_simplifiedChinese": "[贴纸][極夜]millsage",
+      "_korean": "[스티커] [極夜] millsage"
+    },
+    {
       "_id": "Item_Source_Name_1",
       "_japanese": "タイトル",
       "_english": "Title",
@@ -37559,6 +38479,14 @@
       "_traditionalChinese": "聖夜華燈下，迷途的孩子們",
       "_simplifiedChinese": "圣夜华灯下，迷途的孩子们",
       "_korean": "성스러운 불빛 아래, 길 잃은 아이들은"
+    },
+    {
+      "_id": "Event_Name_0009",
+      "_japanese": "Hangry 野心 Session!!",
+      "_english": "Hangry Ambition Session!!",
+      "_traditionalChinese": "Hangry 野心 Session!!",
+      "_simplifiedChinese": "Hangry 野心 Session!!",
+      "_korean": "Hangry 야심 Session!!"
     },
     {
       "_id": "Exchange_Name_1",
@@ -37769,6 +38697,14 @@
       "_korean": "나기 생일 기념 피크 교환소"
     },
     {
+      "_id": "Exchange_Name_100001",
+      "_japanese": "Hangry 野心 Session!! イベント交換所",
+      "_english": "Hangry Ambition Session!! Event Exchange Shop",
+      "_traditionalChinese": "Hangry 野心 Session!!活動兌換所",
+      "_simplifiedChinese": "Hangry 野心 Session!! 活动交换所",
+      "_korean": "Hangry 야심 Session!! 이벤트 교환소"
+    },
+    {
       "_id": "Exchange_Name_10",
       "_japanese": "[リリース記念]MyGO!!!!!ピックアップガチャ交換所",
       "_english": "[Launch Celebration] MyGO!!!!! Pickup Gacha Exchange Shop",
@@ -37919,6 +38855,22 @@
       "_traditionalChinese": "Lumière de Noël轉蛋 SP貼紙兌換所",
       "_simplifiedChinese": "Lumière de Noël招募 SP贴纸交换所",
       "_korean": "Lumière de Noël 뽑기 SP 스티커 교환소"
+    },
+    {
+      "_id": "Exchange_Name_200002",
+      "_japanese": "限界を穿つAMBITIOUS ROCKガチャ交換所",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Gacha Exchange Shop",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK轉蛋兌換所",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK招募交换所",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 뽑기 교환소"
+    },
+    {
+      "_id": "Exchange_Name_200003",
+      "_japanese": "限界を穿つAMBITIOUS ROCKガチャ SPシール交換所",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Gacha SP Sticker Exchange Shop",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK轉蛋 SP貼紙兌換所",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK招募 SP贴纸交换所",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 뽑기 SP 스티커 교환소"
     },
     {
       "_id": "exchange_title",
@@ -39113,6 +40065,14 @@
       "_korean": "이벤트 보상을 통해 획득한 뽑기 티켓으로 이용할 수 있는 뽑기"
     },
     {
+      "_id": "Gacha_Appeal_40",
+      "_japanese": "イベント報酬で獲得できるガチャチケットで引けるガチャ",
+      "_english": "A Gacha you can pull using Gacha Tickets earned as event rewards.",
+      "_traditionalChinese": "可使用透過活動報酬獲得之轉蛋券抽取此轉蛋",
+      "_simplifiedChinese": "可使用活动奖励中获得的招募券参与的招募",
+      "_korean": "이벤트 보상을 통해 획득한 뽑기 티켓으로 이용할 수 있는 뽑기"
+    },
+    {
       "_id": "Gacha_Description_1",
       "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ",
       "_english": "Gacha with R or Higher Members or Snapshots",
@@ -39391,6 +40351,38 @@
       "_traditionalChinese": "可獲得R以上團員或是快照的轉蛋\n\n透過活動「聖夜華燈下，迷途的孩子們」報酬獲得之轉蛋券可抽取此轉蛋。",
       "_simplifiedChinese": "可获得R及以上稀有度成员或留影的招募。\n\n可使用活动「圣夜华灯下，迷途的孩子们」奖励中获得的招募券参与。",
       "_korean": "레어리티 R 이상의 멤버 또는 스냅을 획득할 수 있는 뽑기입니다.\n\n이벤트 「성스러운 불빛 아래, 길 잃은 아이들은」의 보상으로 획득한 뽑기 티켓으로 이용할 수 있습니다."
+    },
+    {
+      "_id": "Gacha_Description_37",
+      "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ",
+      "_english": "Gacha with R or Higher Members or Snapshots",
+      "_traditionalChinese": "可獲得R以上團員或是快照的轉蛋",
+      "_simplifiedChinese": "可获得R及以上成员或留影的招募",
+      "_korean": "R 이상 멤버 또는 스냅을 획득할 수 있는 뽑기"
+    },
+    {
+      "_id": "Gacha_Description_38",
+      "_japanese": "ピックアップSSRのメンバーまたはスナップを獲得できるガチャ",
+      "_english": "Pickup Gacha with SSR Members or Snapshots",
+      "_traditionalChinese": "可獲得Pick Up SSR團員或是快照的轉蛋",
+      "_simplifiedChinese": "可获得Pick Up SSR成员或留影的招募",
+      "_korean": "픽업 SSR 멤버 또는 스냅을 획득할 수 있는 뽑기"
+    },
+    {
+      "_id": "Gacha_Description_39",
+      "_japanese": "SSRのメンバーを獲得できるガチャ",
+      "_english": "Gacha with SSR Members",
+      "_traditionalChinese": "可獲得SSR團員的轉蛋",
+      "_simplifiedChinese": "可获得SSR成员的招募",
+      "_korean": "SSR 멤버를 획득할 수 있는 뽑기"
+    },
+    {
+      "_id": "Gacha_Description_40",
+      "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ\n\nイベント「Hangry 野心 Session!!」報酬で獲得できるガチャチケットでご利用いただけます。",
+      "_english": "A Gacha that yields Members or Snapshots of rarity R or higher.\n\nUse Gacha Tickets earned as rewards in \"Hangry Ambition Session!!\"",
+      "_traditionalChinese": "可獲得R以上團員或是快照的轉蛋\n\n透過活動「Hangry 野心 Session!!」報酬獲得之轉蛋券可抽取此轉蛋。",
+      "_simplifiedChinese": "可获得R及以上稀有度成员或留影的招募。\n\n可使用活动「Hangry 野心 Session!!」奖励中获得的招募券参与。",
+      "_korean": "R 이상 멤버 또는 스냅을 획득할 수 있는 뽑기\n\n이벤트 「Hangry 야심 Session!!」 보상을 통해 획득한 뽑기 티켓으로 이용할 수 있습니다."
     },
     {
       "_id": "gacha_ensured_rarity",
@@ -40239,6 +41231,38 @@
       "_traditionalChinese": "Lumière de Noël 活動券轉蛋",
       "_simplifiedChinese": "Lumière de Noël 活动券招募",
       "_korean": "Lumière de Noël 이벤트 티켓 뽑기"
+    },
+    {
+      "_id": "Gacha_Name_37",
+      "_japanese": "限界を穿つAMBITIOUS ROCKガチャ",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Gacha",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK轉蛋",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK招募",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 뽑기"
+    },
+    {
+      "_id": "Gacha_Name_38",
+      "_japanese": "限界を穿つAMBITIOUS ROCK SPシール交換所チケット専用 PickUp SSR確定チケットガチャ",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Pick Up SSR Guaranteed Ticket Gacha (SP Sticker Exchange Shop Tickets Only)",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK SP貼紙兌換所轉蛋券專用 PickUp SSR保證券轉蛋",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK SP贴纸交换所招募券专用 PickUp SSR必得券招募",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK SP 스티커 교환소 티켓 전용 픽업 SSR 확정 티켓 뽑기"
+    },
+    {
+      "_id": "Gacha_Name_39",
+      "_japanese": "限界を穿つAMBITIOUS ROCK SPシール交換所チケット専用 SSRメンバー確定チケットガチャ",
+      "_english": "Limit-Breaking AMBITIOUS ROCK SSR Member Guaranteed Ticket Gacha (SP Sticker Exchange Shop Tickets Only)",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK SP貼紙兌換所轉蛋券專用 SSR團員保證券轉蛋",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK SP贴纸交换所招募券专用 SSR成员必得券招募",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK SP 스티커 교환소 티켓 전용 SSR 멤버 확정 티켓 뽑기"
+    },
+    {
+      "_id": "Gacha_Name_40",
+      "_japanese": "限界を穿つAMBITIOUS ROCK チケットガチャ",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Ticket Gacha",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK 活動券轉蛋",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK 活动券招募",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 이벤트 티켓 뽑기"
     },
     {
       "_id": "gacha_rates_label_draw_one",
@@ -46337,6 +47361,14 @@
       "_korean": "이벤트 교환소에서 사용하는 아이템"
     },
     {
+      "_id": "Item_Description_44",
+      "_japanese": "イベント交換所で使用するアイテム",
+      "_english": "An item used at the Event Exchange Shop.",
+      "_traditionalChinese": "在活動兌換所使用的道具",
+      "_simplifiedChinese": "在活动交换所中使用的道具",
+      "_korean": "이벤트 교환소에서 사용하는 아이템"
+    },
+    {
       "_id": "Item_Description_45",
       "_japanese": "イベント交換所で使用するアイテム",
       "_english": "An item used at the Event Exchange Shop.",
@@ -46577,6 +47609,22 @@
       "_korean": "SP 스티커 교환소에서 사용하는 아이템"
     },
     {
+      "_id": "Item_Description_3000006",
+      "_japanese": "SPシール交換所で使用するアイテム",
+      "_english": "An item used at the SP Sticker Exchange Shop.",
+      "_traditionalChinese": "在SP貼紙兌換所使用的道具",
+      "_simplifiedChinese": "可在SP贴纸交换所使用的道具",
+      "_korean": "SP 스티커 교환소에서 사용하는 아이템"
+    },
+    {
+      "_id": "Item_Description_3000007",
+      "_japanese": "イベント交換所で使用するアイテム",
+      "_english": "An item used at the Event Exchange Shop.",
+      "_traditionalChinese": "在活動兌換所使用的道具",
+      "_simplifiedChinese": "在活动交换所中使用的道具",
+      "_korean": "이벤트 교환소에서 사용하는 아이템"
+    },
+    {
       "_id": "Item_Name_3000001",
       "_japanese": "夢限大みゅーたいぷ バンド記念日ピック",
       "_english": "Mugendai MewType Band Anniversary Pick",
@@ -46617,6 +47665,22 @@
       "_korean": "Lumière de Noël 뽑기 SP 스티커"
     },
     {
+      "_id": "Item_Name_3000006",
+      "_japanese": "限界を穿つAMBITIOUS ROCKガチャ SPシール",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Gacha SP Sticker",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK SP貼紙",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK招募 SP贴纸",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 뽑기 SP 스티커"
+    },
+    {
+      "_id": "Item_Name_3000007",
+      "_japanese": "イベントバッジ(翡翠)",
+      "_english": "Event Badge (Jade)",
+      "_traditionalChinese": "活動獎章（翡翠）",
+      "_simplifiedChinese": "活动徽章（翡翠）",
+      "_korean": "이벤트 배지 (그린)"
+    },
+    {
       "_id": "Item_Phonetic_Name_3000001",
       "_japanese": "むげんだいみゅーたいぷ ばんどきねんびぴっく",
       "_english": "Mugendai MewType Band Anniversary Pick",
@@ -46655,6 +47719,22 @@
       "_traditionalChinese": "Lumière de Noël轉蛋 SP貼紙",
       "_simplifiedChinese": "Lumière de Noël招募 SP贴纸",
       "_korean": "Lumière de Noël 뽑기 SP 스티커"
+    },
+    {
+      "_id": "Item_Phonetic_Name_3000006",
+      "_japanese": "げんかいをうがつあんびしゃすろっくガチャ SPシール",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Gacha SP Sticker",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK SP貼紙",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK招募 SP贴纸",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 뽑기 SP 스티커"
+    },
+    {
+      "_id": "Item_Phonetic_Name_3000007",
+      "_japanese": "イベントバッジ(翡翠)",
+      "_english": "Event Badge (Jade)",
+      "_traditionalChinese": "活動獎章（翡翠）",
+      "_simplifiedChinese": "活动徽章（翡翠）",
+      "_korean": "이벤트 배지 (그린)"
     },
     {
       "_id": "Gacha_Ticket_Description_2000001",
@@ -46801,6 +47881,30 @@
       "_korean": "Lumière de Noël 이벤트 티켓 뽑기에 사용할 수 있는 티켓입니다."
     },
     {
+      "_id": "Gacha_Ticket_Description_2000020",
+      "_japanese": "限界を穿つAMBITIOUS ROCK SPシール交換所チケット専用 PickUp SSR確定チケットガチャが引けるチケット",
+      "_english": "A ticket for the \"Limit-Breaking AMBITIOUS ROCK Pick Up SSR Guaranteed Ticket Gacha (SP Sticker Exchange Shop Tickets Only).\"",
+      "_traditionalChinese": "可抽取「突破界限的AMBITIOUS ROCK SP貼紙兌換所轉蛋券專用 PickUp SSR保證券轉蛋」的轉蛋券。",
+      "_simplifiedChinese": "可用于「突破极限的AMBITIOUS ROCK SP贴纸交换所招募券专用 PickUp SSR必得券招募」的招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK SP 스티커 교환소 티켓 전용 픽업 SSR 확정 티켓 뽑기에 사용할 수 있는 티켓입니다."
+    },
+    {
+      "_id": "Gacha_Ticket_Description_2000021",
+      "_japanese": "限界を穿つAMBITIOUS ROCK SPシール交換所チケット専用 SSRメンバー確定チケットガチャが引けるチケット",
+      "_english": "A ticket for the \"Limit-Breaking AMBITIOUS ROCK SSR Member Guaranteed Ticket Gacha (SP Sticker Exchange Shop Tickets Only).\"",
+      "_traditionalChinese": "可抽取「突破界限的AMBITIOUS ROCK SP貼紙兌換所轉蛋券專用 SSR團員保證券轉蛋」的轉蛋券。",
+      "_simplifiedChinese": "可用于「突破极限的AMBITIOUS ROCK SP贴纸交换所招募券专用 SSR成员必得券招募」的招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK SP 스티커 교환소 티켓 전용 SSR 멤버 확정 티켓 뽑기에 사용할 수 있는 티켓입니다."
+    },
+    {
+      "_id": "Gacha_Ticket_Description_2000022",
+      "_japanese": "限界を穿つAMBITIOUS ROCK チケットガチャが引けるチケット",
+      "_english": "A ticket for the Limit-Breaking AMBITIOUS ROCK Ticket Gacha.",
+      "_traditionalChinese": "可抽取「突破界限的AMBITIOUS ROCK 活動券轉蛋」的轉蛋券。",
+      "_simplifiedChinese": "可用于进行突破极限的AMBITIOUS ROCK 活动券招募的招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 뽑기에 사용할 수 있는 티켓입니다."
+    },
+    {
       "_id": "Gacha_Ticket_Name_2000001",
       "_japanese": "スターガチャチケット",
       "_english": "Star Gacha Ticket",
@@ -46945,6 +48049,30 @@
       "_korean": "Lumière de Noël 이벤트 뽑기 티켓"
     },
     {
+      "_id": "Gacha_Ticket_Name_2000020",
+      "_japanese": "限界を穿つAMBITIOUS ROCK PickUp SSR確定ガチャチケット",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Pick Up SSR Guaranteed Ticket",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK PickUp 保證SSR轉蛋券",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK PickUp SSR必得招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 픽업 SSR 확정 뽑기 티켓"
+    },
+    {
+      "_id": "Gacha_Ticket_Name_2000021",
+      "_japanese": "限界を穿つAMBITIOUS ROCK SSRメンバー確定ガチャチケット",
+      "_english": "Limit-Breaking AMBITIOUS ROCK SSR Member Guaranteed Gacha Ticket",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK 保證SSR團員轉蛋券",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK SSR成员必得招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK SSR 멤버 확정 뽑기 티켓"
+    },
+    {
+      "_id": "Gacha_Ticket_Name_2000022",
+      "_japanese": "限界を穿つAMBITIOUS ROCK ガチャチケット",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Gacha Ticket",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK 活動轉蛋券",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK 招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 이벤트 뽑기 티켓"
+    },
+    {
       "_id": "Gacha_Ticket_Phonetic_Name_2000001",
       "_japanese": "スターガチャチケット",
       "_english": "Star Gacha Ticket",
@@ -47087,6 +48215,30 @@
       "_traditionalChinese": "Lumière de Noël 轉蛋券",
       "_simplifiedChinese": "Lumière de Noël 招募券",
       "_korean": "Lumière de Noël 뽑기 티켓"
+    },
+    {
+      "_id": "Gacha_Ticket_Phonetic_Name_2000020",
+      "_japanese": "げんかいをうがつあんびしゃすろっく PickUp SSRかくていガチャチケット",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Pick Up SSR Guaranteed Gacha Ticket",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK PickUp 保證SSR轉蛋券",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK PickUp SSR必得招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 픽업 SSR 확정 뽑기 티켓"
+    },
+    {
+      "_id": "Gacha_Ticket_Phonetic_Name_2000021",
+      "_japanese": "げんかいをうがつあんびしゃすろっく SSRメンバーかくていガチャチケット",
+      "_english": "Limit-Breaking AMBITIOUS ROCK SSR Member Guaranteed Gacha Ticket",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK 保證SSR團員轉蛋券",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK SSR成员必得招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK SSR 멤버 확정 뽑기 티켓"
+    },
+    {
+      "_id": "Gacha_Ticket_Phonetic_Name_2000022",
+      "_japanese": "げんかいをうがつあんびしゃすろっく ガチャチケット",
+      "_english": "Limit-Breaking AMBITIOUS ROCK Gacha Ticket",
+      "_traditionalChinese": "突破界限的AMBITIOUS ROCK 活動轉蛋券",
+      "_simplifiedChinese": "突破极限的AMBITIOUS ROCK 招募券",
+      "_korean": "한계를 돌파하는 AMBITIOUS ROCK 이벤트 티켓"
     },
     {
       "_id": "Item_Description_10000001",
@@ -47791,6 +48943,30 @@
       "_traditionalChinese": "[沐浴在街燈下]椎名立希覺醒時使用的道具",
       "_simplifiedChinese": "用于[沐浴在街边的灯光下]椎名立希觉醒的道具",
       "_korean": "[거리의 불빛 아래서]시이나 타키 각성에 사용하는 아이템"
+    },
+    {
+      "_id": "Item_Description_10000089",
+      "_japanese": "[天崩サンダー・ビート]梅里 ちえりの覚醒に使用するアイテム",
+      "_english": "An item used to Awaken Chieri Umezato \"Sky-Shattering Thunder Beat\"",
+      "_traditionalChinese": "[天崩雷霆・節拍]梅里千櫻梨覺醒時使用的道具",
+      "_simplifiedChinese": "用于[崩天・惊雷节拍]梅里千樱梨觉醒的道具",
+      "_korean": "[하늘을 가르는 썬더 비트]우메자토 치에리 각성에 사용하는 아이템"
+    },
+    {
+      "_id": "Item_Description_10000090",
+      "_japanese": "[蒼天クリア・サウンド]馬橋 心玖の覚醒に使用するアイテム",
+      "_english": "An item used to Awaken Miku Mahashi \"Azure Sky Clear Sound\"",
+      "_traditionalChinese": "[蒼天澄澈・弦音]馬橋心玖覺醒時使用的道具",
+      "_simplifiedChinese": "用于[苍天・澄澈之声]马桥心玖觉醒的道具",
+      "_korean": "[푸른 하늘의 클리어 사운드]마하시 미쿠 각성에 사용하는 아이템"
+    },
+    {
+      "_id": "Item_Description_10000091",
+      "_japanese": "[白翼スカイワード]四宮 寧月の覚醒に使用するアイテム",
+      "_english": "An item used to Awaken Shizuku Shinomiya \"Skyward on White Wings\"",
+      "_traditionalChinese": "[翱翔天際的白翼]四宮寧月覺醒時使用的道具",
+      "_simplifiedChinese": "用于[翱翔天际的白翼]四宫宁月觉醒的道具",
+      "_korean": "[하얀 날개의 스카이워드]시노미야 시즈쿠 각성에 사용하는 아이템"
     },
     {
       "_id": "Item_Description_10000092",
@@ -48505,6 +49681,30 @@
       "_korean": "멤버 조각 ([거리의 불빛 아래서] 시이나 타키)"
     },
     {
+      "_id": "Item_Name_10000089",
+      "_japanese": "メンバーピース([天崩サンダー・ビート]梅里 ちえり)",
+      "_english": "Member Piece (Chieri Umezato \"Sky-Shattering Thunder Beat\")",
+      "_traditionalChinese": "團員星輝（[天崩雷霆・節拍]梅里千櫻梨）",
+      "_simplifiedChinese": "成员星辉（[崩天・惊雷节拍]梅里千樱梨）",
+      "_korean": "멤버 조각 ([하늘을 가르는 썬더 비트] 우메자토 치에리)"
+    },
+    {
+      "_id": "Item_Name_10000090",
+      "_japanese": "メンバーピース([蒼天クリア・サウンド]馬橋 心玖)",
+      "_english": "Member Piece (Miku Mahashi \"Azure Sky Clear Sound\")",
+      "_traditionalChinese": "團員星輝（[蒼天澄澈・弦音]馬橋心玖）",
+      "_simplifiedChinese": "成员星辉（[苍天・澄澈之声]马桥心玖）",
+      "_korean": "멤버 조각 ([푸른 하늘의 클리어 사운드] 마하시 미쿠)"
+    },
+    {
+      "_id": "Item_Name_10000091",
+      "_japanese": "メンバーピース([白翼スカイワード]四宮 寧月)",
+      "_english": "Member Piece (Shizuku Shinomiya \"Skyward on White Wings\")",
+      "_traditionalChinese": "團員星輝（[翱翔天際的白翼]四宮寧月）",
+      "_simplifiedChinese": "成员星辉（[翱翔天际的白翼]四宫宁月）",
+      "_korean": "멤버 조각 ([하얀 날개의 스카이워드] 시노미야 시즈쿠)"
+    },
+    {
       "_id": "Item_Name_10000092",
       "_japanese": "メンバーピース([Happy Birthday 26-27]琴平 凪)",
       "_english": "Member Piece (Nagi Kotohira \"Happy Birthday 26-27\")",
@@ -49217,6 +50417,30 @@
       "_korean": "멤버 조각 10000088"
     },
     {
+      "_id": "Item_Phonetic_Name_10000089",
+      "_japanese": "めんばーぴーす10000089",
+      "_english": "Member Piece 10000089",
+      "_traditionalChinese": "團員星輝10000089",
+      "_simplifiedChinese": "成员星辉10000089",
+      "_korean": "멤버 조각 10000089"
+    },
+    {
+      "_id": "Item_Phonetic_Name_10000090",
+      "_japanese": "めんばーぴーす10000090",
+      "_english": "Member Piece 10000090",
+      "_traditionalChinese": "團員星輝10000090",
+      "_simplifiedChinese": "成员星辉10000090",
+      "_korean": "멤버 조각 10000090"
+    },
+    {
+      "_id": "Item_Phonetic_Name_10000091",
+      "_japanese": "めんばーぴーす10000091",
+      "_english": "Member Piece 10000091",
+      "_traditionalChinese": "團員星輝10000091",
+      "_simplifiedChinese": "成员星辉10000091",
+      "_korean": "멤버 조각 10000091"
+    },
+    {
       "_id": "Item_Phonetic_Name_10000092",
       "_japanese": "めんばーぴーす10000092",
       "_english": "Member Piece 10000092",
@@ -49567,6 +50791,14 @@
       "_traditionalChinese": "活動獎章（紺碧）",
       "_simplifiedChinese": "活动徽章（绀碧）",
       "_korean": "이벤트 배지 (블루)"
+    },
+    {
+      "_id": "Item_Name_44",
+      "_japanese": "イベントバッジ(翡翠)",
+      "_english": "Event Badge (Jade)",
+      "_traditionalChinese": "活動獎章（翡翠）",
+      "_simplifiedChinese": "活动徽章（翡翠）",
+      "_korean": "이벤트 배지 (그린)"
     },
     {
       "_id": "Item_Name_45",
@@ -50111,6 +51343,14 @@
       "_traditionalChinese": "活動獎章（紺碧）",
       "_simplifiedChinese": "活动徽章（绀碧）",
       "_korean": "이벤트 배지 (블루)"
+    },
+    {
+      "_id": "Item_Phonetic_Name_44",
+      "_japanese": "イベントバッジ(翡翠)",
+      "_english": "Event Badge (Jade)",
+      "_traditionalChinese": "活動獎章（翡翠）",
+      "_simplifiedChinese": "活动徽章（翡翠）",
+      "_korean": "이벤트 배지 (그린)"
     },
     {
       "_id": "Item_Phonetic_Name_45",
@@ -50903,6 +52143,22 @@
       "_traditionalChinese": "MyGO!!!!!團員的形象值<color=#66FF8C>{effects[0].value/100:F1}%UP</color>\n此外，每編入1名激奏技能為【COMBO】以外的團員（最多2名），\n所有團員的形象值24%UP（最高48%）",
       "_simplifiedChinese": "MyGO!!!!!成员的形象值<color=#66FF8C>提升{effects[0].value/100:F1}%</color>\n此外，每编入1名激奏技能并非【COMBO】的成员（最多2名），\n全体成员的形象值提升24%（最高48%）",
       "_korean": "MyGO!!!!! 멤버의 비주얼 <color=#66FF8C>{effects[0].value/100:F1}% UP</color>\n추가로 격주 스킬이 [COMBO]가 아닌 멤버를 1명 편성할 때마다(최대 2명까지)\n모든 멤버의 비주얼 24% UP(최대 48%)"
+    },
+    {
+      "_id": "Leader_Skill_Name_Description_75",
+      "_japanese": "翡翠メンバーはビジュアル<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに一家Dumb Rock!メンバーのビジュアル{effects[1].value/100:F1}%UP",
+      "_english": "Jade Member's visual <color=#66FF8C>+{effects[0].value/100:F1}%</color>, and Ikka Dumb Rock! Member's visual +{effects[1].value/100:F1}%",
+      "_traditionalChinese": "翡翠團員的形象值<color=#66FF8C>{effects[0].value/100:F1}%UP</color>，且一家Dumb Rock!團員的形象值{effects[1].value/100:F1}%UP",
+      "_simplifiedChinese": "翡翠属性成员的形象值<color=#66FF8C>提升{effects[0].value/100:F1}%</color> 并且一家Dumb Rock!成员的形象值提升{effects[1].value/100:F1}%",
+      "_korean": "그린 멤버의 비주얼 <color=#66FF8C>{effects[0].value/100:F1}% UP</color>, 추가로 일가 Dumb Rock! 멤버의 비주얼 {effects[1].value/100:F1}% UP"
+    },
+    {
+      "_id": "Leader_Skill_Name_Description_76",
+      "_japanese": "一家Dumb Rock!メンバーのパフォーマンス<color=#66FF8C>{effects[0].value/100:F1}%UP</color> さらに撃奏スキル【COMBO】のメンバーはパフォーマンス{effects[1].value/100:F1}%UP",
+      "_english": "Ikka Dumb Rock! Member's performance <color=#66FF8C>+{effects[0].value/100:F1}%</color>, and the performance of Member with COMBO type GEKISO Skill +{effects[1].value/100:F1}%",
+      "_traditionalChinese": "一家Dumb Rock!團員的表演值<color=#66FF8C>{effects[0].value/100:F1}%UP</color>，且持有激奏技能【COMBO】團員的表演值{effects[1].value/100:F1}%UP",
+      "_simplifiedChinese": "一家Dumb Rock!成员的表演值<color=#66FF8C>提升{effects[0].value/100:F1}%</color> 并且带有【COMBO】激奏技能的成员表演值提升{effects[1].value/100:F1}%",
+      "_korean": "일가 Dumb Rock! 멤버의 퍼포먼스 <color=#66FF8C>{effects[0].value/100:F1}% UP</color>, 추가로 격주 스킬 [COMBO] 멤버는 퍼포먼스 {effects[1].value/100:F1}% UP"
     },
     {
       "_id": "Leader_Skill_Name_Description_90001",
@@ -52791,6 +54047,22 @@
       "_traditionalChinese": "MyGO!!!!!＆COMBO以外形象值UP",
       "_simplifiedChinese": "MyGO!!!!!&非COMBO形象值UP",
       "_korean": "MyGO!!!!! & COMBO 이외 비주얼 UP"
+    },
+    {
+      "_id": "Leader_Skill_Name_75",
+      "_japanese": "一家Dumb Rock!&翡翠ビジュアルUP",
+      "_english": "Ikka Dumb Rock! & Jade Visual UP",
+      "_traditionalChinese": "一家Dumb Rock!＆翡翠形象值UP",
+      "_simplifiedChinese": "一家Dumb Rock!&翡翠形象值UP",
+      "_korean": "일가 Dumb Rock! & 그린 비주얼 UP"
+    },
+    {
+      "_id": "Leader_Skill_Name_76",
+      "_japanese": "一家Dumb Rock!&撃奏スキル【COMBO】パフォーマンスUP",
+      "_english": "Ikka Dumb Rock! & COMBO Type GEKISO Skill Performance UP",
+      "_traditionalChinese": "一家Dumb Rock!＆激奏技能【COMBO】表演值UP",
+      "_simplifiedChinese": "一家Dumb Rock!&激奏技能【COMBO】表演值UP",
+      "_korean": "일가 Dumb Rock! & 격주 스킬 [COMBO] 퍼포먼스 UP"
     },
     {
       "_id": "Leader_Skill_Name_90001",
@@ -60641,12 +61913,28 @@
       "_korean": "일가 Dumb Rock! 1st GIG 「ピース＆グルーヴ」 개최 기념 특별 로그인 보상"
     },
     {
+      "_id": "LoginBonus_Name_16",
+      "_japanese": "millsage LIVE 001「極夜」開催記念 特別ログインボーナス",
+      "_english": "millsage LIVE 001 \"極夜\" Celebration Special Login Bonus",
+      "_traditionalChinese": "millsage LIVE 001「極夜」舉辦紀念 特別登入獎勵",
+      "_simplifiedChinese": "millsage LIVE 001「極夜」举办纪念 特别登录奖励",
+      "_korean": "millsage LIVE 001 「極夜」 개최 기념 특별 로그인 보상"
+    },
+    {
       "_id": "LoginBonus_Name_17",
       "_japanese": "クリスマス プレミアムログインボーナス",
       "_english": "Christmas Premium Login Bonus",
       "_traditionalChinese": "聖誕甄選登入獎勵",
       "_simplifiedChinese": "圣诞臻选登录奖励",
       "_korean": "크리스마스 프리미엄 로그인 보상"
+    },
+    {
+      "_id": "LoginBonus_Name_18",
+      "_japanese": "クリスマス スペシャルログインボーナス",
+      "_english": "Christmas Special Login Bonus",
+      "_traditionalChinese": "聖誕節 特別登入獎勵",
+      "_simplifiedChinese": "圣诞节特别登录奖励",
+      "_korean": "크리스마스 특별 로그인 보상"
     },
     {
       "_id": "LoginBonus_Name_1000000001",
@@ -61113,6 +62401,14 @@
       "_korean": "Ayase"
     },
     {
+      "_id": "Lyricist_Name_100065",
+      "_japanese": "キタニタツヤ",
+      "_english": "Tatsuya Kitani",
+      "_traditionalChinese": "キタニタツヤ",
+      "_simplifiedChinese": "キタニタツヤ",
+      "_korean": "Tatsuya Kitani"
+    },
+    {
       "_id": "Lyricist_Name_100066",
       "_japanese": "あの、真部 脩一",
       "_english": "ano, Shuichi Mabe",
@@ -61481,6 +62777,14 @@
       "_korean": "Diggy-MO’"
     },
     {
+      "_id": "Lyricist_Name_100122",
+      "_japanese": "藤井健太郎",
+      "_english": "藤井健太郎",
+      "_traditionalChinese": "藤井健太郎",
+      "_simplifiedChinese": "藤井健太郎",
+      "_korean": "藤井健太郎"
+    },
+    {
       "_id": "MemberGachaVoice_51",
       "_japanese": "私の……心の叫び……！",
       "_english": "Screams... from my heart...!",
@@ -61719,6 +63023,22 @@
       "_traditionalChinese": "呵呵，真美",
       "_simplifiedChinese": "呵呵、真美",
       "_korean": "후후, 예쁘네."
+    },
+    {
+      "_id": "MemberGachaVoice_89",
+      "_japanese": "ビリビリ轟け、ちえりの音！！",
+      "_english": "Crackle and ROAR, Chieri's drums!!",
+      "_traditionalChinese": "轟鳴吧──千櫻梨的鼓聲！！",
+      "_simplifiedChinese": "噼里啪啦地响彻云霄吧，千樱梨的鼓声！！",
+      "_korean": "찌릿찌릿 울려 퍼져라, 치에리의 소리!"
+    },
+    {
+      "_id": "MemberGachaVoice_90",
+      "_japanese": "やるならもっと、でしょ？",
+      "_english": "If we're doing this, let's give it our all, right?",
+      "_traditionalChinese": "要做就得更用心點，對吧？",
+      "_simplifiedChinese": "既然做了就要尽力、对吧？",
+      "_korean": "할 거라면 더 제대로 해야지?"
     },
     {
       "_id": "MemberGachaVoice_92",
@@ -62431,6 +63751,30 @@
       "_traditionalChinese": "沐浴在街燈下",
       "_simplifiedChinese": "沐浴在街边的灯光下",
       "_korean": "거리의 불빛 아래서"
+    },
+    {
+      "_id": "MemberSubtitle_89",
+      "_japanese": "天崩サンダー・ビート",
+      "_english": "Sky-Shattering Thunder Beat",
+      "_traditionalChinese": "天崩雷霆・節拍",
+      "_simplifiedChinese": "崩天・惊雷节拍",
+      "_korean": "하늘을 가르는 썬더 비트"
+    },
+    {
+      "_id": "MemberSubtitle_90",
+      "_japanese": "蒼天クリア・サウンド",
+      "_english": "Azure Sky Clear Sound",
+      "_traditionalChinese": "蒼天澄澈・弦音",
+      "_simplifiedChinese": "苍天・澄澈之声",
+      "_korean": "사운드 푸른 하늘의 클리어 사운드"
+    },
+    {
+      "_id": "MemberSubtitle_91",
+      "_japanese": "白翼スカイワード",
+      "_english": "Skyward on White Wings",
+      "_traditionalChinese": "翱翔天際的白翼",
+      "_simplifiedChinese": "翱翔天际的白翼",
+      "_korean": "하얀 날개의 스카이워드"
     },
     {
       "_id": "MemberSubtitle_92",
@@ -64721,6 +66065,14 @@
       "_korean": "UNDEAD"
     },
     {
+      "_id": "Music_Tilte_100065",
+      "_japanese": "ずうっといっしょ！",
+      "_english": "ALWAYS BE WITH YOU XD",
+      "_traditionalChinese": "ずうっといっしょ！",
+      "_simplifiedChinese": "ずうっといっしょ！",
+      "_korean": "쭈욱 함께!"
+    },
+    {
       "_id": "Music_Tilte_100066",
       "_japanese": "ちゅ、多様性。",
       "_english": "Chu, Tayousei.",
@@ -65087,6 +66439,14 @@
       "_traditionalChinese": "DIVINE",
       "_simplifiedChinese": "DIVINE",
       "_korean": "DIVINE"
+    },
+    {
+      "_id": "Music_Tilte_100122",
+      "_japanese": "ライド・オン・プライド！",
+      "_english": "Ride on Pride!",
+      "_traditionalChinese": "Ride on Pride!",
+      "_simplifiedChinese": "Ride on Pride!",
+      "_korean": "라이드 온 프라이드"
     },
     {
       "_id": "Music_Category_1",
@@ -65585,6 +66945,14 @@
       "_korean": "UNDEAD"
     },
     {
+      "_id": "Music_Phonetic_Tilte_100065",
+      "_japanese": "ずうっといっしょ",
+      "_english": "ALWAYS BE WITH YOU XD",
+      "_traditionalChinese": "ずうっといっしょ",
+      "_simplifiedChinese": "ずうっといっしょ",
+      "_korean": "쭈욱 함께!"
+    },
+    {
       "_id": "Music_Phonetic_Tilte_100066",
       "_japanese": "ちゅ、たようせい。",
       "_english": "Chu, Tayousei.",
@@ -65951,6 +67319,14 @@
       "_traditionalChinese": "でぃゔぁいん",
       "_simplifiedChinese": "DIVINE",
       "_korean": "DIVINE"
+    },
+    {
+      "_id": "Music_Phonetic_Tilte_100122",
+      "_japanese": "らいど・おん・ぷらいど",
+      "_english": "らいど・おん・ぷらいど",
+      "_traditionalChinese": "らいど・おん・ぷらいど",
+      "_simplifiedChinese": "らいど・おん・ぷらいど",
+      "_korean": "らいど・おん・ぷらいど"
     },
     {
       "_id": "Music_Ruby_Tilte_100001",
@@ -66401,6 +67777,14 @@
       "_korean": "UNDEAD"
     },
     {
+      "_id": "Music_Ruby_Tilte_100065",
+      "_japanese": "ずうっといっしょ！",
+      "_english": "ALWAYS BE WITH YOU XD",
+      "_traditionalChinese": "ずうっといっしょ！",
+      "_simplifiedChinese": "ずうっといっしょ！",
+      "_korean": "쭈욱 함께!"
+    },
+    {
       "_id": "Music_Ruby_Tilte_100066",
       "_japanese": "ちゅ、多様性。",
       "_english": "Chu, Tayousei.",
@@ -66767,6 +68151,14 @@
       "_traditionalChinese": "DIVINE",
       "_simplifiedChinese": "DIVINE",
       "_korean": "DIVINE"
+    },
+    {
+      "_id": "Music_Ruby_Tilte_100122",
+      "_japanese": "ライド・オン・プライド！",
+      "_english": "Ride on Pride!",
+      "_traditionalChinese": "Ride on Pride!",
+      "_simplifiedChinese": "Ride on Pride!",
+      "_korean": "라이드 온 프라이드"
     },
     {
       "_id": "Option_Preset_Default_Name_1",
@@ -67505,6 +68897,14 @@
       "_korean": "긴급 점검 보상 "
     },
     {
+      "_id": "Present_bili_mail_1000000022",
+      "_japanese": "",
+      "_english": "Rewards from the \"Rediscover Interwoven Notes \" Event.",
+      "_traditionalChinese": "參加「尋回交織之音」活動的獎勵。",
+      "_simplifiedChinese": "参加「寻回交织之音」活动的奖励。",
+      "_korean": "「얽힌 선율을 되찾아」 이벤트 참여 보상입니다."
+    },
+    {
       "_id": "ui_season_pass_title",
       "_japanese": "ミッションパス",
       "_english": "Mission Pass",
@@ -67839,6 +69239,22 @@
       "_traditionalChinese": "開放一家Dumb Rock! 1st GIG「ピース＆グルーヴ」舉辦紀念 Premium任務通行證。",
       "_simplifiedChinese": "解锁一家Dumb Rock! 1st GIG「Peace&Groove」举办纪念 高级任务通行证。",
       "_korean": "일가 Dumb Rock! 1st GIG 「ピース＆グルーヴ」 개최 기념 프리미엄 미션 패스가 해제됩니다."
+    },
+    {
+      "_id": "Season_Pass_Description_Season_Pass_Name_16",
+      "_japanese": "Hangry 野心 Session!!プレミアムミッションパスが解放されます。",
+      "_english": "Hangry Ambition Session!! Premium Mission Pass will be unlocked.",
+      "_traditionalChinese": "開放Hangry 野心 Session!! Premium任務通行證。",
+      "_simplifiedChinese": "解锁Hangry 野心 Session!!高级任务通行证。",
+      "_korean": "Hangry 야심 Session!! 프리미엄 미션 패스가 해제됩니다."
+    },
+    {
+      "_id": "Season_Pass_Description_Season_Pass_Name_17",
+      "_japanese": "millsage LIVE 001「極夜」開催記念 プレミアムミッションパスが解放されます。",
+      "_english": "millsage LIVE 001 \"極夜\" Celebration Premium Mission Pass will be unlocked.",
+      "_traditionalChinese": "開放millsage LIVE 001「極夜」舉辦紀念 Premium任務通行證。",
+      "_simplifiedChinese": "解锁millsage LIVE 001「極夜」举办纪念 高级任务通行证。",
+      "_korean": "millsage LIVE 001 「極夜」 개최 기념 프리미엄 미션 패스가 해제됩니다."
     },
     {
       "_id": "ui_season_pass_1_mission_daily_login_1_description",
@@ -68271,6 +69687,22 @@
       "_traditionalChinese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」舉辦紀念 任務通行證",
       "_simplifiedChinese": "一家Dumb Rock! 1st GIG「Peace&Groove」举办纪念 任务通行证",
       "_korean": "일가 Dumb Rock! 1st GIG 「ピース＆グルーヴ」 개최 기념 미션 패스"
+    },
+    {
+      "_id": "Season_Pass_Name_16",
+      "_japanese": "Hangry 野心 Session!!ミッションパス",
+      "_english": "Hangry Ambition Session!! Mission Pass",
+      "_traditionalChinese": "Hangry 野心 Session!!任務通行證",
+      "_simplifiedChinese": "Hangry 野心 Session!!任务通行证",
+      "_korean": "Hangry 야심 Session!! 미션 패스"
+    },
+    {
+      "_id": "Season_Pass_Name_17",
+      "_japanese": "millsage LIVE 001「極夜」開催記念 ミッションパス",
+      "_english": "millsage LIVE 001 \"極夜\" Celebration Mission Pass",
+      "_traditionalChinese": "millsage LIVE 001「極夜」舉辦紀念 任務通行證",
+      "_simplifiedChinese": "millsage LIVE 001「極夜」举办纪念 任务通行证",
+      "_korean": "millsage LIVE 001 「極夜」 개최 기념 미션 패스"
     },
     {
       "_id": "ui_selectserver_title",
@@ -68993,6 +70425,22 @@
       "_korean": "크리스마스 7일 출석 패키지 "
     },
     {
+      "_id": "Shop_Name_1000000167",
+      "_japanese": "",
+      "_english": "Hangry Ambition Session!! Premium Mission Pass",
+      "_traditionalChinese": "Hangry 野心 Session!! Premium任務通行證",
+      "_simplifiedChinese": "Hangry 野心 Session!! 高级任务通行证",
+      "_korean": "Hangry 야심 Session!! 프리미엄 미션 패스"
+    },
+    {
+      "_id": "Shop_Name_1000000169",
+      "_japanese": "",
+      "_english": "millsage LIVE 001「極夜」Celebration Premium Mission Pass",
+      "_traditionalChinese": "millsage LIVE 001「極夜」舉辦紀念 Premium任務通行證",
+      "_simplifiedChinese": "millsage LIVE 001「極夜」举办纪念 高级任务通行证",
+      "_korean": "millsage LIVE 001「極夜」개최 기념 프리미엄 미션 패스"
+    },
+    {
       "_id": "Shop_Name_1100000001",
       "_japanese": "",
       "_english": "Star×120 [MyCard]",
@@ -69519,6 +70967,14 @@
       "_traditionalChinese": "購買後可獲得付費星鑽400個，並解鎖專屬登入獎勵，累計登入7日獲得1600星鑽。",
       "_simplifiedChinese": "购买后可获得付费星钻400个，并解锁专属登录奖励，累计登录7日获得1600星钻。",
       "_korean": "구매 시 유료 스타 400개를 획득하며 전용 로그인 보상을 해제하여 7일간 로그인을 통해 총 1600 스타를 획득할 수 있습니다."
+    },
+    {
+      "_id": "Shop_Description_1000000143",
+      "_japanese": "",
+      "_english": "Includes a Concert Celebration Mission Pass and 760 Paid Stars.",
+      "_traditionalChinese": "可購買線下演出舉辦紀念任務通行證與付費星鑽760個。",
+      "_simplifiedChinese": "可购买线下演出举办纪念任务通行证与付费星钻760个。",
+      "_korean": "오프라인 라이브 기념 미션 패스와 유료 스타 760개를 구매할 수 있습니다."
     },
     {
       "_id": "Shop_Description_1100000001",
@@ -72089,6 +73545,14 @@
       "_korean": "성스러운 불빛 아래, 길 잃은 아이들은 보상 스탬프"
     },
     {
+      "_id": "Stamp_Name_91",
+      "_japanese": "Hangry 野心 Session!! 報酬スタンプ",
+      "_english": "Hangry Ambition Session!! reward stamp",
+      "_traditionalChinese": "Hangry 野心 Session!! 報酬貼圖",
+      "_simplifiedChinese": "Hangry 野心 Session!! 奖励表情",
+      "_korean": "Hangry 야심 Session!! 보상 스탬프"
+    },
+    {
       "_id": "Stamp_Name_1000000001",
       "_japanese": "",
       "_english": "ABRACADABRA",
@@ -72241,6 +73705,14 @@
       "_korean": "<Size=21>혜성 라이징 1차 심사를 위해 음원을 녹음하게 된 millsage.\n모두가 의욕에 찬 가운데, 호타루를 바라보는 호우카의 눈빛은 어딘가 심상치 않은데......</Size>"
     },
     {
+      "_id": "Story_Chapter_Description_12",
+      "_japanese": "世界に自分の偉大さを知らしめるべく努力を続けるちえり。\nもっとすごいドラムを叩けるようになろうと意気込んだ矢先、蕾叶の言葉がちえりの逆鱗に触れて――",
+      "_english": "Chieri continues her efforts to spread word of her greatness to the world.\nJust when she was all fired up to become an even more amazing drummer, Raika's words struck a raw nerve...",
+      "_traditionalChinese": "為了讓全世界見識到自己有多偉大，千櫻梨不斷努力著。\n就在她幹勁十足地決定要更精進自己的鼓技時，\n蕾葉的一番話卻觸怒了她──",
+      "_simplifiedChinese": "为了让全世界见识到自己的伟大之处，千樱梨一直在不懈努力。\n可就在她干劲十足、决心把鼓打得更厉害的时候，蕾叶的一番话却触及了她的逆鳞——",
+      "_korean": "온 세상에 자신의 위대함을 알리고자 노력을 거듭하는 치에리.\n더 멋진 드럼 연주를 선보이겠다며 의욕을 불태우던 그때, 라이카의 한마디가 치에리의 역린을 건드리고 마는데......"
+    },
+    {
       "_id": "Story_Chapter_Description_13",
       "_japanese": "RiNGのクリスマスライブに出演することになったMyGO!!!!!。\nクリスマスにちなんだ新曲を作ることになるが、燈にはわからないことがあり……",
       "_english": "MyGO!!!!! is set to perform at RiNG's Christmas live.\nThe band is going to write a new Christmas-themed song—but there's something Tomori doesn't quite understand...",
@@ -72343,6 +73815,14 @@
       "_traditionalChinese": "光，自指縫間灑落。",
       "_simplifiedChinese": "光，自指缝间洒落。",
       "_korean": "빛, 손가락 사이로"
+    },
+    {
+      "_id": "Story_Chapter_Name_12",
+      "_japanese": "Hangry 野心 Session!!",
+      "_english": "Hangry Ambition Session!!",
+      "_traditionalChinese": "Hangry 野心 Session!!",
+      "_simplifiedChinese": "Hangry 野心 Session!!",
+      "_korean": "Hangry 야심 Session!!"
     },
     {
       "_id": "Story_Chapter_Name_13",
@@ -73937,6 +75417,78 @@
       "_korean": "또 멋진 공연으로 만들어 보자"
     },
     {
+      "_id": "Story_Episode_Description_1201",
+      "_japanese": "……蕾叶。今なんて言いました？",
+      "_english": "...Raika. What did you just say?",
+      "_traditionalChinese": "……蕾葉，妳剛才說什麼？",
+      "_simplifiedChinese": "……蕾叶。你刚才说什么？",
+      "_korean": "......라이카. 방금 뭐라고 했어요?"
+    },
+    {
+      "_id": "Story_Episode_Description_1202",
+      "_japanese": "も〜〜、チェリのわからずや！！",
+      "_english": "Geez~~ Cherie, you're so stubborn!!",
+      "_traditionalChinese": "討厭～～千梨這個死腦筋！！",
+      "_simplifiedChinese": "真是的～～千梨你这个死脑筋！！",
+      "_korean": "아 진짜~~ 체리, 넌 진짜 고집불통이야!!"
+    },
+    {
+      "_id": "Story_Episode_Description_1203",
+      "_japanese": "っ、やっと捕まえた……！！",
+      "_english": "Hah... finally caught you...!!",
+      "_traditionalChinese": "啊，終於抓到妳了……！！",
+      "_simplifiedChinese": "呼，终于抓住你了……！！",
+      "_korean": "휴, 겨우 따라잡았네......!!"
+    },
+    {
+      "_id": "Story_Episode_Description_1204",
+      "_japanese": "……適当に褒めておけばいいと思ってるんですよ……！",
+      "_english": "...She thinks she can just throw in some casual praise...!",
+      "_traditionalChinese": "……她只是覺得隨便誇幾句就能敷衍過去了……！",
+      "_simplifiedChinese": "……她就是觉得随便敷衍着夸两句就能打发千樱梨了……！",
+      "_korean": "......적당히 듣기 좋은 말로 치켜세워 주면서 넘어가려는 거잖아요......!"
+    },
+    {
+      "_id": "Story_Episode_Description_1205",
+      "_japanese": "このドラムがなきゃ、うちのバンドは始まらないよ！！",
+      "_english": "Without this drum kit, our band can't even start!!",
+      "_traditionalChinese": "沒有這個鼓聲，我們的樂團就無法開始了！！",
+      "_simplifiedChinese": "要是没有你这鼓声，我们的乐队根本就成不了啊！！",
+      "_korean": "이 드럼 소리가 없으면 우리 밴드는 시작도 못 해!!"
+    },
+    {
+      "_id": "Story_Episode_Description_1206",
+      "_japanese": "……げんきでたのしくあそぶのも、すごい？",
+      "_english": "...Is being cheerful and having fun amazing too?",
+      "_traditionalChinese": "……有精神地開心玩耍也很厲害嗎？",
+      "_simplifiedChinese": "……精神满满、开开心心地玩，也算厉害吗？",
+      "_korean": "......활기차고 즐겁게 논 것도 잘한 거야?"
+    },
+    {
+      "_id": "Story_Episode_Description_1207",
+      "_japanese": "（……なんだ。こういうことか）",
+      "_english": "(...So that's what it was.)",
+      "_traditionalChinese": "（……什麼嘛，原來是這麼回事啊。）",
+      "_simplifiedChinese": "（……什么嘛。原来是这种感觉啊）",
+      "_korean": "(......아. 이런 기분이었구나)"
+    },
+    {
+      "_id": "Story_Episode_Description_1208",
+      "_japanese": "だから、タイミングってもんがあるでしょ！",
+      "_english": "I'm saying, there's such a thing as timing!",
+      "_traditionalChinese": "所以說，凡事總要看時機吧！",
+      "_simplifiedChinese": "都说了，凡事也要看时机啊！",
+      "_korean": "아니 글쎄, 말하는데도 다 타이밍이란 게 있다니까!"
+    },
+    {
+      "_id": "Story_Episode_Description_1209",
+      "_japanese": "蓬咲。いっこ頼みたいことがあるんだけど",
+      "_english": "Yomogi. I've got a favor to ask of you.",
+      "_traditionalChinese": "蓬咲，我有件事想拜託妳。",
+      "_simplifiedChinese": "蓬咲。我有件事想拜托你",
+      "_korean": "요모기. 나 부탁하고 싶은 게 하나 있는데"
+    },
+    {
       "_id": "Story_Episode_Description_3301",
       "_japanese": "26年誕生日：馬橋 心玖(10/4)",
       "_english": "2026 Birthday: Miku Mahashi (10/4)",
@@ -74351,6 +75903,14 @@
       "_traditionalChinese": "凪&茉幌",
       "_simplifiedChinese": "凪&茉幌",
       "_korean": "나기 & 마호로"
+    },
+    {
+      "_id": "Snap_Name_Raika_Chieri",
+      "_japanese": "蕾叶&ちえり",
+      "_english": "Raika & Chieri",
+      "_traditionalChinese": "蕾葉&千櫻梨",
+      "_simplifiedChinese": "蕾叶&千樱梨",
+      "_korean": "라이카 & 치에리"
     },
     {
       "_id": "SupportDiary_26",
@@ -74866,6 +76426,38 @@
     },
     {
       "_id": "SupportDiary_92",
+      "_japanese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」\n2026年12月12日(土)\nduo MUSIC EXCHANGE\n\nM1 ホーミー・タイッ！！\nM2 Keep on Riddim\nM3 イケナイ太陽\nM4 微笑みの爆弾\nM5 アイライク・ユアライク\nM6 革命道中\nM7 サムライハート(Some Like It Hot!!)\nM8 オーバーライド\nM9 ライド・オン・プライド！\nM10 ジャイアント・キラー・チューン\nM11 ピースフル・ピーシーズ！\n\nEN1 Mela!\nEN2 ホーミー・タイッ！！",
+      "_english": "Ikka Dumb Rock! 1st GIG「ピース＆グルーヴ」\n2026/12/12\nduo MUSIC EXCHANGE\n\nM1 Homie’s Tie!!\nM2 Keep on Riddim\nM3 Ikenai Taiyou\nM4 Hohoemi no Bakudan\nM5 I like Your like\nM6 On The Way\nM7 Samurai Heart(Some Like It Hot!!)\nM8 Override\nM9 Ride on Pride!\nM10 Giant Killer Tune\nM11 Peaceful Pieces!\n\nEN1 Mela!\nEN2 Homie’s Tie!!",
+      "_traditionalChinese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」\n2026年12月12日\nduo MUSIC EXCHANGE\n\nM1 ホーミー・タイッ！！\nM2 Keep on Riddim\nM3 イケナイ太陽\nM4 微笑みの爆弾\nM5 アイライク・ユアライク\nM6 革命道中\nM7 サムライハート(Some Like It Hot!!)\nM8 オーバーライド\nM9 ライド・オン・プライド！\nM10 ジャイアント・キラー・チューン\nM11 ピースフル・ピーシーズ！\n\nEN1 Mela!\nEN2 ホーミー・タイッ！！",
+      "_simplifiedChinese": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」\n2026年12月12日\nduo MUSIC EXCHANGE\n\nM1 ホーミー・タイッ！！\nM2 Keep on Riddim\nM3 イケナイ太陽\nM4 微笑みの爆弾\nM5 アイライク・ユアライク\nM6 革命道中\nM7 サムライハート(Some Like It Hot!!)\nM8 オーバーライド\nM9 ライド・オン・プライド！\nM10 ジャイアント・キラー・チューン\nM11 ピースフル・ピーシーズ！\n\nEN1 Mela!\nEN2 ホーミー・タイッ！！",
+      "_korean": "일가 Dumb Rock! 1st GIG「ピース＆グルーヴ」\n2026/12/12\nduo MUSIC EXCHANGE\n\nM1 호미 타이!!\nM2 Keep on Riddim\nM3 Ikenai Taiyou\nM4 Hohoemi no Bakudan\nM5 아이 라이크 유어 라이크\nM6 혁명도중\nM7 사무라이 하트(Some Like It Hot!!)\nM8 Override\nM9 라이드 온 프라이드!\nM10 자이언트 킬러 튠\nM11 피스풀 피시즈!\n\nEN1 Mela!\nEN2 호미 타이!!"
+    },
+    {
+      "_id": "SupportDiary_93",
+      "_japanese": "ドンッ　ドンドンッ\nドドド　シャーン！\n\nすごい……！！\n大きく腕を振れば\n思い切りペダルを踏めば\n大きく堂々とした音が鳴る！\n\n見た目も　音も\nちえりにぴったり！！\nこれがあれば　世界中がちえりに注目して\nちえり連合は超〜巨大組織になって\n部下１億人だってきっと\nあっという間じゃないですか！\n\n地球をまるごと驚かせるような\n超ウルトラハイパーすごいドラム\n叩いてやりますっ！！",
+      "_english": "Boom! Bam-bam!\nRa-ta-tat—Wham!\n\nAmazing...!!\nSwing Chieri's arms wide,\nstomp the pedals with all Chieri's might—\nand a big, bold sound rings out!\n\nThe look, the sound—\nboth are perfect for Chieri!!\nWith this, the whole world will take notice of Chieri,\nChieri Union will grow into a super-gigantic organization,\nand a hundred million subordinates\nwill surely follow in no time at all, right?\n\nChieri's gonna pound out\nthe super-ultra-hyper amazing drums\nthat'll shock the entire planet!!",
+      "_traditionalChinese": "咚！咚咚！\n咚咚咚！鏘──！\n\n好厲害……！！\n只要大幅度地揮動手臂，\n只要用力地踩下踏板，\n就會發出宏亮又氣勢十足的聲音！\n\n不管是外型還是音色，\n都跟千櫻梨超搭！！\n只要有了這個，全世界都會注意到千櫻梨，\n千櫻梨聯盟就會變成超～大型的組織，\n就連一億名部下這個夢想，\n一定也能在轉眼間實現吧！\n\n千櫻梨一定要打出\n超級無敵霹靂厲害的鼓聲，\n震撼整個地球！！",
+      "_simplifiedChinese": "咚　咚咚\n咚咚咚　锵！\n\n好厉害……！！\n只要大开大合地挥动手臂\n只要用力踩下踏板\n就能敲出洪亮又气派的声音！\n\n外观也好　声音也好\n都和千樱梨最配了！！\n只要有了它　全世界都会关注千樱梨\n千樱梨联盟就会变成超～巨大的组织\n就连收齐一亿名部下\n肯定也是转眼之间的事吧！\n\n足以让整个地球都大吃一惊的\n超级无敌究极厉害的鼓声\n千樱梨这就打给你们看！！",
+      "_korean": "둥, 두둥!\n두두두, 촤앙!\n\n엄청나네......!!\n팔을 크게 휘두르고\n페달을 힘껏 밟으면\n크고 힘찬 소리가 울려 퍼져!\n\n생김새도, 소리도\n다 치에리한테 딱이야!!\n이것만 있으면 온 세상이 치에리를 주목하고\n치에리 연합은 어마어마한 조직이 돼서\n부하 1억 명도 분명\n금방 모을 수 있을 거야!\n\n전 세계를 깜짝 놀라게 할\n슈퍼 울트라 하이퍼 끝내주는 드럼 연주를\n보여 주겠어!!"
+    },
+    {
+      "_id": "SupportDiary_94",
+      "_japanese": "どれだけ名前を呼んでも\nどれだけ追いかけても\nチェリとの距離が埋まらない\n目すら　合わない\n\nこんなの、全然ピースじゃない！\nファミリーなら\nお互いの思ってることを\nちゃんとぶつけ合いたい\nチェリとはそれができるって思ってるのに\n\nチェリ、今どこ見てる？\n何を見て　どんなこと思ってるの？\nわからないままなのは　寂しいよ\n\nだから私の目を見て\nもう一度ちゃんと話そうよ\nどんなことでも受け止めるから！",
+      "_english": "No matter how many times I call her name,\nno matter how much I chase after her,\nI can't close the gap between Cherie and me.\nShe won't even meet my eyes.\n\nThis is so not PEACE!\nIf we're family,\nI want us to put our real feelings on the line—\nto really clash with each other.\nAnd I keep thinking I can do that with Cherie...\n\nCherie, where are you looking now?\nWhat do you see? What are you thinking?\nBeing left in the dark... feels lonely.\n\nSo look me in the eye,\nand let's talk properly one more time.\nI'll take whatever you throw at me—anything!",
+      "_traditionalChinese": "不管怎麼呼喚，\n不管怎麼追趕，\n都無法拉近和千梨之間的距離，\n甚至連眼神都沒有交會。\n\n這樣一點也不和平！！\n既然是Family，\n我希望我們能好好說出\n彼此心裡的想法。\n我還以為我跟千梨做得到這點的說。\n\n千梨，妳現在正在看著哪裡？\n在看著什麼？心裡又在想著什麼呢？\n不弄清楚的話，我會很寂寞啊。\n\n所以看著我的眼睛，\n再跟我好好談一次吧。\n不管妳說什麼，我都會接受的！",
+      "_simplifiedChinese": "不管怎么呼唤她的名字\n不管怎么在后面追赶\n我和千梨之间的距离就是无法拉近\n连视线都　对不上\n\n这样下去，根本就不Peace！\n既然是Family\n我就想和她把彼此心里的想法\n毫无保留地直接碰撞交流\n我明明觉得和千梨一定能做到这一点的\n\n千梨，你现在在看哪里？\n在看什么　又在想些什么？\n一直搞不明白　让我好寂寞\n\n所以，看着我的眼睛\n再好好谈一次吧\n不管是什么我都会接受！",
+      "_korean": "아무리 이름을 부르고\n뒤쫓아가도\n체리와의 사이가 풀리지 않아\n눈 한번 안 마주쳐 줘\n\n이런 건 전혀 평화롭지 않아!\n우린 패밀리니까\n서로 마음속에 있는 말을\n숨김없이 터놓고 싶어\n체리랑은 그럴 수 있다고 믿고 있었는데\n\n체리, 지금 어디를 보고 있어?\n뭘 보면서 무슨 생각을 하는 거야?\n이렇게 아무것도 모르는 채로 있는 건 너무 쓸쓸해\n\n그러니까 내 눈을 보고\n다시 한번 제대로 얘기해 보자\n어떤 말이든 다 받아 줄 테니까!"
+    },
+    {
+      "_id": "SupportDiary_95",
+      "_japanese": "ウッ……！！\nチェリさんの目　疑い１００％だ〜〜〜！！\n\n何十回も推敲して\n何百回もイメトレしたけど\nやっぱりこんなよわよわ底辺人間には\nバレずに連れ出すなんて無理だよ〜……！\n\nどうしよう　どうしよう\nもう撤退したい\nでもこのままじゃ\n蕾叶さんに合わせる顔がない\n\n断れなかっただけだけど\n頼まれたことだから\n\nおおおお願いですチェリさん！！！\nとにかくスタジオに来てくださ〜〜〜い！！",
+      "_english": "Ugh...!!\nCherie-san is looking at me with 100% suspicion~~~!!\n\nI revised the plan dozens of times,\nrehearsed it in my head hundreds of times,\nbut sneaking her out without anyone noticing\nis impossible for a frail little bottom-tier human like me~!\n\nWhat do I do, what do I do...\nI wanna retreat right now...\nBut if I run now,\nI won't be able to face Raika-san.\n\nIt's just...I couldn't say no.\nBecause she asked me to, that's all...\n\nO-Oh please, Cherie-san!!!\nPlease, just come to the studio~~~!!",
+      "_traditionalChinese": "唔……！！\n千梨同學的眼神100%在懷疑我～～～！！\n\n雖然反覆推敲了幾十次，\n也在腦中演練了幾百次，\n但像我這種超弱的底層人類，\n果然無法在不被發現的狀況下帶她過去……！\n\n怎麼辦、怎麼辦……\n我已經想打退堂鼓了，\n可是就這樣放棄的話，\n以後就沒臉去見蕾葉同學了。\n\n雖然我只是無法拒絕才答應，\n但畢竟是人家拜託我的事。\n\n拜拜拜拜託了千梨同學！！！\n總之請妳來趟錄音室吧～～～！！",
+      "_simplifiedChinese": "呜……！！\n千梨同学的眼神　写满了100%的怀疑啊～～～！！\n\n明明把台词推敲了几十遍\n在脑子里演练了几百遍\n可果然，像我这种软弱的底层人类\n要不露馅地把她带出来根本不可能啊……！\n\n怎么办　怎么办\n好想撤退\n可是就这样回去\n没脸去见蕾叶同学\n\n虽然我只是一时没拒绝掉\n但毕竟是受人所托\n\n求求求求你了千梨同学！！！\n总之请务必来一趟录音室～～～！！",
+      "_korean": "윽......!!\n체리 씨 눈에 의심이 가득하잖아~~~!!\n\n할 말을 몇십 번이나 다듬고\n몇백 번이나 이미지 트레이닝까지 했는데\n역시 이런 나약한 밑바닥 인간한테는\n티 나지 않게 데려가는 건 무리야~!\n\n어떡해, 어떡해\n당장 도망치고 싶어\n하지만 이대로 돌아가 버리면\n라이카 씨를 볼 면목이 없어\n\n거절하지 못했을 뿐이지만\n어쨌든 부탁받은 일이니까\n\n제에에에에발 부탁드려요, 체리 씨!!\n일단은 스튜디오로 꼭 와 주세요~~~!!"
+    },
+    {
+      "_id": "SupportDiary_96",
       "_japanese": "Coming soon",
       "_english": "Coming soon",
       "_traditionalChinese": "Coming soon",
@@ -75607,6 +77199,38 @@
       "_traditionalChinese": "ピース＆グルーヴ",
       "_simplifiedChinese": "Peace&Groove",
       "_korean": "ピース＆グルーヴ"
+    },
+    {
+      "_id": "SupportSubtitle_93",
+      "_japanese": "ビッグに鳴らせ！！",
+      "_english": "Play It Big and Loud!!",
+      "_traditionalChinese": "大聲敲響！！",
+      "_simplifiedChinese": "大声敲响！！",
+      "_korean": "크게 울려라!!"
+    },
+    {
+      "_id": "SupportSubtitle_94",
+      "_japanese": "壁・どーーーん！！",
+      "_english": "Kabedon────!!",
+      "_traditionalChinese": "壁・咚────！！",
+      "_simplifiedChinese": "壁、咚────！！",
+      "_korean": "벽쿵ーーー!!"
+    },
+    {
+      "_id": "SupportSubtitle_95",
+      "_japanese": "ミッション：バレずに連れ出せ！！",
+      "_english": "Mission: Sneak Out!!",
+      "_traditionalChinese": "任務：偷渡大作戰！！",
+      "_simplifiedChinese": "任务：偷偷带出去！！",
+      "_korean": "미션: 몰래 데리고 나가라!!"
+    },
+    {
+      "_id": "SupportSubtitle_96",
+      "_japanese": "極夜",
+      "_english": "Polar Night",
+      "_traditionalChinese": "極夜",
+      "_simplifiedChinese": "極夜",
+      "_korean": "極夜"
     },
     {
       "_id": "Support_Skill_Description_1",
@@ -79329,6 +80953,22 @@
       "_korean": "받은 초콜릿은 다 같이 나눠 먹어요"
     },
     {
+      "_id": "Talk_Text_330",
+      "_japanese": "いつだって、準備と覚悟はできてます",
+      "_english": "I'm prepared, and ready for whatever comes.",
+      "_traditionalChinese": "無論何時，我都做好準備與覺悟了。",
+      "_simplifiedChinese": "无论何时，我都做好了准备与决心",
+      "_korean": "언제든 나설 준비랑 각오는 되어 있어요"
+    },
+    {
+      "_id": "Talk_Text_331",
+      "_japanese": "今日も、みんなの幸せのために歌います",
+      "_english": "I'll sing for everyone's happiness again today.",
+      "_traditionalChinese": "今天也會為了大家的幸福而唱歌。",
+      "_simplifiedChinese": "今天，我也会为了大家的幸福歌唱",
+      "_korean": "오늘도 여러분의 행복을 위해 노래하겠어요"
+    },
+    {
       "_id": "Talk_Text_332",
       "_japanese": "皆さんが笑ってくれることが、何よりのプレゼントです",
       "_english": "Seeing everyone smile is the best present I could ask for.",
@@ -79479,6 +81119,22 @@
       "_traditionalChinese": "……沒什麼吧？拿到巧克力又沒什麼了不起的。",
       "_simplifiedChinese": "……无所谓吧？又不是说收到巧克力就有多了不起",
       "_korean": "......딱히? 초콜릿을 받는다고 뭐 대단한 것도 아니잖아?"
+    },
+    {
+      "_id": "Talk_Text_351",
+      "_japanese": "明日のライブ、あたしのギターで圧倒してあげるわ",
+      "_english": "At tomorrow's live, I'll blow everyone away with my guitar.",
+      "_traditionalChinese": "明天的演出，我要用我的吉他震撼全場。",
+      "_simplifiedChinese": "明天的演出，就让我的吉他彻底碾压全场吧",
+      "_korean": "내일 공연, 내 기타로 압도해 줄게"
+    },
+    {
+      "_id": "Talk_Text_352",
+      "_japanese": "本番直前になって慌てるようじゃ、三流ってワケ",
+      "_english": "If you're panicking right before the show, that makes you third-rate.",
+      "_traditionalChinese": "正式上場前才在那邊慌慌張張，只能算是三流而已。",
+      "_simplifiedChinese": "事到临头才慌慌张张的，那可都是三流的做派",
+      "_korean": "공연 직전에 당황하는 건 삼류나 하는 짓이야"
     },
     {
       "_id": "Talk_Text_353",
@@ -79633,6 +81289,22 @@
       "_korean": "받은 건 다 먹긴 할 건데...... 이제 당분간 초콜릿은 사양할래"
     },
     {
+      "_id": "Talk_Text_372",
+      "_japanese": "緊張は特にないかな。のんびりやらせてもらうだけ",
+      "_english": "I'm not really nervous. I'll just take it easy and do my thing.",
+      "_traditionalChinese": "我沒什麼緊張的感覺，慢慢來就好了。",
+      "_simplifiedChinese": "没什么好紧张的。我就打算悠闲自在地去演奏",
+      "_korean": "딱히 긴장되진 않네. 그냥 평소처럼 느긋하게 할게"
+    },
+    {
+      "_id": "Talk_Text_373",
+      "_japanese": "もう出番か。じゃ、行ってくるね",
+      "_english": "My turn already? Well, I'm off.",
+      "_traditionalChinese": "已經要上場了啊。那麼，我過去了。",
+      "_simplifiedChinese": "到我出场了啊。那就上吧",
+      "_korean": "벌써 우리 차례네. 그럼 갔다 올게"
+    },
+    {
       "_id": "Talk_Text_374",
       "_japanese": "私の誕生日なのに、まほろの方がいつもソワソワしてる",
       "_english": "It's my birthday, but Mahoro's always the one getting restless.",
@@ -79785,6 +81457,22 @@
       "_korean": "초콜릿은 밀크맛이 최고지! 비터는 좀 못 먹어"
     },
     {
+      "_id": "Talk_Text_393",
+      "_japanese": "今の私のありったけを、届けられますように",
+      "_english": "I hope I can give them everything I have right now.",
+      "_traditionalChinese": "希望能把現在的我，毫不保留地傳達出去。",
+      "_simplifiedChinese": "希望能将现在的我的全部，都传达给大家",
+      "_korean": "지금 내 모든 진심이 모두에게 닿을 수 있기를"
+    },
+    {
+      "_id": "Talk_Text_394",
+      "_japanese": "大丈夫……！　本番も練習通りにいこう！",
+      "_english": "We'll be okay...! Let's do the real performance just like we practiced!",
+      "_traditionalChinese": "沒問題……！正式演出也照練習時的節奏來就好！",
+      "_simplifiedChinese": "没问题……！正式演出就按练习的来！",
+      "_korean": "괜찮아......! 무대에서도 연습한 대로만 하면 돼!"
+    },
+    {
       "_id": "Talk_Text_395",
       "_japanese": "本日の主役タスキって、普通は自分で付けないの……？",
       "_english": "Are you not supposed to put the Star of the Day sash on yourself...?",
@@ -79935,6 +81623,22 @@
       "_traditionalChinese": "硬要說的話，我比較喜歡苦一點的口味♪",
       "_simplifiedChinese": "硬要说的话，我比较喜欢偏苦的口味♪",
       "_korean": "굳이 따지자면 전 쓴맛이 나는 게 좋아요♪"
+    },
+    {
+      "_id": "Talk_Text_414",
+      "_japanese": "その日が近づいてくるほど、胸の高鳴りも強まります♪",
+      "_english": "The closer that day gets, the faster my heart beats.♪",
+      "_traditionalChinese": "越接近那個日子，我內心的悸動也會越強烈♪",
+      "_simplifiedChinese": "随着那一天越来越近，我心中的悸动也越来越强烈♪",
+      "_korean": "그날이 다가올수록 가슴이 점점 더 두근거리네요♪"
+    },
+    {
+      "_id": "Talk_Text_415",
+      "_japanese": "いよいよですね。今日もたくさん浴びてきます♪",
+      "_english": "It's finally time, isn't it? I'll be soaking up plenty again today.♪",
+      "_traditionalChinese": "終於要上場了，今天也要好好享受大家的歡呼♪",
+      "_simplifiedChinese": "终于要开始了呢。今天也要去尽情沐浴大家的欢呼♪",
+      "_korean": "드디어 시작이네요. 오늘도 마음껏 즐기고 올게요♪"
     },
     {
       "_id": "Talk_Text_416",

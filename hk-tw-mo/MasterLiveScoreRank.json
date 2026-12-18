@@ -2311,6 +2311,48 @@
       "_battleLiveRequiredScore": 16932925
     },
     {
+      "_id": 379,
+      "_group": 1100065,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 380,
+      "_group": 1100065,
+      "_liveScoreRank": 3,
+      "_requiredScore": 636982,
+      "_battleLiveRequiredScore": 1159049
+    },
+    {
+      "_id": 381,
+      "_group": 1100065,
+      "_liveScoreRank": 4,
+      "_requiredScore": 2108204,
+      "_battleLiveRequiredScore": 4495826
+    },
+    {
+      "_id": 382,
+      "_group": 1100065,
+      "_liveScoreRank": 5,
+      "_requiredScore": 4799268,
+      "_battleLiveRequiredScore": 11297129
+    },
+    {
+      "_id": 383,
+      "_group": 1100065,
+      "_liveScoreRank": 6,
+      "_requiredScore": 6685169,
+      "_battleLiveRequiredScore": 15590365
+    },
+    {
+      "_id": 384,
+      "_group": 1100065,
+      "_liveScoreRank": 7,
+      "_requiredScore": 8258956,
+      "_battleLiveRequiredScore": 19787346
+    },
+    {
       "_id": 385,
       "_group": 1100066,
       "_liveScoreRank": 2,
@@ -4325,6 +4367,48 @@
       "_liveScoreRank": 7,
       "_requiredScore": 8860846,
       "_battleLiveRequiredScore": 19099359
+    },
+    {
+      "_id": 721,
+      "_group": 1100122,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 722,
+      "_group": 1100122,
+      "_liveScoreRank": 3,
+      "_requiredScore": 626977,
+      "_battleLiveRequiredScore": 1092692
+    },
+    {
+      "_id": 723,
+      "_group": 1100122,
+      "_liveScoreRank": 4,
+      "_requiredScore": 2031946,
+      "_battleLiveRequiredScore": 3429912
+    },
+    {
+      "_id": 724,
+      "_group": 1100122,
+      "_liveScoreRank": 5,
+      "_requiredScore": 4693343,
+      "_battleLiveRequiredScore": 8445988
+    },
+    {
+      "_id": 725,
+      "_group": 1100122,
+      "_liveScoreRank": 6,
+      "_requiredScore": 6444195,
+      "_battleLiveRequiredScore": 11357766
+    },
+    {
+      "_id": 726,
+      "_group": 1100122,
+      "_liveScoreRank": 7,
+      "_requiredScore": 7958718,
+      "_battleLiveRequiredScore": 14256448
     }
   ]
 }
