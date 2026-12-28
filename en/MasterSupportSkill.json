@@ -540,6 +540,41 @@
       "_displaySkillCategories": []
     },
     {
+      "_id": 78,
+      "_nameTextID": "Support_Skill_Name_78",
+      "_descriptionTextFormatID": "Support_Skill_Description_78",
+      "_skillIconID": 17,
+      "_displaySkillCategories": []
+    },
+    {
+      "_id": 79,
+      "_nameTextID": "Support_Skill_Name_79",
+      "_descriptionTextFormatID": "Support_Skill_Description_79",
+      "_skillIconID": 17,
+      "_displaySkillCategories": []
+    },
+    {
+      "_id": 80,
+      "_nameTextID": "Support_Skill_Name_80",
+      "_descriptionTextFormatID": "Support_Skill_Description_80",
+      "_skillIconID": 10,
+      "_displaySkillCategories": []
+    },
+    {
+      "_id": 81,
+      "_nameTextID": "Support_Skill_Name_81",
+      "_descriptionTextFormatID": "Support_Skill_Description_81",
+      "_skillIconID": 14,
+      "_displaySkillCategories": []
+    },
+    {
+      "_id": 82,
+      "_nameTextID": "Support_Skill_Name_82",
+      "_descriptionTextFormatID": "Support_Skill_Description_82",
+      "_skillIconID": 14,
+      "_displaySkillCategories": []
+    },
+    {
       "_id": 1002,
       "_nameTextID": "Support_Skill_Name_1",
       "_descriptionTextFormatID": "Support_Skill_Description_1",

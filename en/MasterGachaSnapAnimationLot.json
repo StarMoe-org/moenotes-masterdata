@@ -494,6 +494,141 @@
         2,
         2
       ]
+    },
+    {
+      "_id": 34,
+      "_lotGroupId": 7,
+      "_weight": 48,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "_id": 35,
+      "_lotGroupId": 7,
+      "_weight": 72,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "_id": 36,
+      "_lotGroupId": 7,
+      "_weight": 48,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 37,
+      "_lotGroupId": 7,
+      "_weight": 72,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 38,
+      "_lotGroupId": 7,
+      "_weight": 160,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 39,
+      "_lotGroupId": 7,
+      "_weight": 69,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 40,
+      "_lotGroupId": 7,
+      "_weight": 103,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 41,
+      "_lotGroupId": 7,
+      "_weight": 228,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 42,
+      "_lotGroupId": 7,
+      "_weight": 200,
+      "_branches": [
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        2,
+        2,
+        3
+      ]
     }
   ]
 }

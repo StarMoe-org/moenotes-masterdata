@@ -667,6 +667,52 @@
       "_startAt": "2026/01/01 0:00:00"
     },
     {
+      "_id": 30009,
+      "_nameTextId": "Spot_Name_30009",
+      "_bandId": 3,
+      "_characterIds": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "_introSoundId": 50003010400,
+      "_ambientSoundId": 0,
+      "_advNameTextId": "Chapter_Title_1275",
+      "_advId": 11274,
+      "_backgroundAssetPath": "Spot/home_003_yumemita_01_vrfloor_03/Background/home_003_yumemita_01_vrfloor_03",
+      "_situationAssetPath": "Spot/home_003_yumemita_01_vrfloor_03/home_003_yumemita_01_vrfloor_03_04/home_003_yumemita_01_vrfloor_03_04",
+      "_thumbnailAssetPath": "Image/Spot/home_003_yumemita_01_vrfloor_04",
+      "_isInitialOwnership": false,
+      "_releaseBandRank": 0,
+      "_releaseStoryChapterId": 0,
+      "_releaseStoryEpisodeId": 0,
+      "_startAt": "2026/12/29 15:00:00"
+    },
+    {
+      "_id": 30010,
+      "_nameTextId": "Spot_Name_30010",
+      "_bandId": 3,
+      "_characterIds": [
+        12,
+        15,
+        14
+      ],
+      "_introSoundId": 50003040100,
+      "_ambientSoundId": 0,
+      "_advNameTextId": "Chapter_Title_1282",
+      "_advId": 11281,
+      "_backgroundAssetPath": "Spot/home_000_01_shrine_0201/Background/home_000_01_shrine_0201",
+      "_situationAssetPath": "Spot/home_000_01_shrine_0201/home_003_yumemita_01_shrine_0201_01/home_003_yumemita_01_shrine_0201_01",
+      "_thumbnailAssetPath": "Image/Spot/home_003_yumemita_04_jinja_01",
+      "_isInitialOwnership": false,
+      "_releaseBandRank": 0,
+      "_releaseStoryChapterId": 0,
+      "_releaseStoryEpisodeId": 0,
+      "_startAt": "2026/12/29 15:00:00"
+    },
+    {
       "_id": 40001,
       "_nameTextId": "Spot_Name_40001",
       "_bandId": 4,
@@ -822,6 +868,51 @@
       "_releaseStoryChapterId": 0,
       "_releaseStoryEpisodeId": 0,
       "_startAt": "2026/01/01 0:00:00"
+    },
+    {
+      "_id": 40008,
+      "_nameTextId": "Spot_Name_40008",
+      "_bandId": 4,
+      "_characterIds": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "_introSoundId": 50004020400,
+      "_ambientSoundId": 0,
+      "_advNameTextId": "Chapter_Title_1293",
+      "_advId": 11292,
+      "_backgroundAssetPath": "Spot/home_004_millsage_02_garage_0101/Background/home_004_millsage_02_garage_0101",
+      "_situationAssetPath": "Spot/home_004_millsage_02_garage_0101/home_004_millsage_02_garage_0101_04/home_004_millsage_02_garage_0101_04",
+      "_thumbnailAssetPath": "Image/Spot/home_004_millsage_02_garage_04",
+      "_isInitialOwnership": false,
+      "_releaseBandRank": 0,
+      "_releaseStoryChapterId": 0,
+      "_releaseStoryEpisodeId": 0,
+      "_startAt": "2026/12/29 15:00:00"
+    },
+    {
+      "_id": 40009,
+      "_nameTextId": "Spot_Name_40009",
+      "_bandId": 4,
+      "_characterIds": [
+        19,
+        18
+      ],
+      "_introSoundId": 50004030100,
+      "_ambientSoundId": 0,
+      "_advNameTextId": "Chapter_Title_1298",
+      "_advId": 11297,
+      "_backgroundAssetPath": "Spot/home_000_01_shrine_0201/Background/home_000_01_shrine_0201",
+      "_situationAssetPath": "Spot/home_000_01_shrine_0201/home_004_millsage_01_shrine_0201_02/home_004_millsage_01_shrine_0201_02",
+      "_thumbnailAssetPath": "Image/Spot/home_004_millsage_03_jinja_01",
+      "_isInitialOwnership": false,
+      "_releaseBandRank": 0,
+      "_releaseStoryChapterId": 0,
+      "_releaseStoryEpisodeId": 0,
+      "_startAt": "2026/12/29 15:00:00"
     },
     {
       "_id": 50001,
@@ -980,6 +1071,52 @@
       "_releaseStoryChapterId": 5,
       "_releaseStoryEpisodeId": 20,
       "_startAt": "2026/01/01 0:00:00"
+    },
+    {
+      "_id": 50008,
+      "_nameTextId": "Spot_Name_50008",
+      "_bandId": 5,
+      "_characterIds": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "_introSoundId": 50005030100,
+      "_ambientSoundId": 0,
+      "_advNameTextId": "Chapter_Title_1309",
+      "_advId": 11308,
+      "_backgroundAssetPath": "Spot/home_005_ikka_03_dining-dormitory_0101/Background/home_005_ikka_03_dining-dormitory_0101",
+      "_situationAssetPath": "Spot/home_005_ikka_03_dining-dormitory_0101/home_005_ikka_03_dining-dormitory_0101_01/home_005_ikka_03_dining-dormitory_0101_01",
+      "_thumbnailAssetPath": "Image/Spot/home_005_ikka_03_dining-dormitory_01",
+      "_isInitialOwnership": false,
+      "_releaseBandRank": 0,
+      "_releaseStoryChapterId": 0,
+      "_releaseStoryEpisodeId": 0,
+      "_startAt": "2026/12/29 15:00:00"
+    },
+    {
+      "_id": 50009,
+      "_nameTextId": "Spot_Name_50009",
+      "_bandId": 5,
+      "_characterIds": [
+        24,
+        25,
+        23
+      ],
+      "_introSoundId": 50005020500,
+      "_ambientSoundId": 0,
+      "_advNameTextId": "Chapter_Title_1316",
+      "_advId": 11315,
+      "_backgroundAssetPath": "Spot/home_005_ikka_02_living-dormitory_0201/Background/home_005_ikka_02_living-dormitory_0201",
+      "_situationAssetPath": "Spot/home_005_ikka_02_living-dormitory_0201/home_005_ikka_02_living-dormitory_0201_03/home_005_ikka_02_living-dormitory_0201_03",
+      "_thumbnailAssetPath": "Image/Spot/home_005_ikka_02_living-dormitory_05",
+      "_isInitialOwnership": false,
+      "_releaseBandRank": 0,
+      "_releaseStoryChapterId": 0,
+      "_releaseStoryEpisodeId": 0,
+      "_startAt": "2026/12/29 15:00:00"
     }
   ]
 }

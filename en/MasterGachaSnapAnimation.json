@@ -7,6 +7,8 @@
       "_rarity": 2,
       "_quantity": 0,
       "_pickupQuantity": 0,
+      "_limitedType": 0,
+      "_limitedQuantity": 0,
       "_priority": 1
     },
     {
@@ -16,6 +18,8 @@
       "_rarity": 3,
       "_quantity": 1,
       "_pickupQuantity": 0,
+      "_limitedType": 0,
+      "_limitedQuantity": 0,
       "_priority": 2
     },
     {
@@ -25,6 +29,8 @@
       "_rarity": 3,
       "_quantity": 2,
       "_pickupQuantity": 0,
+      "_limitedType": 0,
+      "_limitedQuantity": 0,
       "_priority": 3
     },
     {
@@ -34,6 +40,8 @@
       "_rarity": 4,
       "_quantity": 1,
       "_pickupQuantity": 0,
+      "_limitedType": 0,
+      "_limitedQuantity": 0,
       "_priority": 4
     },
     {
@@ -43,6 +51,8 @@
       "_rarity": 4,
       "_quantity": 2,
       "_pickupQuantity": 0,
+      "_limitedType": 0,
+      "_limitedQuantity": 0,
       "_priority": 5
     },
     {
@@ -52,7 +62,20 @@
       "_rarity": 4,
       "_quantity": 1,
       "_pickupQuantity": 1,
+      "_limitedType": 0,
+      "_limitedQuantity": 0,
       "_priority": 6
+    },
+    {
+      "_id": 7,
+      "_animationGroupId": 1,
+      "_lotGroupId": 7,
+      "_rarity": 4,
+      "_quantity": 1,
+      "_pickupQuantity": 0,
+      "_limitedType": 1,
+      "_limitedQuantity": 1,
+      "_priority": 7
     }
   ]
 }

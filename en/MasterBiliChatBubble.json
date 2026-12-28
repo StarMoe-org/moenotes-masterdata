@@ -143,6 +143,30 @@
       "_startAt": "2026/12/09 12:00:00",
       "_endAt": "2046/07/01 00:00:00",
       "_isShowWhenLocked": true
+    },
+    {
+      "_id": 1009,
+      "_assetName": "BiliUI/BiliChatAtlas/ChatBubbleSkinAtlas_1009",
+      "_textAssetName": "BiliUI/BiliChatBubbleText/ChatBubbleText_1009",
+      "_skinNameTextId": "ChatBubbleName_1009",
+      "_skinDescTextId": "ChatBubbleDesc_1009",
+      "_isInitialOwnership": false,
+      "_iconAssetPath": "BiliUI/BiliChatResourceIcon/IconBubble",
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": "2046/07/01 00:00:00",
+      "_isShowWhenLocked": true
+    },
+    {
+      "_id": 1010,
+      "_assetName": "BiliUI/BiliChatAtlas/ChatBubbleSkinAtlas_1010",
+      "_textAssetName": "BiliUI/BiliChatBubbleText/ChatBubbleText_1010",
+      "_skinNameTextId": "ChatBubbleName_1010",
+      "_skinDescTextId": "ChatBubbleDesc_1010",
+      "_isInitialOwnership": false,
+      "_iconAssetPath": "BiliUI/BiliChatResourceIcon/IconBubble",
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": "2046/07/01 00:00:00",
+      "_isShowWhenLocked": true
     }
   ]
 }

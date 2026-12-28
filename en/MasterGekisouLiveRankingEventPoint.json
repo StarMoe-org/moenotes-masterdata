@@ -1,3 +1,34 @@
 {
-  "_allData": []
+  "_allData": [
+    {
+      "_id": 1,
+      "_eventGroup": 1,
+      "_ranking": 1,
+      "_value": 50
+    },
+    {
+      "_id": 2,
+      "_eventGroup": 1,
+      "_ranking": 2,
+      "_value": 48
+    },
+    {
+      "_id": 3,
+      "_eventGroup": 1,
+      "_ranking": 3,
+      "_value": 46
+    },
+    {
+      "_id": 4,
+      "_eventGroup": 1,
+      "_ranking": 4,
+      "_value": 44
+    },
+    {
+      "_id": 5,
+      "_eventGroup": 1,
+      "_ranking": 5,
+      "_value": 42
+    }
+  ]
 }

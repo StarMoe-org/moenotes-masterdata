@@ -111,16 +111,6 @@
       "_displayNameTextId": ""
     },
     {
-      "_id": 120,
-      "_assetName": "HomeLanding/Promo/promo_test_01",
-      "_autoStop": true,
-      "_width": 928,
-      "_height": 580,
-      "_hasAudio": false,
-      "_overrideShaderName": "",
-      "_displayNameTextId": ""
-    },
-    {
       "_id": 9001,
       "_assetName": "title_movie_01",
       "_autoStop": false,
@@ -1223,6 +1213,46 @@
     {
       "_id": 1000000037,
       "_assetName": "HomeLanding/Gacha/home_gacha_00037",
+      "_autoStop": false,
+      "_width": 1920,
+      "_height": 1440,
+      "_hasAudio": false,
+      "_overrideShaderName": "",
+      "_displayNameTextId": ""
+    },
+    {
+      "_id": 1000000041,
+      "_assetName": "HomeLanding/Gacha/home_gacha_00041",
+      "_autoStop": false,
+      "_width": 1920,
+      "_height": 1440,
+      "_hasAudio": false,
+      "_overrideShaderName": "",
+      "_displayNameTextId": ""
+    },
+    {
+      "_id": 1000000042,
+      "_assetName": "HomeLanding/Gacha/home_gacha_00042",
+      "_autoStop": false,
+      "_width": 1920,
+      "_height": 1440,
+      "_hasAudio": false,
+      "_overrideShaderName": "",
+      "_displayNameTextId": ""
+    },
+    {
+      "_id": 1000000043,
+      "_assetName": "HomeLanding/Gacha/home_gacha_00043",
+      "_autoStop": false,
+      "_width": 1920,
+      "_height": 1440,
+      "_hasAudio": false,
+      "_overrideShaderName": "",
+      "_displayNameTextId": ""
+    },
+    {
+      "_id": 2000000001,
+      "_assetName": "HomeLanding/Promo/home_promo_00001",
       "_autoStop": false,
       "_width": 1920,
       "_height": 1440,

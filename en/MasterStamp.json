@@ -1200,6 +1200,51 @@
       "_endAt": ""
     },
     {
+      "_id": 92,
+      "_nameTextId": "Stamp_Name_92",
+      "_stampCategory": 3,
+      "_priority": 92,
+      "_characterIds": [
+        13
+      ],
+      "_isInitialOwnership": false,
+      "_stampAsset": "Stamp/illust/stamp_illust_ritsu_003",
+      "_voiceAsset": "",
+      "_displayTargetIds": [],
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 93,
+      "_nameTextId": "Stamp_Name_93",
+      "_stampCategory": 3,
+      "_priority": 93,
+      "_characterIds": [
+        19
+      ],
+      "_isInitialOwnership": false,
+      "_stampAsset": "Stamp/illust/stamp_illust_mahoro_003",
+      "_voiceAsset": "",
+      "_displayTargetIds": [],
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 94,
+      "_nameTextId": "Stamp_Name_94",
+      "_stampCategory": 3,
+      "_priority": 94,
+      "_characterIds": [
+        21
+      ],
+      "_isInitialOwnership": false,
+      "_stampAsset": "Stamp/illust/stamp_illust_raika_003",
+      "_voiceAsset": "",
+      "_displayTargetIds": [],
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
       "_id": 1000000001,
       "_nameTextId": "Stamp_Name_1000000001",
       "_stampCategory": 2,

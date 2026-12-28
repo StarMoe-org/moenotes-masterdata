@@ -225,6 +225,14 @@
       "_cueSheetName": "spot_03_03_01"
     },
     {
+      "_id": 500030104,
+      "_cueSheetName": "spot_03_01_04"
+    },
+    {
+      "_id": 500030401,
+      "_cueSheetName": "spot_03_04_01"
+    },
+    {
       "_id": 500040101,
       "_cueSheetName": "spot_04_01_01"
     },
@@ -253,6 +261,14 @@
       "_cueSheetName": "spot_04_02_03"
     },
     {
+      "_id": 500040204,
+      "_cueSheetName": "spot_04_02_04"
+    },
+    {
+      "_id": 500040301,
+      "_cueSheetName": "spot_04_03_01"
+    },
+    {
       "_id": 500050101,
       "_cueSheetName": "spot_05_01_01"
     },
@@ -279,6 +295,14 @@
     {
       "_id": 500050204,
       "_cueSheetName": "spot_05_02_04"
+    },
+    {
+      "_id": 500050301,
+      "_cueSheetName": "spot_05_03_01"
+    },
+    {
+      "_id": 500050205,
+      "_cueSheetName": "spot_05_02_05"
     },
     {
       "_id": 1300000000001,
@@ -357,6 +381,14 @@
       "_cueSheetName": "M_Shalulu"
     },
     {
+      "_id": 1300000000022,
+      "_cueSheetName": "M_Henceforth"
+    },
+    {
+      "_id": 1300000000024,
+      "_cueSheetName": "M_ANR_Kuronobirthday"
+    },
+    {
       "_id": 1300000000026,
       "_cueSheetName": "A_AveMujica"
     },
@@ -427,6 +459,14 @@
     {
       "_id": 1300000000044,
       "_cueSheetName": "A_KINGS"
+    },
+    {
+      "_id": 1300000000046,
+      "_cueSheetName": "A_MoeChakkaFire"
+    },
+    {
+      "_id": 1300000000048,
+      "_cueSheetName": "A_Senzai"
     },
     {
       "_id": 1300000000050,
@@ -547,6 +587,10 @@
     {
       "_id": 1300000000072,
       "_cueSheetName": "Mi_Aonosumika"
+    },
+    {
+      "_id": 1300000000073,
+      "_cueSheetName": "Mi_UtsukushiiHire"
     },
     {
       "_id": 1300000000074,
@@ -697,6 +741,18 @@
       "_cueSheetName": "I_RideOnPride"
     },
     {
+      "_id": 1300000000125,
+      "_cueSheetName": "Y_HamutaroTottokoUta"
+    },
+    {
+      "_id": 1300000000126,
+      "_cueSheetName": "I_Override"
+    },
+    {
+      "_id": 1300000000127,
+      "_cueSheetName": "I_Roki"
+    },
+    {
       "_id": 1400000000001,
       "_cueSheetName": "M_Mayoiuta_short"
     },
@@ -773,6 +829,14 @@
       "_cueSheetName": "M_Shalulu_short"
     },
     {
+      "_id": 1400000000022,
+      "_cueSheetName": "M_Henceforth_short"
+    },
+    {
+      "_id": 1400000000024,
+      "_cueSheetName": "M_ANR_Kuronobirthday_short"
+    },
+    {
       "_id": 1400000000026,
       "_cueSheetName": "A_AveMujica_short"
     },
@@ -843,6 +907,14 @@
     {
       "_id": 1400000000044,
       "_cueSheetName": "A_KINGS_short"
+    },
+    {
+      "_id": 1400000000046,
+      "_cueSheetName": "A_MoeChakkaFire_short"
+    },
+    {
+      "_id": 1400000000048,
+      "_cueSheetName": "A_Senzai_short"
     },
     {
       "_id": 1400000000050,
@@ -963,6 +1035,10 @@
     {
       "_id": 1400000000072,
       "_cueSheetName": "Mi_Aonosumika_short"
+    },
+    {
+      "_id": 1400000000073,
+      "_cueSheetName": "Mi_UtsukushiiHire_short"
     },
     {
       "_id": 1400000000074,
@@ -1111,6 +1187,18 @@
     {
       "_id": 1400000000122,
       "_cueSheetName": "I_RideOnPride_short"
+    },
+    {
+      "_id": 1400000000125,
+      "_cueSheetName": "Y_HamutaroTottokoUta_short"
+    },
+    {
+      "_id": 1400000000126,
+      "_cueSheetName": "I_Override_short"
+    },
+    {
+      "_id": 1400000000127,
+      "_cueSheetName": "I_Roki_short"
     },
     {
       "_id": 2301001000001,
@@ -1755,6 +1843,26 @@
     {
       "_id": 3202022000090,
       "_cueSheetName": "VoiceGacha_22_00090"
+    },
+    {
+      "_id": 3202001000093,
+      "_cueSheetName": "VoiceGacha_01_00093"
+    },
+    {
+      "_id": 3202010000094,
+      "_cueSheetName": "VoiceGacha_10_00094"
+    },
+    {
+      "_id": 3202013000095,
+      "_cueSheetName": "VoiceGacha_13_00095"
+    },
+    {
+      "_id": 3202019000096,
+      "_cueSheetName": "VoiceGacha_19_00096"
+    },
+    {
+      "_id": 3202023000097,
+      "_cueSheetName": "VoiceGacha_23_00097"
     },
     {
       "_id": 2100000000001,

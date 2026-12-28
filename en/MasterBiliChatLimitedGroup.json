@@ -1,0 +1,18 @@
+{
+  "_allData": [
+    {
+      "_id": 1,
+      "_nameTextId": "ui_chat_limited_group_name_1",
+      "_playerRank": 0,
+      "_startAt": "2027/01/08 19:00:00",
+      "_endAt": "2027/03/29 23:59:59",
+      "_cardAssetName": "BiliUI/BiliChatIcon/chat_icon_worldchat",
+      "_acceptText": true,
+      "_acceptStamp": true,
+      "_acceptEntertain": false,
+      "_acceptGachaResult": false,
+      "_acceptLiveResult": false,
+      "_rejoinCooldownSeconds": 1200
+    }
+  ]
+}
