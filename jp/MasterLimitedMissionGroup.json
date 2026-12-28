@@ -31,6 +31,28 @@
       "_backgroundAsset": "Band/2/band_studio_background",
       "_startAt": "2026/10/31 15:00:00",
       "_endAt": "2026/12/04 14:59:59"
+    },
+    {
+      "_id": 3,
+      "_nameTextID": "LimitedMissionName_3",
+      "_missionCategory": 17,
+      "_completeRewardIds": [],
+      "_live2dCharacterIds": [],
+      "_bannerAsset": "",
+      "_backgroundAsset": "",
+      "_startAt": "2026/12/28 16:00:00",
+      "_endAt": "null"
+    },
+    {
+      "_id": 4,
+      "_nameTextID": "LimitedMissionName_4",
+      "_missionCategory": 2,
+      "_completeRewardIds": [],
+      "_live2dCharacterIds": [],
+      "_bannerAsset": "limited_mission/limited_mission_banner_0003",
+      "_backgroundAsset": "Band/99/band_studio_background",
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": "2027/01/07 14:59:59"
     }
   ]
 }

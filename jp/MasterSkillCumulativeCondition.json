@@ -808,6 +808,67 @@
         53
       ],
       "_maxCumulativeCount": 2
+    },
+    {
+      "_id": 75,
+      "_skillCumulativeConditionType": 3001,
+      "_conditionValues": [
+        1
+      ],
+      "_conditionTargetIDs": [
+        4
+      ],
+      "_maxCumulativeCount": 4
+    },
+    {
+      "_id": 76,
+      "_skillCumulativeConditionType": 3001,
+      "_conditionValues": [
+        1
+      ],
+      "_conditionTargetIDs": [
+        6
+      ],
+      "_maxCumulativeCount": 4
+    },
+    {
+      "_id": 77,
+      "_skillCumulativeConditionType": 3001,
+      "_conditionValues": [
+        1
+      ],
+      "_conditionTargetIDs": [
+        7
+      ],
+      "_maxCumulativeCount": 4
+    },
+    {
+      "_id": 78,
+      "_skillCumulativeConditionType": 3000,
+      "_conditionValues": [
+        1
+      ],
+      "_conditionTargetIDs": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "_maxCumulativeCount": 2
+    },
+    {
+      "_id": 79,
+      "_skillCumulativeConditionType": 3000,
+      "_conditionValues": [
+        1
+      ],
+      "_conditionTargetIDs": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "_maxCumulativeCount": 2
     }
   ]
 }

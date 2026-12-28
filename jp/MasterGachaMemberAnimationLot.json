@@ -1451,6 +1451,657 @@
         2,
         2
       ]
+    },
+    {
+      "_id": 71,
+      "_lotGroupId": 8,
+      "_weight": 116,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "_id": 72,
+      "_lotGroupId": 8,
+      "_weight": 116,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "_id": 73,
+      "_lotGroupId": 8,
+      "_weight": 173,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "_id": 74,
+      "_lotGroupId": 8,
+      "_weight": 173,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "_id": 75,
+      "_lotGroupId": 8,
+      "_weight": 116,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 76,
+      "_lotGroupId": 8,
+      "_weight": 116,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 77,
+      "_lotGroupId": 8,
+      "_weight": 173,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 78,
+      "_lotGroupId": 8,
+      "_weight": 173,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 79,
+      "_lotGroupId": 8,
+      "_weight": 386,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 80,
+      "_lotGroupId": 8,
+      "_weight": 386,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 81,
+      "_lotGroupId": 8,
+      "_weight": 165,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 82,
+      "_lotGroupId": 8,
+      "_weight": 165,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 83,
+      "_lotGroupId": 8,
+      "_weight": 248,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 84,
+      "_lotGroupId": 8,
+      "_weight": 248,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "_id": 85,
+      "_lotGroupId": 8,
+      "_weight": 551,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 86,
+      "_lotGroupId": 8,
+      "_weight": 551,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 87,
+      "_lotGroupId": 8,
+      "_weight": 482,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 88,
+      "_lotGroupId": 8,
+      "_weight": 482,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 89,
+      "_lotGroupId": 8,
+      "_weight": 1054,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 90,
+      "_lotGroupId": 8,
+      "_weight": 1054,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 91,
+      "_lotGroupId": 8,
+      "_weight": 1054,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        0,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 92,
+      "_lotGroupId": 8,
+      "_weight": 1054,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 93,
+      "_lotGroupId": 8,
+      "_weight": 964,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "_id": 94,
+      "_lotGroupId": 9,
+      "_weight": 1250,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 95,
+      "_lotGroupId": 9,
+      "_weight": 1250,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 96,
+      "_lotGroupId": 9,
+      "_weight": 1250,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 97,
+      "_lotGroupId": 9,
+      "_weight": 1250,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 98,
+      "_lotGroupId": 9,
+      "_weight": 1250,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        0,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 99,
+      "_lotGroupId": 9,
+      "_weight": 1250,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        0,
+        1,
+        1,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 100,
+      "_lotGroupId": 9,
+      "_weight": 1250,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        0,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "_id": 101,
+      "_lotGroupId": 9,
+      "_weight": 1250,
+      "_branches": [
+        "Ticket",
+        "Poster",
+        "Door",
+        "Stamp",
+        "Penlight",
+        "LightColor"
+      ],
+      "_branchEntries": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        3
+      ]
     }
   ]
 }

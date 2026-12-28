@@ -1,0 +1,68 @@
+{
+  "_allData": [
+    {
+      "_id": 1,
+      "_eventId": 10,
+      "_eventPoint": 5000000000,
+      "_rewardIds": [
+        7
+      ]
+    },
+    {
+      "_id": 2,
+      "_eventId": 10,
+      "_eventPoint": 10000000000,
+      "_rewardIds": [
+        7
+      ]
+    },
+    {
+      "_id": 3,
+      "_eventId": 10,
+      "_eventPoint": 15000000000,
+      "_rewardIds": [
+        7
+      ]
+    },
+    {
+      "_id": 4,
+      "_eventId": 10,
+      "_eventPoint": 20000000000,
+      "_rewardIds": [
+        7
+      ]
+    },
+    {
+      "_id": 5,
+      "_eventId": 10,
+      "_eventPoint": 25000000000,
+      "_rewardIds": [
+        639
+      ]
+    },
+    {
+      "_id": 6,
+      "_eventId": 10,
+      "_eventPoint": 30000000000,
+      "_rewardIds": [
+        639
+      ]
+    },
+    {
+      "_id": 7,
+      "_eventId": 10,
+      "_eventPoint": 35000000000,
+      "_rewardIds": [
+        639
+      ]
+    },
+    {
+      "_id": 8,
+      "_eventId": 10,
+      "_eventPoint": 40000000000,
+      "_rewardIds": [
+        639
+      ]
+    }
+  ]
+}

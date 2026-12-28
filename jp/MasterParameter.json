@@ -401,6 +401,16 @@
       "_value": "99999999"
     },
     {
+      "_id": "circle_invitation_limit",
+      "_type": "Int32",
+      "_value": "20"
+    },
+    {
+      "_id": "circle_create_cost",
+      "_type": "Int32",
+      "_value": "100"
+    },
+    {
       "_id": "arena_mp_default_value",
       "_type": "Int32",
       "_value": "2000"
@@ -499,6 +509,46 @@
       "_id": "band_rank_dummy_member_parameter",
       "_type": "Int32",
       "_value": "2500"
+    },
+    {
+      "_id": "chat_level_requirement",
+      "_type": "Int32",
+      "_value": "0"
+    },
+    {
+      "_id": "chat_frequency_cooldown",
+      "_type": "Int32",
+      "_value": "3"
+    },
+    {
+      "_id": "chat_stamp_send_cooldown_ms",
+      "_type": "Int32",
+      "_value": "500"
+    },
+    {
+      "_id": "chat_world_channel_unlock_level",
+      "_type": "Int32",
+      "_value": "15"
+    },
+    {
+      "_id": "chat_world_channel_icon",
+      "_type": "String",
+      "_value": "BiliUI/BiliChatIcon/chat_icon_worldchat"
+    },
+    {
+      "_id": "chat_notice_icon",
+      "_type": "String",
+      "_value": "BiliUI/BiliChatIcon/chat_icon_oshirase"
+    },
+    {
+      "_id": "chat_text_max_length",
+      "_type": "Int32",
+      "_value": "50"
+    },
+    {
+      "_id": "event_total_point_hourly_limit",
+      "_type": "Int32",
+      "_value": "9000000"
     }
   ]
 }

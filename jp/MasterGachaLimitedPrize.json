@@ -1,0 +1,28 @@
+{
+  "_allData": [
+    {
+      "_id": 1,
+      "_resourceType": 2,
+      "_resourceId": 93,
+      "_limitedType": 1
+    },
+    {
+      "_id": 2,
+      "_resourceType": 2,
+      "_resourceId": 94,
+      "_limitedType": 1
+    },
+    {
+      "_id": 3,
+      "_resourceType": 3,
+      "_resourceId": 97,
+      "_limitedType": 1
+    },
+    {
+      "_id": 4,
+      "_resourceType": 3,
+      "_resourceId": 98,
+      "_limitedType": 1
+    }
+  ]
+}

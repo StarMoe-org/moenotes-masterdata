@@ -3199,6 +3199,646 @@
         79,
         261
       ]
+    },
+    {
+      "_id": 301,
+      "_group": 101001,
+      "_rankStart": 1,
+      "_rankEnd": 1,
+      "_rewardIds": [
+        578,
+        186,
+        301
+      ]
+    },
+    {
+      "_id": 302,
+      "_group": 101001,
+      "_rankStart": 2,
+      "_rankEnd": 2,
+      "_rewardIds": [
+        579,
+        186,
+        301
+      ]
+    },
+    {
+      "_id": 303,
+      "_group": 101001,
+      "_rankStart": 3,
+      "_rankEnd": 3,
+      "_rewardIds": [
+        580,
+        186,
+        301
+      ]
+    },
+    {
+      "_id": 304,
+      "_group": 101001,
+      "_rankStart": 4,
+      "_rankEnd": 10,
+      "_rewardIds": [
+        581,
+        186,
+        301
+      ]
+    },
+    {
+      "_id": 305,
+      "_group": 101001,
+      "_rankStart": 11,
+      "_rankEnd": 100,
+      "_rewardIds": [
+        582,
+        186,
+        301
+      ]
+    },
+    {
+      "_id": 306,
+      "_group": 101001,
+      "_rankStart": 101,
+      "_rankEnd": 1000,
+      "_rewardIds": [
+        583,
+        187,
+        302
+      ]
+    },
+    {
+      "_id": 307,
+      "_group": 101001,
+      "_rankStart": 1001,
+      "_rankEnd": 5000,
+      "_rewardIds": [
+        584,
+        188,
+        303
+      ]
+    },
+    {
+      "_id": 308,
+      "_group": 101001,
+      "_rankStart": 5001,
+      "_rankEnd": 10000,
+      "_rewardIds": [
+        585,
+        189,
+        304
+      ]
+    },
+    {
+      "_id": 309,
+      "_group": 101001,
+      "_rankStart": 10001,
+      "_rankEnd": 20000,
+      "_rewardIds": [
+        190,
+        305
+      ]
+    },
+    {
+      "_id": 310,
+      "_group": 101001,
+      "_rankStart": 20001,
+      "_rankEnd": 30000,
+      "_rewardIds": [
+        191,
+        306
+      ]
+    },
+    {
+      "_id": 311,
+      "_group": 101001,
+      "_rankStart": 30001,
+      "_rankEnd": 50000,
+      "_rewardIds": [
+        158,
+        307
+      ]
+    },
+    {
+      "_id": 312,
+      "_group": 101001,
+      "_rankStart": 50001,
+      "_rankEnd": 100000,
+      "_rewardIds": [
+        79,
+        280
+      ]
+    },
+    {
+      "_id": 313,
+      "_group": 101002,
+      "_rankStart": 1,
+      "_rankEnd": 1,
+      "_rewardIds": [
+        586,
+        186,
+        313
+      ]
+    },
+    {
+      "_id": 314,
+      "_group": 101002,
+      "_rankStart": 2,
+      "_rankEnd": 2,
+      "_rewardIds": [
+        587,
+        186,
+        313
+      ]
+    },
+    {
+      "_id": 315,
+      "_group": 101002,
+      "_rankStart": 3,
+      "_rankEnd": 3,
+      "_rewardIds": [
+        588,
+        186,
+        313
+      ]
+    },
+    {
+      "_id": 316,
+      "_group": 101002,
+      "_rankStart": 4,
+      "_rankEnd": 10,
+      "_rewardIds": [
+        589,
+        186,
+        313
+      ]
+    },
+    {
+      "_id": 317,
+      "_group": 101002,
+      "_rankStart": 11,
+      "_rankEnd": 100,
+      "_rewardIds": [
+        590,
+        186,
+        313
+      ]
+    },
+    {
+      "_id": 318,
+      "_group": 101002,
+      "_rankStart": 101,
+      "_rankEnd": 1000,
+      "_rewardIds": [
+        591,
+        187,
+        314
+      ]
+    },
+    {
+      "_id": 319,
+      "_group": 101002,
+      "_rankStart": 1001,
+      "_rankEnd": 5000,
+      "_rewardIds": [
+        592,
+        188,
+        315
+      ]
+    },
+    {
+      "_id": 320,
+      "_group": 101002,
+      "_rankStart": 5001,
+      "_rankEnd": 10000,
+      "_rewardIds": [
+        593,
+        189,
+        316
+      ]
+    },
+    {
+      "_id": 321,
+      "_group": 101002,
+      "_rankStart": 10001,
+      "_rankEnd": 20000,
+      "_rewardIds": [
+        190,
+        317
+      ]
+    },
+    {
+      "_id": 322,
+      "_group": 101002,
+      "_rankStart": 20001,
+      "_rankEnd": 30000,
+      "_rewardIds": [
+        191,
+        318
+      ]
+    },
+    {
+      "_id": 323,
+      "_group": 101002,
+      "_rankStart": 30001,
+      "_rankEnd": 50000,
+      "_rewardIds": [
+        158,
+        319
+      ]
+    },
+    {
+      "_id": 324,
+      "_group": 101002,
+      "_rankStart": 50001,
+      "_rankEnd": 100000,
+      "_rewardIds": [
+        79,
+        281
+      ]
+    },
+    {
+      "_id": 325,
+      "_group": 101003,
+      "_rankStart": 1,
+      "_rankEnd": 1,
+      "_rewardIds": [
+        594,
+        186,
+        194
+      ]
+    },
+    {
+      "_id": 326,
+      "_group": 101003,
+      "_rankStart": 2,
+      "_rankEnd": 2,
+      "_rewardIds": [
+        595,
+        186,
+        194
+      ]
+    },
+    {
+      "_id": 327,
+      "_group": 101003,
+      "_rankStart": 3,
+      "_rankEnd": 3,
+      "_rewardIds": [
+        596,
+        186,
+        194
+      ]
+    },
+    {
+      "_id": 328,
+      "_group": 101003,
+      "_rankStart": 4,
+      "_rankEnd": 10,
+      "_rewardIds": [
+        597,
+        186,
+        194
+      ]
+    },
+    {
+      "_id": 329,
+      "_group": 101003,
+      "_rankStart": 11,
+      "_rankEnd": 100,
+      "_rewardIds": [
+        598,
+        186,
+        194
+      ]
+    },
+    {
+      "_id": 330,
+      "_group": 101003,
+      "_rankStart": 101,
+      "_rankEnd": 1000,
+      "_rewardIds": [
+        599,
+        187,
+        195
+      ]
+    },
+    {
+      "_id": 331,
+      "_group": 101003,
+      "_rankStart": 1001,
+      "_rankEnd": 5000,
+      "_rewardIds": [
+        600,
+        188,
+        196
+      ]
+    },
+    {
+      "_id": 332,
+      "_group": 101003,
+      "_rankStart": 5001,
+      "_rankEnd": 10000,
+      "_rewardIds": [
+        601,
+        189,
+        197
+      ]
+    },
+    {
+      "_id": 333,
+      "_group": 101003,
+      "_rankStart": 10001,
+      "_rankEnd": 20000,
+      "_rewardIds": [
+        190,
+        198
+      ]
+    },
+    {
+      "_id": 334,
+      "_group": 101003,
+      "_rankStart": 20001,
+      "_rankEnd": 30000,
+      "_rewardIds": [
+        191,
+        199
+      ]
+    },
+    {
+      "_id": 335,
+      "_group": 101003,
+      "_rankStart": 30001,
+      "_rankEnd": 50000,
+      "_rewardIds": [
+        158,
+        200
+      ]
+    },
+    {
+      "_id": 336,
+      "_group": 101003,
+      "_rankStart": 50001,
+      "_rankEnd": 100000,
+      "_rewardIds": [
+        79,
+        201
+      ]
+    },
+    {
+      "_id": 337,
+      "_group": 101004,
+      "_rankStart": 1,
+      "_rankEnd": 1,
+      "_rewardIds": [
+        602,
+        186,
+        202
+      ]
+    },
+    {
+      "_id": 338,
+      "_group": 101004,
+      "_rankStart": 2,
+      "_rankEnd": 2,
+      "_rewardIds": [
+        603,
+        186,
+        202
+      ]
+    },
+    {
+      "_id": 339,
+      "_group": 101004,
+      "_rankStart": 3,
+      "_rankEnd": 3,
+      "_rewardIds": [
+        604,
+        186,
+        202
+      ]
+    },
+    {
+      "_id": 340,
+      "_group": 101004,
+      "_rankStart": 4,
+      "_rankEnd": 10,
+      "_rewardIds": [
+        605,
+        186,
+        202
+      ]
+    },
+    {
+      "_id": 341,
+      "_group": 101004,
+      "_rankStart": 11,
+      "_rankEnd": 100,
+      "_rewardIds": [
+        606,
+        186,
+        202
+      ]
+    },
+    {
+      "_id": 342,
+      "_group": 101004,
+      "_rankStart": 101,
+      "_rankEnd": 1000,
+      "_rewardIds": [
+        607,
+        187,
+        203
+      ]
+    },
+    {
+      "_id": 343,
+      "_group": 101004,
+      "_rankStart": 1001,
+      "_rankEnd": 5000,
+      "_rewardIds": [
+        608,
+        188,
+        204
+      ]
+    },
+    {
+      "_id": 344,
+      "_group": 101004,
+      "_rankStart": 5001,
+      "_rankEnd": 10000,
+      "_rewardIds": [
+        609,
+        189,
+        205
+      ]
+    },
+    {
+      "_id": 345,
+      "_group": 101004,
+      "_rankStart": 10001,
+      "_rankEnd": 20000,
+      "_rewardIds": [
+        190,
+        206
+      ]
+    },
+    {
+      "_id": 346,
+      "_group": 101004,
+      "_rankStart": 20001,
+      "_rankEnd": 30000,
+      "_rewardIds": [
+        191,
+        207
+      ]
+    },
+    {
+      "_id": 347,
+      "_group": 101004,
+      "_rankStart": 30001,
+      "_rankEnd": 50000,
+      "_rewardIds": [
+        158,
+        208
+      ]
+    },
+    {
+      "_id": 348,
+      "_group": 101004,
+      "_rankStart": 50001,
+      "_rankEnd": 100000,
+      "_rewardIds": [
+        79,
+        210
+      ]
+    },
+    {
+      "_id": 349,
+      "_group": 101005,
+      "_rankStart": 1,
+      "_rankEnd": 1,
+      "_rewardIds": [
+        610,
+        186,
+        253
+      ]
+    },
+    {
+      "_id": 350,
+      "_group": 101005,
+      "_rankStart": 2,
+      "_rankEnd": 2,
+      "_rewardIds": [
+        611,
+        186,
+        253
+      ]
+    },
+    {
+      "_id": 351,
+      "_group": 101005,
+      "_rankStart": 3,
+      "_rankEnd": 3,
+      "_rewardIds": [
+        612,
+        186,
+        253
+      ]
+    },
+    {
+      "_id": 352,
+      "_group": 101005,
+      "_rankStart": 4,
+      "_rankEnd": 10,
+      "_rewardIds": [
+        613,
+        186,
+        253
+      ]
+    },
+    {
+      "_id": 353,
+      "_group": 101005,
+      "_rankStart": 11,
+      "_rankEnd": 100,
+      "_rewardIds": [
+        614,
+        186,
+        253
+      ]
+    },
+    {
+      "_id": 354,
+      "_group": 101005,
+      "_rankStart": 101,
+      "_rankEnd": 1000,
+      "_rewardIds": [
+        615,
+        187,
+        254
+      ]
+    },
+    {
+      "_id": 355,
+      "_group": 101005,
+      "_rankStart": 1001,
+      "_rankEnd": 5000,
+      "_rewardIds": [
+        616,
+        188,
+        255
+      ]
+    },
+    {
+      "_id": 356,
+      "_group": 101005,
+      "_rankStart": 5001,
+      "_rankEnd": 10000,
+      "_rewardIds": [
+        617,
+        189,
+        256
+      ]
+    },
+    {
+      "_id": 357,
+      "_group": 101005,
+      "_rankStart": 10001,
+      "_rankEnd": 20000,
+      "_rewardIds": [
+        190,
+        257
+      ]
+    },
+    {
+      "_id": 358,
+      "_group": 101005,
+      "_rankStart": 20001,
+      "_rankEnd": 30000,
+      "_rewardIds": [
+        191,
+        258
+      ]
+    },
+    {
+      "_id": 359,
+      "_group": 101005,
+      "_rankStart": 30001,
+      "_rankEnd": 50000,
+      "_rewardIds": [
+        158,
+        259
+      ]
+    },
+    {
+      "_id": 360,
+      "_group": 101005,
+      "_rankStart": 50001,
+      "_rankEnd": 100000,
+      "_rewardIds": [
+        79,
+        261
+      ]
     }
   ]
 }

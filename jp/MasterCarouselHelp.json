@@ -274,6 +274,17 @@
       "_shouldShowOnFirstVisit": true,
       "_startAt": "2026/12/19 15:00:00",
       "_endAt": ""
+    },
+    {
+      "_id": 140010,
+      "_helpCategoryId": 140,
+      "_displayName": "EventTop",
+      "_titleTextId": "Help_Carousel_Event_Title_1",
+      "_suffix": "_00010",
+      "_pageCount": 7,
+      "_shouldShowOnFirstVisit": true,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
     }
   ]
 }

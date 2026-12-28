@@ -1096,6 +1096,28 @@
       "_displaySkillCategories": []
     },
     {
+      "_id": 106,
+      "_nameTextID": "Gekisou_Support_Skill_Name_106",
+      "_descriptionTextFormatID": "Gekisou_Support_Description_106",
+      "_skillIconID": 7,
+      "_gekisouSupportSkillExecTiming": 1,
+      "_gekisouMissionType": 3,
+      "_displaySkillCategories": [
+        1
+      ]
+    },
+    {
+      "_id": 107,
+      "_nameTextID": "Gekisou_Support_Skill_Name_107",
+      "_descriptionTextFormatID": "Gekisou_Support_Description_107",
+      "_skillIconID": 7,
+      "_gekisouSupportSkillExecTiming": 1,
+      "_gekisouMissionType": 3,
+      "_displaySkillCategories": [
+        1
+      ]
+    },
+    {
       "_id": 1004,
       "_nameTextID": "Gekisou_Support_Skill_Name_1",
       "_descriptionTextFormatID": "Gekisou_Support_Description_1",
