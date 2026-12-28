@@ -255,6 +255,22 @@
       "_itemType": 1,
       "_assetPath": "Image/Background/bg_season_xmas2026",
       "_thumbnailAssetPath": "thumbnail/Background/bg_season_xmas2026"
+    },
+    {
+      "_id": 33,
+      "_nameTextId": "Background_Name_33",
+      "_descriptionTextId": "Background_Description_33",
+      "_itemType": 1,
+      "_assetPath": "Image/Background/frame_2612",
+      "_thumbnailAssetPath": "thumbnail/Background/frame_2612"
+    },
+    {
+      "_id": 34,
+      "_nameTextId": "Background_Name_34",
+      "_descriptionTextId": "Background_Description_34",
+      "_itemType": 1,
+      "_assetPath": "Image/Degree/Event/01_00010/bg_event_00010_01",
+      "_thumbnailAssetPath": "thumbnail/Event/01/bg_event_00010_01"
     }
   ]
 }

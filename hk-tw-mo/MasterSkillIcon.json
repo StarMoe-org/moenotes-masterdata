@@ -123,6 +123,30 @@
     {
       "_id": 31,
       "_normalIconAssetName": "icon_skill_parameter_purple_1"
+    },
+    {
+      "_id": 32,
+      "_normalIconAssetName": "icon_skill_parameter_millsage_1"
+    },
+    {
+      "_id": 33,
+      "_normalIconAssetName": "icon_skill_parameter_millsage_2"
+    },
+    {
+      "_id": 34,
+      "_normalIconAssetName": "icon_skill_parameter_millsage_3"
+    },
+    {
+      "_id": 35,
+      "_normalIconAssetName": "icon_skill_parameter_kadan_1"
+    },
+    {
+      "_id": 36,
+      "_normalIconAssetName": "icon_skill_parameter_kadan_2"
+    },
+    {
+      "_id": 37,
+      "_normalIconAssetName": "icon_skill_parameter_kadan_3"
     }
   ]
 }

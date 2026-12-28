@@ -80,6 +80,15 @@
       "_rewardIds": [
         577
       ]
+    },
+    {
+      "_id": 10,
+      "_eventId": 10,
+      "_loopStartEventPoint": 2000000,
+      "_loopEventPoint": 1000000,
+      "_rewardIds": [
+        638
+      ]
     }
   ]
 }

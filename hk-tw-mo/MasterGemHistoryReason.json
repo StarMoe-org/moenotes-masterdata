@@ -47,6 +47,10 @@
     {
       "_id": 15,
       "_textId": "ui_hc_history_reason_season_pass"
+    },
+    {
+      "_id": 17,
+      "_textId": "ui_hc_history_reason_admin_deduct"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "_resourceId": 3,
       "_count": 50,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 2,
@@ -18,7 +19,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 3,
@@ -28,7 +30,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 4,
@@ -38,7 +41,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 5,
@@ -48,7 +52,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 6,
@@ -58,7 +63,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 7,
@@ -68,7 +74,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 8,
@@ -78,7 +85,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 9,
@@ -88,7 +96,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 10,
@@ -98,7 +107,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 11,
@@ -108,7 +118,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 12,
@@ -118,7 +129,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 13,
@@ -128,7 +140,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 14,
@@ -138,7 +151,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 15,
@@ -148,7 +162,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 16,
@@ -158,7 +173,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 17,
@@ -168,7 +184,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 18,
@@ -178,7 +195,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 19,
@@ -188,7 +206,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 20,
@@ -198,7 +217,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 21,
@@ -208,7 +228,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 22,
@@ -218,7 +239,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 23,
@@ -228,7 +250,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 24,
@@ -238,7 +261,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 25,
@@ -248,7 +272,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 26,
@@ -258,7 +283,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 27,
@@ -268,7 +294,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 28,
@@ -278,7 +305,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 29,
@@ -288,7 +316,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 30,
@@ -298,7 +327,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 31,
@@ -308,7 +338,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 32,
@@ -318,7 +349,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 33,
@@ -328,7 +360,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 34,
@@ -338,7 +371,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 35,
@@ -348,7 +382,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 36,
@@ -358,7 +393,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 37,
@@ -368,7 +404,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 38,
@@ -378,7 +415,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 39,
@@ -388,7 +426,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 40,
@@ -398,7 +437,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 41,
@@ -408,7 +448,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 42,
@@ -418,7 +459,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 43,
@@ -428,7 +470,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 44,
@@ -438,7 +481,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 45,
@@ -448,7 +492,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 46,
@@ -458,7 +503,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 47,
@@ -468,7 +514,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 48,
@@ -478,7 +525,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 49,
@@ -488,7 +536,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 50,
@@ -498,7 +547,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 51,
@@ -508,7 +558,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 52,
@@ -518,7 +569,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 53,
@@ -528,7 +580,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 54,
@@ -538,7 +591,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 55,
@@ -548,7 +602,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 56,
@@ -558,7 +613,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 57,
@@ -568,7 +624,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 58,
@@ -578,7 +635,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 59,
@@ -588,7 +646,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 60,
@@ -598,7 +657,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 61,
@@ -608,7 +668,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 62,
@@ -618,7 +679,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 63,
@@ -628,7 +690,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 64,
@@ -638,7 +701,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 65,
@@ -648,7 +712,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 66,
@@ -658,7 +723,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 67,
@@ -668,7 +734,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 68,
@@ -678,7 +745,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 69,
@@ -688,7 +756,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 70,
@@ -698,7 +767,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 71,
@@ -708,7 +778,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 72,
@@ -718,7 +789,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 73,
@@ -728,7 +800,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 74,
@@ -738,7 +811,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 75,
@@ -748,7 +822,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 76,
@@ -758,7 +833,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 77,
@@ -768,7 +844,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 78,
@@ -778,7 +855,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 79,
@@ -788,7 +866,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 80,
@@ -798,7 +877,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 81,
@@ -808,7 +888,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 82,
@@ -818,7 +899,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 83,
@@ -828,7 +910,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 84,
@@ -838,7 +921,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 85,
@@ -848,7 +932,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 86,
@@ -858,7 +943,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 87,
@@ -868,7 +954,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 88,
@@ -878,7 +965,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 89,
@@ -888,7 +976,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 90,
@@ -898,7 +987,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 91,
@@ -908,7 +998,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 92,
@@ -918,7 +1009,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 93,
@@ -928,7 +1020,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 94,
@@ -938,7 +1031,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 95,
@@ -948,7 +1042,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 96,
@@ -958,7 +1053,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 97,
@@ -968,7 +1064,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 98,
@@ -978,7 +1075,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 99,
@@ -988,7 +1086,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 100,
@@ -998,7 +1097,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 101,
@@ -1008,7 +1108,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 102,
@@ -1018,7 +1119,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 103,
@@ -1028,7 +1130,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 104,
@@ -1038,7 +1141,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 105,
@@ -1048,7 +1152,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 106,
@@ -1058,7 +1163,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 107,
@@ -1068,7 +1174,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 108,
@@ -1078,7 +1185,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 109,
@@ -1088,7 +1196,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 110,
@@ -1098,7 +1207,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 111,
@@ -1108,7 +1218,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 112,
@@ -1118,7 +1229,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 113,
@@ -1128,7 +1240,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 114,
@@ -1138,7 +1251,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 115,
@@ -1148,7 +1262,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 116,
@@ -1158,7 +1273,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 117,
@@ -1168,7 +1284,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 118,
@@ -1178,7 +1295,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 119,
@@ -1188,7 +1306,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 120,
@@ -1198,7 +1317,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 148,
@@ -1208,7 +1328,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 149,
@@ -1218,7 +1339,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 150,
@@ -1228,7 +1350,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 151,
@@ -1238,7 +1361,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 152,
@@ -1248,7 +1372,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 153,
@@ -1258,7 +1383,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 154,
@@ -1268,7 +1394,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 155,
@@ -1278,7 +1405,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 156,
@@ -1288,7 +1416,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 157,
@@ -1298,7 +1427,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 158,
@@ -1308,7 +1438,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 159,
@@ -1318,7 +1449,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 160,
@@ -1328,7 +1460,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 161,
@@ -1338,7 +1471,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 162,
@@ -1348,7 +1482,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 163,
@@ -1358,7 +1493,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 164,
@@ -1368,7 +1504,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 165,
@@ -1378,7 +1515,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 166,
@@ -1388,7 +1526,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 167,
@@ -1398,7 +1537,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 168,
@@ -1408,7 +1548,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 169,
@@ -1418,7 +1559,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 170,
@@ -1428,7 +1570,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 171,
@@ -1438,7 +1581,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 172,
@@ -1448,7 +1592,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 173,
@@ -1458,7 +1603,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 174,
@@ -1468,7 +1614,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 175,
@@ -1478,7 +1625,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 176,
@@ -1488,7 +1636,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 177,
@@ -1498,7 +1647,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 178,
@@ -1508,7 +1658,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 179,
@@ -1518,7 +1669,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 180,
@@ -1528,7 +1680,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 181,
@@ -1538,7 +1691,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 182,
@@ -1548,7 +1702,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 183,
@@ -1558,7 +1713,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 184,
@@ -1568,7 +1724,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 185,
@@ -1578,7 +1735,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 186,
@@ -1588,7 +1746,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 187,
@@ -1598,7 +1757,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 188,
@@ -1608,7 +1768,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 189,
@@ -1618,7 +1779,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 190,
@@ -1628,7 +1790,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 191,
@@ -1638,7 +1801,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 192,
@@ -1648,7 +1812,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 193,
@@ -1658,7 +1823,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 194,
@@ -1668,7 +1834,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 195,
@@ -1678,7 +1845,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 196,
@@ -1688,7 +1856,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 197,
@@ -1698,7 +1867,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 198,
@@ -1708,7 +1878,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 199,
@@ -1718,7 +1889,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 200,
@@ -1728,7 +1900,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 201,
@@ -1738,7 +1911,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 202,
@@ -1748,7 +1922,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 203,
@@ -1758,7 +1933,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 204,
@@ -1768,7 +1944,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 205,
@@ -1778,7 +1955,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 206,
@@ -1788,7 +1966,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 207,
@@ -1798,7 +1977,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 208,
@@ -1808,7 +1988,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 209,
@@ -1818,7 +1999,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 210,
@@ -1828,7 +2010,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 211,
@@ -1838,7 +2021,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 212,
@@ -1848,7 +2032,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 213,
@@ -1858,7 +2043,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 214,
@@ -1868,7 +2054,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 215,
@@ -1878,7 +2065,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 216,
@@ -1888,7 +2076,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 217,
@@ -1898,7 +2087,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 218,
@@ -1908,7 +2098,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 219,
@@ -1918,7 +2109,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 220,
@@ -1928,7 +2120,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 221,
@@ -1938,7 +2131,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 222,
@@ -1948,7 +2142,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 223,
@@ -1958,7 +2153,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 224,
@@ -1968,7 +2164,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 225,
@@ -1978,7 +2175,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 226,
@@ -1988,7 +2186,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 227,
@@ -1998,7 +2197,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 228,
@@ -2008,7 +2208,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 229,
@@ -2018,7 +2219,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 230,
@@ -2028,7 +2230,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 231,
@@ -2038,7 +2241,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 232,
@@ -2048,7 +2252,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 233,
@@ -2058,7 +2263,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 234,
@@ -2068,7 +2274,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 235,
@@ -2078,7 +2285,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 236,
@@ -2088,7 +2296,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 237,
@@ -2098,7 +2307,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 238,
@@ -2108,7 +2318,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 239,
@@ -2118,7 +2329,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 240,
@@ -2128,7 +2340,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 241,
@@ -2138,7 +2351,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 242,
@@ -2148,7 +2362,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 243,
@@ -2158,7 +2373,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 244,
@@ -2168,7 +2384,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 245,
@@ -2178,7 +2395,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 246,
@@ -2188,7 +2406,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 247,
@@ -2198,7 +2417,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 248,
@@ -2208,7 +2428,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 249,
@@ -2218,7 +2439,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 250,
@@ -2228,7 +2450,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 251,
@@ -2238,7 +2461,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 252,
@@ -2248,7 +2472,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 253,
@@ -2258,7 +2483,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 254,
@@ -2268,7 +2494,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 255,
@@ -2278,7 +2505,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 256,
@@ -2288,7 +2516,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 257,
@@ -2298,7 +2527,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 258,
@@ -2308,7 +2538,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 259,
@@ -2318,7 +2549,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 260,
@@ -2328,7 +2560,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 261,
@@ -2338,7 +2571,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 262,
@@ -2348,7 +2582,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 263,
@@ -2358,7 +2593,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 264,
@@ -2368,7 +2604,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 265,
@@ -2378,7 +2615,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 266,
@@ -2388,7 +2626,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 267,
@@ -2398,7 +2637,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 295,
@@ -2408,7 +2648,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 296,
@@ -2418,7 +2659,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 297,
@@ -2428,7 +2670,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 298,
@@ -2438,7 +2681,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 299,
@@ -2448,7 +2692,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 300,
@@ -2458,7 +2703,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 301,
@@ -2468,7 +2714,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 302,
@@ -2478,7 +2725,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 303,
@@ -2488,7 +2736,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 304,
@@ -2498,7 +2747,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 305,
@@ -2508,7 +2758,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 306,
@@ -2518,7 +2769,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 307,
@@ -2528,7 +2780,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 308,
@@ -2538,7 +2791,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 309,
@@ -2548,7 +2802,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 310,
@@ -2558,7 +2813,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 311,
@@ -2568,7 +2824,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 312,
@@ -2578,7 +2835,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 313,
@@ -2588,7 +2846,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 314,
@@ -2598,7 +2857,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 315,
@@ -2608,7 +2868,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 316,
@@ -2618,7 +2879,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 317,
@@ -2628,7 +2890,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 318,
@@ -2638,7 +2901,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 319,
@@ -2648,7 +2912,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 320,
@@ -2658,7 +2923,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 321,
@@ -2668,7 +2934,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 322,
@@ -2678,7 +2945,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 323,
@@ -2688,7 +2956,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 324,
@@ -2698,7 +2967,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 325,
@@ -2708,7 +2978,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 326,
@@ -2718,7 +2989,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 327,
@@ -2728,7 +3000,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 328,
@@ -2738,7 +3011,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 329,
@@ -2748,7 +3022,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 330,
@@ -2758,7 +3033,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 331,
@@ -2768,7 +3044,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 332,
@@ -2778,7 +3055,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 333,
@@ -2788,7 +3066,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 334,
@@ -2798,7 +3077,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 335,
@@ -2808,7 +3088,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 336,
@@ -2818,7 +3099,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 337,
@@ -2828,7 +3110,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 338,
@@ -2838,7 +3121,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 339,
@@ -2848,7 +3132,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 340,
@@ -2858,7 +3143,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 341,
@@ -2868,7 +3154,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 342,
@@ -2878,7 +3165,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 343,
@@ -2888,7 +3176,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 344,
@@ -2898,7 +3187,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 345,
@@ -2908,7 +3198,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 346,
@@ -2918,7 +3209,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 347,
@@ -2928,7 +3220,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 348,
@@ -2938,7 +3231,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 349,
@@ -2948,7 +3242,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 350,
@@ -2958,7 +3253,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 351,
@@ -2968,7 +3264,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 352,
@@ -2978,7 +3275,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 353,
@@ -2988,7 +3286,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 354,
@@ -2998,7 +3297,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 355,
@@ -3008,7 +3308,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 356,
@@ -3018,7 +3319,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 357,
@@ -3028,7 +3330,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 358,
@@ -3038,7 +3341,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 359,
@@ -3048,7 +3352,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 360,
@@ -3058,7 +3363,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 361,
@@ -3068,7 +3374,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 362,
@@ -3078,7 +3385,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 363,
@@ -3088,7 +3396,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 364,
@@ -3098,7 +3407,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 365,
@@ -3108,7 +3418,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 366,
@@ -3118,7 +3429,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 367,
@@ -3128,7 +3440,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 368,
@@ -3138,7 +3451,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 369,
@@ -3148,7 +3462,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 370,
@@ -3158,7 +3473,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 371,
@@ -3168,7 +3484,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 372,
@@ -3178,7 +3495,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 373,
@@ -3188,7 +3506,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 374,
@@ -3198,7 +3517,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 375,
@@ -3208,7 +3528,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 376,
@@ -3218,7 +3539,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 377,
@@ -3228,7 +3550,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 378,
@@ -3238,7 +3561,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 379,
@@ -3248,7 +3572,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 380,
@@ -3258,7 +3583,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 381,
@@ -3268,7 +3594,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 382,
@@ -3278,7 +3605,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 383,
@@ -3288,7 +3616,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 384,
@@ -3298,7 +3627,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 385,
@@ -3308,7 +3638,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 386,
@@ -3318,7 +3649,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 387,
@@ -3328,7 +3660,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 388,
@@ -3338,7 +3671,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 389,
@@ -3348,7 +3682,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 390,
@@ -3358,7 +3693,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 391,
@@ -3368,7 +3704,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 392,
@@ -3378,7 +3715,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 393,
@@ -3388,7 +3726,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 394,
@@ -3398,7 +3737,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 395,
@@ -3408,7 +3748,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 396,
@@ -3418,7 +3759,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 397,
@@ -3428,7 +3770,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 398,
@@ -3438,7 +3781,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 399,
@@ -3448,7 +3792,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 400,
@@ -3458,7 +3803,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 401,
@@ -3468,7 +3814,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 402,
@@ -3478,7 +3825,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 403,
@@ -3488,7 +3836,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 404,
@@ -3498,7 +3847,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 405,
@@ -3508,7 +3858,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 406,
@@ -3518,7 +3869,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 407,
@@ -3528,7 +3880,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 408,
@@ -3538,7 +3891,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 409,
@@ -3548,7 +3902,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 410,
@@ -3558,7 +3913,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 411,
@@ -3568,7 +3924,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 412,
@@ -3578,7 +3935,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 413,
@@ -3588,7 +3946,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 414,
@@ -3598,7 +3957,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 442,
@@ -3608,7 +3968,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 443,
@@ -3618,7 +3979,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 444,
@@ -3628,7 +3990,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 445,
@@ -3638,7 +4001,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 446,
@@ -3648,7 +4012,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 447,
@@ -3658,7 +4023,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 448,
@@ -3668,7 +4034,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 449,
@@ -3678,7 +4045,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 450,
@@ -3688,7 +4056,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 451,
@@ -3698,7 +4067,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 452,
@@ -3708,7 +4078,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 453,
@@ -3718,7 +4089,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 454,
@@ -3728,7 +4100,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 455,
@@ -3738,7 +4111,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 456,
@@ -3748,7 +4122,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 457,
@@ -3758,7 +4133,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 458,
@@ -3768,7 +4144,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 459,
@@ -3778,7 +4155,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 460,
@@ -3788,7 +4166,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 461,
@@ -3798,7 +4177,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 462,
@@ -3808,7 +4188,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 463,
@@ -3818,7 +4199,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 464,
@@ -3828,7 +4210,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 465,
@@ -3838,7 +4221,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 466,
@@ -3848,7 +4232,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 467,
@@ -3858,7 +4243,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 468,
@@ -3868,7 +4254,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 469,
@@ -3878,7 +4265,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 470,
@@ -3888,7 +4276,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 471,
@@ -3898,7 +4287,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 472,
@@ -3908,7 +4298,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 473,
@@ -3918,7 +4309,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 474,
@@ -3928,7 +4320,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 475,
@@ -3938,7 +4331,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 476,
@@ -3948,7 +4342,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 477,
@@ -3958,7 +4353,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 478,
@@ -3968,7 +4364,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 479,
@@ -3978,7 +4375,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 480,
@@ -3988,7 +4386,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 481,
@@ -3998,7 +4397,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 482,
@@ -4008,7 +4408,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 483,
@@ -4018,7 +4419,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 484,
@@ -4028,7 +4430,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 485,
@@ -4038,7 +4441,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 486,
@@ -4048,7 +4452,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 487,
@@ -4058,7 +4463,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 488,
@@ -4068,7 +4474,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 489,
@@ -4078,7 +4485,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 490,
@@ -4088,7 +4496,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 491,
@@ -4098,7 +4507,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 492,
@@ -4108,7 +4518,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 493,
@@ -4118,7 +4529,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 494,
@@ -4128,7 +4540,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 495,
@@ -4138,7 +4551,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 496,
@@ -4148,7 +4562,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 497,
@@ -4158,7 +4573,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 498,
@@ -4168,7 +4584,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 499,
@@ -4178,7 +4595,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 500,
@@ -4188,7 +4606,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 501,
@@ -4198,7 +4617,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 502,
@@ -4208,7 +4628,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 503,
@@ -4218,7 +4639,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 504,
@@ -4228,7 +4650,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 505,
@@ -4238,7 +4661,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 506,
@@ -4248,7 +4672,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 507,
@@ -4258,7 +4683,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 508,
@@ -4268,7 +4694,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 509,
@@ -4278,7 +4705,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 510,
@@ -4288,7 +4716,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 511,
@@ -4298,7 +4727,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 512,
@@ -4308,7 +4738,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 513,
@@ -4318,7 +4749,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 514,
@@ -4328,7 +4760,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 515,
@@ -4338,7 +4771,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 516,
@@ -4348,7 +4782,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 517,
@@ -4358,7 +4793,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 518,
@@ -4368,7 +4804,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 519,
@@ -4378,7 +4815,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 520,
@@ -4388,7 +4826,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 521,
@@ -4398,7 +4837,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 522,
@@ -4408,7 +4848,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 523,
@@ -4418,7 +4859,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 524,
@@ -4428,7 +4870,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 525,
@@ -4438,7 +4881,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 526,
@@ -4448,7 +4892,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 527,
@@ -4458,7 +4903,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 528,
@@ -4468,7 +4914,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 529,
@@ -4478,7 +4925,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 530,
@@ -4488,7 +4936,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 531,
@@ -4498,7 +4947,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 532,
@@ -4508,7 +4958,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 533,
@@ -4518,7 +4969,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 534,
@@ -4528,7 +4980,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 535,
@@ -4538,7 +4991,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 536,
@@ -4548,7 +5002,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 537,
@@ -4558,7 +5013,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 538,
@@ -4568,7 +5024,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 539,
@@ -4578,7 +5035,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 540,
@@ -4588,7 +5046,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 541,
@@ -4598,7 +5057,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 542,
@@ -4608,7 +5068,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 543,
@@ -4618,7 +5079,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 544,
@@ -4628,7 +5090,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 545,
@@ -4638,7 +5101,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 546,
@@ -4648,7 +5112,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 547,
@@ -4658,7 +5123,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 548,
@@ -4668,7 +5134,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 549,
@@ -4678,7 +5145,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 550,
@@ -4688,7 +5156,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 551,
@@ -4698,7 +5167,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 552,
@@ -4708,7 +5178,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 553,
@@ -4718,7 +5189,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 554,
@@ -4728,7 +5200,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 555,
@@ -4738,7 +5211,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 556,
@@ -4748,7 +5222,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 557,
@@ -4758,7 +5233,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 558,
@@ -4768,7 +5244,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 559,
@@ -4778,7 +5255,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 560,
@@ -4788,7 +5266,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 561,
@@ -4798,7 +5277,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 589,
@@ -4808,7 +5288,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 590,
@@ -4818,7 +5299,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 591,
@@ -4828,7 +5310,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 592,
@@ -4838,7 +5321,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 593,
@@ -4848,7 +5332,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 594,
@@ -4858,7 +5343,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 595,
@@ -4868,7 +5354,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 596,
@@ -4878,7 +5365,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 597,
@@ -4888,7 +5376,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 598,
@@ -4898,7 +5387,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 599,
@@ -4908,7 +5398,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 600,
@@ -4918,7 +5409,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 601,
@@ -4928,7 +5420,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 602,
@@ -4938,7 +5431,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 603,
@@ -4948,7 +5442,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 604,
@@ -4958,7 +5453,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 605,
@@ -4968,7 +5464,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 606,
@@ -4978,7 +5475,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 607,
@@ -4988,7 +5486,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 608,
@@ -4998,7 +5497,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 609,
@@ -5008,7 +5508,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 610,
@@ -5018,7 +5519,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 611,
@@ -5028,7 +5530,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 612,
@@ -5038,7 +5541,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 613,
@@ -5048,7 +5552,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 614,
@@ -5058,7 +5563,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 615,
@@ -5068,7 +5574,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 616,
@@ -5078,7 +5585,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 617,
@@ -5088,7 +5596,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 618,
@@ -5098,7 +5607,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 619,
@@ -5108,7 +5618,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 620,
@@ -5118,7 +5629,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 621,
@@ -5128,7 +5640,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 622,
@@ -5138,7 +5651,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 623,
@@ -5148,7 +5662,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 624,
@@ -5158,7 +5673,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 625,
@@ -5168,7 +5684,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 626,
@@ -5178,7 +5695,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 627,
@@ -5188,7 +5706,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 628,
@@ -5198,7 +5717,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 629,
@@ -5208,7 +5728,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 630,
@@ -5218,7 +5739,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 631,
@@ -5228,7 +5750,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 632,
@@ -5238,7 +5761,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 633,
@@ -5248,7 +5772,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 634,
@@ -5258,7 +5783,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 635,
@@ -5268,7 +5794,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 636,
@@ -5278,7 +5805,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 637,
@@ -5288,7 +5816,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 638,
@@ -5298,7 +5827,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 639,
@@ -5308,7 +5838,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 640,
@@ -5318,7 +5849,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 641,
@@ -5328,7 +5860,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 642,
@@ -5338,7 +5871,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 643,
@@ -5348,7 +5882,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 644,
@@ -5358,7 +5893,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 645,
@@ -5368,7 +5904,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 646,
@@ -5378,7 +5915,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 647,
@@ -5388,7 +5926,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 648,
@@ -5398,7 +5937,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 649,
@@ -5408,7 +5948,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 650,
@@ -5418,7 +5959,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 651,
@@ -5428,7 +5970,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 652,
@@ -5438,7 +5981,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 653,
@@ -5448,7 +5992,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 654,
@@ -5458,7 +6003,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 655,
@@ -5468,7 +6014,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 656,
@@ -5478,7 +6025,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 657,
@@ -5488,7 +6036,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 658,
@@ -5498,7 +6047,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 659,
@@ -5508,7 +6058,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 660,
@@ -5518,7 +6069,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 661,
@@ -5528,7 +6080,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 662,
@@ -5538,7 +6091,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 663,
@@ -5548,7 +6102,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 664,
@@ -5558,7 +6113,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 665,
@@ -5568,7 +6124,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 666,
@@ -5578,7 +6135,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 667,
@@ -5588,7 +6146,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 668,
@@ -5598,7 +6157,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 669,
@@ -5608,7 +6168,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 670,
@@ -5618,7 +6179,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 671,
@@ -5628,7 +6190,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 672,
@@ -5638,7 +6201,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 673,
@@ -5648,7 +6212,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 674,
@@ -5658,7 +6223,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 675,
@@ -5668,7 +6234,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 676,
@@ -5678,7 +6245,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 677,
@@ -5688,7 +6256,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 678,
@@ -5698,7 +6267,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 679,
@@ -5708,7 +6278,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 680,
@@ -5718,7 +6289,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 681,
@@ -5728,7 +6300,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 682,
@@ -5738,7 +6311,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 683,
@@ -5748,7 +6322,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 684,
@@ -5758,7 +6333,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 685,
@@ -5768,7 +6344,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 686,
@@ -5778,7 +6355,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 687,
@@ -5788,7 +6366,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 688,
@@ -5798,7 +6377,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 689,
@@ -5808,7 +6388,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 690,
@@ -5818,7 +6399,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 691,
@@ -5828,7 +6410,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 692,
@@ -5838,7 +6421,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 693,
@@ -5848,7 +6432,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 694,
@@ -5858,7 +6443,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 695,
@@ -5868,7 +6454,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 696,
@@ -5878,7 +6465,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 697,
@@ -5888,7 +6476,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 698,
@@ -5898,7 +6487,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 699,
@@ -5908,7 +6498,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 700,
@@ -5918,7 +6509,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 701,
@@ -5928,7 +6520,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 702,
@@ -5938,7 +6531,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 703,
@@ -5948,7 +6542,8 @@
       "_resourceId": 7,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 704,
@@ -5958,7 +6553,8 @@
       "_resourceId": 10,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 705,
@@ -5968,7 +6564,8 @@
       "_resourceId": 13,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 706,
@@ -5978,7 +6575,8 @@
       "_resourceId": 16,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 707,
@@ -5988,7 +6586,8 @@
       "_resourceId": 19,
       "_count": 10,
       "_group": 1,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     },
     {
       "_id": 708,
@@ -5998,7 +6597,8 @@
       "_resourceId": 3,
       "_count": 20,
       "_group": 2,
-      "_probability": 0
+      "_probability": 0,
+      "_rewardGroupId": 1
     }
   ]
 }

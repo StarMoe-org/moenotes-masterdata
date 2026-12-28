@@ -1,3 +1,40 @@
 {
-  "_allData": []
+  "_allData": [
+    {
+      "_id": 1,
+      "_eventId": 10,
+      "_rankStart": 1,
+      "_rankEnd": 100,
+      "_rewardIds": [
+        626
+      ]
+    },
+    {
+      "_id": 2,
+      "_eventId": 10,
+      "_rankStart": 101,
+      "_rankEnd": 1000,
+      "_rewardIds": [
+        627
+      ]
+    },
+    {
+      "_id": 3,
+      "_eventId": 10,
+      "_rankStart": 1001,
+      "_rankEnd": 5000,
+      "_rewardIds": [
+        628
+      ]
+    },
+    {
+      "_id": 4,
+      "_eventId": 10,
+      "_rankStart": 5001,
+      "_rankEnd": 10000,
+      "_rewardIds": [
+        629
+      ]
+    }
+  ]
 }

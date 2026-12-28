@@ -149,6 +149,36 @@
       "_skillDisplayCategories": [
         2
       ]
+    },
+    {
+      "_id": 11,
+      "_nameTextID": "Live_Skill_Name_11",
+      "_descriptionTextFormatID": "Live_Skill_Name_Description_11",
+      "_skillIconID": 7,
+      "_skillCategories": [
+        1
+      ],
+      "_displaySkillCategories": [
+        1
+      ],
+      "_skillDisplayCategories": [
+        1
+      ]
+    },
+    {
+      "_id": 12,
+      "_nameTextID": "Live_Skill_Name_12",
+      "_descriptionTextFormatID": "Live_Skill_Name_Description_12",
+      "_skillIconID": 7,
+      "_skillCategories": [
+        1
+      ],
+      "_displaySkillCategories": [
+        1
+      ],
+      "_skillDisplayCategories": [
+        1
+      ]
     }
   ]
 }

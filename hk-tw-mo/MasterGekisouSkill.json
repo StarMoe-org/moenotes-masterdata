@@ -383,6 +383,38 @@
       "_skillDisplayCategories": [
         2
       ]
+    },
+    {
+      "_id": 25,
+      "_nameTextID": "Gekisou_Skill_Name_25",
+      "_descriptionTextFormatID": "Gekisou_Skill_Description_25",
+      "_skillIconID": 13,
+      "_gekisouMissionType": 3,
+      "_skillCategories": [
+        3
+      ],
+      "_displaySkillCategories": [
+        3
+      ],
+      "_skillDisplayCategories": [
+        3
+      ]
+    },
+    {
+      "_id": 26,
+      "_nameTextID": "Gekisou_Skill_Name_26",
+      "_descriptionTextFormatID": "Gekisou_Skill_Description_26",
+      "_skillIconID": 13,
+      "_gekisouMissionType": 3,
+      "_skillCategories": [
+        3
+      ],
+      "_displaySkillCategories": [
+        3
+      ],
+      "_skillDisplayCategories": [
+        3
+      ]
     }
   ]
 }

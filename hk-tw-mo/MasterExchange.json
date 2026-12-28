@@ -118,6 +118,45 @@
       "_bannerAsset": ""
     },
     {
+      "_id": 14,
+      "_nameTextId": "Exchange_Name_14",
+      "_exchangeCategoryId": 8,
+      "_paymentResourceType": 1,
+      "_paymentResourceId": 1000000002,
+      "_targetDisplay": 0,
+      "_targetDisplayId": 0,
+      "_displayOrder": 26093015,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": "2028/1/29 14:59:59",
+      "_bannerAsset": "Exchange/Banner/Banner_14"
+    },
+    {
+      "_id": 15,
+      "_nameTextId": "Exchange_Name_15",
+      "_exchangeCategoryId": 8,
+      "_paymentResourceType": 1,
+      "_paymentResourceId": 1000000002,
+      "_targetDisplay": 0,
+      "_targetDisplayId": 0,
+      "_displayOrder": 26093015,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": "2028/1/29 14:59:59",
+      "_bannerAsset": "Exchange/Banner/Banner_15"
+    },
+    {
+      "_id": 16,
+      "_nameTextId": "Exchange_Name_16",
+      "_exchangeCategoryId": 8,
+      "_paymentResourceType": 1,
+      "_paymentResourceId": 1000000002,
+      "_targetDisplay": 0,
+      "_targetDisplayId": 0,
+      "_displayOrder": 26093015,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": "2028/1/29 14:59:59",
+      "_bannerAsset": "Exchange/Banner/Banner_16"
+    },
+    {
       "_id": 19,
       "_nameTextId": "Exchange_Name_19",
       "_exchangeCategoryId": 1,
@@ -311,6 +350,32 @@
       "_startAt": "2026-12-19 15:00:00",
       "_endAt": "2027-01-08 14:59:59",
       "_bannerAsset": "Story/Banner/Chapter/ui_banner_chapter_12"
+    },
+    {
+      "_id": 100002,
+      "_nameTextId": "Exchange_Name_100002",
+      "_exchangeCategoryId": 1,
+      "_paymentResourceType": 1,
+      "_paymentResourceId": 3000015,
+      "_targetDisplay": 1,
+      "_targetDisplayId": 10,
+      "_displayOrder": 26122915,
+      "_startAt": "2026-12-29 15:00:00",
+      "_endAt": "2027-01-18 14:59:59",
+      "_bannerAsset": "SeasonPass/Banner/banner_seasonpass_00020"
+    },
+    {
+      "_id": 100003,
+      "_nameTextId": "Exchange_Name_100003",
+      "_exchangeCategoryId": 5,
+      "_paymentResourceType": 1,
+      "_paymentResourceId": 3000016,
+      "_targetDisplay": 0,
+      "_targetDisplayId": 0,
+      "_displayOrder": 27010100,
+      "_startAt": "2027-01-01 0:00:00",
+      "_endAt": "2027-02-17 23:59:59",
+      "_bannerAsset": "Exchange/Banner/Banner_100003"
     },
     {
       "_id": 10,
@@ -555,7 +620,7 @@
       "_targetDisplay": 2,
       "_targetDisplayId": 30,
       "_displayOrder": 26120915,
-      "_startAt": "2026-12-09 12:00:00",
+      "_startAt": "2026-12-09 15:00:00",
       "_endAt": "2027-01-18 14:59:59",
       "_bannerAsset": "Exchange/Banner/Banner_200001"
     },
@@ -584,6 +649,58 @@
       "_startAt": "2026-12-19 15:00:00",
       "_endAt": "2027-01-28 14:59:59",
       "_bannerAsset": "Exchange/Banner/Banner_sp_00037"
+    },
+    {
+      "_id": 200004,
+      "_nameTextId": "Exchange_Name_200004",
+      "_exchangeCategoryId": 6,
+      "_paymentResourceType": 7,
+      "_paymentResourceId": 41,
+      "_targetDisplay": 2,
+      "_targetDisplayId": 41,
+      "_displayOrder": 26122915,
+      "_startAt": "2026-12-29 15:00:00",
+      "_endAt": "2027-02-01 14:59:59",
+      "_bannerAsset": "Gacha/Banner/gacha_banner_00041"
+    },
+    {
+      "_id": 200005,
+      "_nameTextId": "Exchange_Name_200005",
+      "_exchangeCategoryId": 6,
+      "_paymentResourceType": 7,
+      "_paymentResourceId": 42,
+      "_targetDisplay": 2,
+      "_targetDisplayId": 42,
+      "_displayOrder": 27010215,
+      "_startAt": "2027-01-02 15:00:00",
+      "_endAt": "2027-02-07 14:59:59",
+      "_bannerAsset": "Gacha/Banner/gacha_banner_00042"
+    },
+    {
+      "_id": 200006,
+      "_nameTextId": "Exchange_Name_200006",
+      "_exchangeCategoryId": 9,
+      "_paymentResourceType": 1,
+      "_paymentResourceId": 3000011,
+      "_targetDisplay": 2,
+      "_targetDisplayId": 42,
+      "_displayOrder": 27010215,
+      "_startAt": "2027-01-02 15:00:00",
+      "_endAt": "2027-02-07 14:59:59",
+      "_bannerAsset": "Exchange/Banner/Banner_sp_00042"
+    },
+    {
+      "_id": 200007,
+      "_nameTextId": "Exchange_Name_200007",
+      "_exchangeCategoryId": 6,
+      "_paymentResourceType": 7,
+      "_paymentResourceId": 49,
+      "_targetDisplay": 2,
+      "_targetDisplayId": 49,
+      "_displayOrder": 26122915,
+      "_startAt": "2026-12-29 15:00:00",
+      "_endAt": "2027-01-18 14:59:59",
+      "_bannerAsset": "Gacha/Banner/gacha_banner_00049"
     }
   ]
 }
