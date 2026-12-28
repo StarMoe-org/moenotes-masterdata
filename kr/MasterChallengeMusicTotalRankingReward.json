@@ -359,6 +359,78 @@
       "_rewardIds": [
         573
       ]
+    },
+    {
+      "_id": 49,
+      "_eventId": 10,
+      "_rankStart": 1,
+      "_rankEnd": 1,
+      "_rewardIds": [
+        618
+      ]
+    },
+    {
+      "_id": 50,
+      "_eventId": 10,
+      "_rankStart": 2,
+      "_rankEnd": 2,
+      "_rewardIds": [
+        619
+      ]
+    },
+    {
+      "_id": 51,
+      "_eventId": 10,
+      "_rankStart": 3,
+      "_rankEnd": 3,
+      "_rewardIds": [
+        620
+      ]
+    },
+    {
+      "_id": 52,
+      "_eventId": 10,
+      "_rankStart": 4,
+      "_rankEnd": 10,
+      "_rewardIds": [
+        621
+      ]
+    },
+    {
+      "_id": 53,
+      "_eventId": 10,
+      "_rankStart": 11,
+      "_rankEnd": 100,
+      "_rewardIds": [
+        622
+      ]
+    },
+    {
+      "_id": 54,
+      "_eventId": 10,
+      "_rankStart": 101,
+      "_rankEnd": 1000,
+      "_rewardIds": [
+        623
+      ]
+    },
+    {
+      "_id": 55,
+      "_eventId": 10,
+      "_rankStart": 1001,
+      "_rankEnd": 5000,
+      "_rewardIds": [
+        624
+      ]
+    },
+    {
+      "_id": 56,
+      "_eventId": 10,
+      "_rankStart": 5001,
+      "_rankEnd": 10000,
+      "_rewardIds": [
+        625
+      ]
     }
   ]
 }

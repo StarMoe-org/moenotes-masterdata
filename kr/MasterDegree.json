@@ -3011,6 +3011,193 @@
       "_endAt": ""
     },
     {
+      "_id": 299,
+      "_nameTextId": "Degree_Name_299",
+      "_descriptionTextId": "Degree_Description_299",
+      "_degreeType": 4,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_gacha_00042",
+      "_orderNum": 299,
+      "_startAt": "2027/1/2 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 302,
+      "_nameTextId": "Degree_Name_302",
+      "_descriptionTextId": "Degree_Description_302",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00001",
+      "_orderNum": 302,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 303,
+      "_nameTextId": "Degree_Name_303",
+      "_descriptionTextId": "Degree_Description_303",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00002",
+      "_orderNum": 303,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 304,
+      "_nameTextId": "Degree_Name_304",
+      "_descriptionTextId": "Degree_Description_304",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00003",
+      "_orderNum": 304,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 305,
+      "_nameTextId": "Degree_Name_305",
+      "_descriptionTextId": "Degree_Description_305",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00004",
+      "_orderNum": 305,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 306,
+      "_nameTextId": "Degree_Name_306",
+      "_descriptionTextId": "Degree_Description_306",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00005",
+      "_orderNum": 306,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 307,
+      "_nameTextId": "Degree_Name_307",
+      "_descriptionTextId": "Degree_Description_307",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00006",
+      "_orderNum": 307,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 308,
+      "_nameTextId": "Degree_Name_308",
+      "_descriptionTextId": "Degree_Description_308",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00007",
+      "_orderNum": 308,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 309,
+      "_nameTextId": "Degree_Name_309",
+      "_descriptionTextId": "Degree_Description_309",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00008",
+      "_orderNum": 309,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 310,
+      "_nameTextId": "Degree_Name_310",
+      "_descriptionTextId": "Degree_Description_310",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00009",
+      "_orderNum": 310,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 311,
+      "_nameTextId": "Degree_Name_311",
+      "_descriptionTextId": "Degree_Description_311",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00010",
+      "_orderNum": 311,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 312,
+      "_nameTextId": "Degree_Name_312",
+      "_descriptionTextId": "Degree_Description_312",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00011",
+      "_orderNum": 312,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 313,
+      "_nameTextId": "Degree_Name_313",
+      "_descriptionTextId": "Degree_Description_313",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00012",
+      "_orderNum": 313,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 314,
+      "_nameTextId": "Degree_Name_314",
+      "_descriptionTextId": "Degree_Description_314",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_gacha_00013",
+      "_orderNum": 314,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 315,
+      "_nameTextId": "Degree_Name_315",
+      "_descriptionTextId": "Degree_Description_315",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/2027_newyear/degree_ny_27_01",
+      "_orderNum": 315,
+      "_startAt": "2027/1/1 0:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 316,
+      "_nameTextId": "Degree_Name_316",
+      "_descriptionTextId": "Degree_Description_316",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/2027_newyear/degree_ny_27_02",
+      "_orderNum": 316,
+      "_startAt": "2027/1/1 0:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 317,
+      "_nameTextId": "Degree_Name_317",
+      "_descriptionTextId": "Degree_Description_317",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Media/mygo/degree_9th_live_01_03",
+      "_orderNum": 317,
+      "_startAt": "2027/1/3 12:00:00",
+      "_endAt": ""
+    },
+    {
       "_id": 1000000001,
       "_nameTextId": "Degree_Name_1000000001",
       "_descriptionTextId": "Degree_Description_1000000001",
@@ -3030,6 +3217,105 @@
       "_imagePath": "Image/Degree/Event/degree_agf2026_02_02",
       "_orderNum": 1000000002,
       "_startAt": "2026/12/04 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000003,
+      "_nameTextId": "Degree_Name_1000000003",
+      "_descriptionTextId": "Degree_Description_1000000003",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_tgs2027_01",
+      "_orderNum": 1000000003,
+      "_startAt": "2027/01/21 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000004,
+      "_nameTextId": "Degree_Name_1000000004",
+      "_descriptionTextId": "Degree_Description_1000000004",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_tgs2027_02",
+      "_orderNum": 1000000004,
+      "_startAt": "2027/01/21 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000005,
+      "_nameTextId": "Degree_Name_1000000005",
+      "_descriptionTextId": "Degree_Description_1000000005",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_tgs2027_03",
+      "_orderNum": 1000000005,
+      "_startAt": "2027/01/21 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000006,
+      "_nameTextId": "Degree_Name_1000000006",
+      "_descriptionTextId": "Degree_Description_1000000006",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_tgs2027_04",
+      "_orderNum": 1000000006,
+      "_startAt": "2027/01/21 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000007,
+      "_nameTextId": "Degree_Name_1000000007",
+      "_descriptionTextId": "Degree_Description_1000000007",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_tgs2027_05",
+      "_orderNum": 1000000007,
+      "_startAt": "2027/01/21 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000008,
+      "_nameTextId": "Degree_Name_1000000008",
+      "_descriptionTextId": "Degree_Description_1000000008",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_tgs2027_06",
+      "_orderNum": 1000000008,
+      "_startAt": "2027/01/21 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000009,
+      "_nameTextId": "Degree_Name_1000000009",
+      "_descriptionTextId": "Degree_Description_1000000009",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_tgs2027_07",
+      "_orderNum": 1000000009,
+      "_startAt": "2027/01/21 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000010,
+      "_nameTextId": "Degree_Name_1000000010",
+      "_descriptionTextId": "Degree_Description_1000000010",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Event/degree_tgs2027_08",
+      "_orderNum": 1000000010,
+      "_startAt": "2027/01/21 10:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 1000000011,
+      "_nameTextId": "Degree_Name_1000000011",
+      "_descriptionTextId": "Degree_Description_1000000011",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Media/mygo/degree_9th_live_01_04",
+      "_orderNum": 1000000011,
+      "_startAt": "2027/1/21 10:00:00",
       "_endAt": ""
     },
     {
@@ -3470,6 +3756,226 @@
       "_imagePath": "Image/Degree/Arena/Season/02/degree_arena_02_20",
       "_orderNum": 502010020,
       "_startAt": "2026/11/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010001,
+      "_nameTextId": "Degree_Name_503010001",
+      "_descriptionTextId": "Degree_Description_503010001",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_01",
+      "_orderNum": 503010001,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010002,
+      "_nameTextId": "Degree_Name_503010002",
+      "_descriptionTextId": "Degree_Description_503010002",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_02",
+      "_orderNum": 503010002,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010003,
+      "_nameTextId": "Degree_Name_503010003",
+      "_descriptionTextId": "Degree_Description_503010003",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_03",
+      "_orderNum": 503010003,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010004,
+      "_nameTextId": "Degree_Name_503010004",
+      "_descriptionTextId": "Degree_Description_503010004",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_04",
+      "_orderNum": 503010004,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010005,
+      "_nameTextId": "Degree_Name_503010005",
+      "_descriptionTextId": "Degree_Description_503010005",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_05",
+      "_orderNum": 503010005,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010006,
+      "_nameTextId": "Degree_Name_503010006",
+      "_descriptionTextId": "Degree_Description_503010006",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_06",
+      "_orderNum": 503010006,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010007,
+      "_nameTextId": "Degree_Name_503010007",
+      "_descriptionTextId": "Degree_Description_503010007",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_07",
+      "_orderNum": 503010007,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010008,
+      "_nameTextId": "Degree_Name_503010008",
+      "_descriptionTextId": "Degree_Description_503010008",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_08",
+      "_orderNum": 503010008,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010009,
+      "_nameTextId": "Degree_Name_503010009",
+      "_descriptionTextId": "Degree_Description_503010009",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_09",
+      "_orderNum": 503010009,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010010,
+      "_nameTextId": "Degree_Name_503010010",
+      "_descriptionTextId": "Degree_Description_503010010",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_10",
+      "_orderNum": 503010010,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010011,
+      "_nameTextId": "Degree_Name_503010011",
+      "_descriptionTextId": "Degree_Description_503010011",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_11",
+      "_orderNum": 503010011,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010012,
+      "_nameTextId": "Degree_Name_503010012",
+      "_descriptionTextId": "Degree_Description_503010012",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_12",
+      "_orderNum": 503010012,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010013,
+      "_nameTextId": "Degree_Name_503010013",
+      "_descriptionTextId": "Degree_Description_503010013",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_13",
+      "_orderNum": 503010013,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010014,
+      "_nameTextId": "Degree_Name_503010014",
+      "_descriptionTextId": "Degree_Description_503010014",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_14",
+      "_orderNum": 503010014,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010015,
+      "_nameTextId": "Degree_Name_503010015",
+      "_descriptionTextId": "Degree_Description_503010015",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_15",
+      "_orderNum": 503010015,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010016,
+      "_nameTextId": "Degree_Name_503010016",
+      "_descriptionTextId": "Degree_Description_503010016",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_16",
+      "_orderNum": 503010016,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010017,
+      "_nameTextId": "Degree_Name_503010017",
+      "_descriptionTextId": "Degree_Description_503010017",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_17",
+      "_orderNum": 503010017,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010018,
+      "_nameTextId": "Degree_Name_503010018",
+      "_descriptionTextId": "Degree_Description_503010018",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_18",
+      "_orderNum": 503010018,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010019,
+      "_nameTextId": "Degree_Name_503010019",
+      "_descriptionTextId": "Degree_Description_503010019",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_19",
+      "_orderNum": 503010019,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 503010020,
+      "_nameTextId": "Degree_Name_503010020",
+      "_descriptionTextId": "Degree_Description_503010020",
+      "_degreeType": 3,
+      "_characterIds": [],
+      "_imagePath": "Image/Degree/Arena/Season/03/degree_arena_03_20",
+      "_orderNum": 503010020,
+      "_startAt": "2026/12/29 15:00:00",
       "_endAt": ""
     },
     {
@@ -6615,6 +7121,721 @@
       "_endAt": ""
     },
     {
+      "_id": 20000282,
+      "_nameTextId": "Degree_Name_20000282",
+      "_descriptionTextId": "Degree_Description_20000282",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100024_01",
+      "_orderNum": 20000282,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000283,
+      "_nameTextId": "Degree_Name_20000283",
+      "_descriptionTextId": "Degree_Description_20000283",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100024_02",
+      "_orderNum": 20000283,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000284,
+      "_nameTextId": "Degree_Name_20000284",
+      "_descriptionTextId": "Degree_Description_20000284",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100024_03",
+      "_orderNum": 20000284,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000285,
+      "_nameTextId": "Degree_Name_20000285",
+      "_descriptionTextId": "Degree_Description_20000285",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100024_04",
+      "_orderNum": 20000285,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000286,
+      "_nameTextId": "Degree_Name_20000286",
+      "_descriptionTextId": "Degree_Description_20000286",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100024_05",
+      "_orderNum": 20000286,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000287,
+      "_nameTextId": "Degree_Name_20000287",
+      "_descriptionTextId": "Degree_Description_20000287",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100024_06",
+      "_orderNum": 20000287,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000288,
+      "_nameTextId": "Degree_Name_20000288",
+      "_descriptionTextId": "Degree_Description_20000288",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100024_07",
+      "_orderNum": 20000288,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000289,
+      "_nameTextId": "Degree_Name_20000289",
+      "_descriptionTextId": "Degree_Description_20000289",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100024_08",
+      "_orderNum": 20000289,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000290,
+      "_nameTextId": "Degree_Name_20000290",
+      "_descriptionTextId": "Degree_Description_20000290",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100048_01",
+      "_orderNum": 20000290,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000291,
+      "_nameTextId": "Degree_Name_20000291",
+      "_descriptionTextId": "Degree_Description_20000291",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100048_02",
+      "_orderNum": 20000291,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000292,
+      "_nameTextId": "Degree_Name_20000292",
+      "_descriptionTextId": "Degree_Description_20000292",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100048_03",
+      "_orderNum": 20000292,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000293,
+      "_nameTextId": "Degree_Name_20000293",
+      "_descriptionTextId": "Degree_Description_20000293",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100048_04",
+      "_orderNum": 20000293,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000294,
+      "_nameTextId": "Degree_Name_20000294",
+      "_descriptionTextId": "Degree_Description_20000294",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100048_05",
+      "_orderNum": 20000294,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000295,
+      "_nameTextId": "Degree_Name_20000295",
+      "_descriptionTextId": "Degree_Description_20000295",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100048_06",
+      "_orderNum": 20000295,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000296,
+      "_nameTextId": "Degree_Name_20000296",
+      "_descriptionTextId": "Degree_Description_20000296",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100048_07",
+      "_orderNum": 20000296,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000297,
+      "_nameTextId": "Degree_Name_20000297",
+      "_descriptionTextId": "Degree_Description_20000297",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100048_08",
+      "_orderNum": 20000297,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000298,
+      "_nameTextId": "Degree_Name_20000298",
+      "_descriptionTextId": "Degree_Description_20000298",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100066_01",
+      "_orderNum": 20000298,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000299,
+      "_nameTextId": "Degree_Name_20000299",
+      "_descriptionTextId": "Degree_Description_20000299",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100066_02",
+      "_orderNum": 20000299,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000300,
+      "_nameTextId": "Degree_Name_20000300",
+      "_descriptionTextId": "Degree_Description_20000300",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100066_03",
+      "_orderNum": 20000300,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000301,
+      "_nameTextId": "Degree_Name_20000301",
+      "_descriptionTextId": "Degree_Description_20000301",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100066_04",
+      "_orderNum": 20000301,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000302,
+      "_nameTextId": "Degree_Name_20000302",
+      "_descriptionTextId": "Degree_Description_20000302",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100066_05",
+      "_orderNum": 20000302,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000303,
+      "_nameTextId": "Degree_Name_20000303",
+      "_descriptionTextId": "Degree_Description_20000303",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100066_06",
+      "_orderNum": 20000303,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000304,
+      "_nameTextId": "Degree_Name_20000304",
+      "_descriptionTextId": "Degree_Description_20000304",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100066_07",
+      "_orderNum": 20000304,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000305,
+      "_nameTextId": "Degree_Name_20000305",
+      "_descriptionTextId": "Degree_Description_20000305",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100066_08",
+      "_orderNum": 20000305,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000306,
+      "_nameTextId": "Degree_Name_20000306",
+      "_descriptionTextId": "Degree_Description_20000306",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100075_01",
+      "_orderNum": 20000306,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000307,
+      "_nameTextId": "Degree_Name_20000307",
+      "_descriptionTextId": "Degree_Description_20000307",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100075_02",
+      "_orderNum": 20000307,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000308,
+      "_nameTextId": "Degree_Name_20000308",
+      "_descriptionTextId": "Degree_Description_20000308",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100075_03",
+      "_orderNum": 20000308,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000309,
+      "_nameTextId": "Degree_Name_20000309",
+      "_descriptionTextId": "Degree_Description_20000309",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100075_04",
+      "_orderNum": 20000309,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000310,
+      "_nameTextId": "Degree_Name_20000310",
+      "_descriptionTextId": "Degree_Description_20000310",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100075_05",
+      "_orderNum": 20000310,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000311,
+      "_nameTextId": "Degree_Name_20000311",
+      "_descriptionTextId": "Degree_Description_20000311",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100075_06",
+      "_orderNum": 20000311,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000312,
+      "_nameTextId": "Degree_Name_20000312",
+      "_descriptionTextId": "Degree_Description_20000312",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100075_07",
+      "_orderNum": 20000312,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000313,
+      "_nameTextId": "Degree_Name_20000313",
+      "_descriptionTextId": "Degree_Description_20000313",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100075_08",
+      "_orderNum": 20000313,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000314,
+      "_nameTextId": "Degree_Name_20000314",
+      "_descriptionTextId": "Degree_Description_20000314",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100126_01",
+      "_orderNum": 20000314,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000315,
+      "_nameTextId": "Degree_Name_20000315",
+      "_descriptionTextId": "Degree_Description_20000315",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100126_02",
+      "_orderNum": 20000315,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000316,
+      "_nameTextId": "Degree_Name_20000316",
+      "_descriptionTextId": "Degree_Description_20000316",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100126_03",
+      "_orderNum": 20000316,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000317,
+      "_nameTextId": "Degree_Name_20000317",
+      "_descriptionTextId": "Degree_Description_20000317",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100126_04",
+      "_orderNum": 20000317,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000318,
+      "_nameTextId": "Degree_Name_20000318",
+      "_descriptionTextId": "Degree_Description_20000318",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100126_05",
+      "_orderNum": 20000318,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000319,
+      "_nameTextId": "Degree_Name_20000319",
+      "_descriptionTextId": "Degree_Description_20000319",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100126_06",
+      "_orderNum": 20000319,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000320,
+      "_nameTextId": "Degree_Name_20000320",
+      "_descriptionTextId": "Degree_Description_20000320",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100126_07",
+      "_orderNum": 20000320,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000321,
+      "_nameTextId": "Degree_Name_20000321",
+      "_descriptionTextId": "Degree_Description_20000321",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_100126_08",
+      "_orderNum": 20000321,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000322,
+      "_nameTextId": "Degree_Name_20000322",
+      "_descriptionTextId": "Degree_Description_20000322",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_01",
+      "_orderNum": 20000322,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000323,
+      "_nameTextId": "Degree_Name_20000323",
+      "_descriptionTextId": "Degree_Description_20000323",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_02",
+      "_orderNum": 20000323,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000324,
+      "_nameTextId": "Degree_Name_20000324",
+      "_descriptionTextId": "Degree_Description_20000324",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_03",
+      "_orderNum": 20000324,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000325,
+      "_nameTextId": "Degree_Name_20000325",
+      "_descriptionTextId": "Degree_Description_20000325",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_04",
+      "_orderNum": 20000325,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000326,
+      "_nameTextId": "Degree_Name_20000326",
+      "_descriptionTextId": "Degree_Description_20000326",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_05",
+      "_orderNum": 20000326,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000327,
+      "_nameTextId": "Degree_Name_20000327",
+      "_descriptionTextId": "Degree_Description_20000327",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_06",
+      "_orderNum": 20000327,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000328,
+      "_nameTextId": "Degree_Name_20000328",
+      "_descriptionTextId": "Degree_Description_20000328",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_07",
+      "_orderNum": 20000328,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000329,
+      "_nameTextId": "Degree_Name_20000329",
+      "_descriptionTextId": "Degree_Description_20000329",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_08",
+      "_orderNum": 20000329,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000330,
+      "_nameTextId": "Degree_Name_20000330",
+      "_descriptionTextId": "Degree_Description_20000330",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_09",
+      "_orderNum": 20000330,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000331,
+      "_nameTextId": "Degree_Name_20000331",
+      "_descriptionTextId": "Degree_Description_20000331",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_10",
+      "_orderNum": 20000331,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000332,
+      "_nameTextId": "Degree_Name_20000332",
+      "_descriptionTextId": "Degree_Description_20000332",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_11",
+      "_orderNum": 20000332,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000333,
+      "_nameTextId": "Degree_Name_20000333",
+      "_descriptionTextId": "Degree_Description_20000333",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_12",
+      "_orderNum": 20000333,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000334,
+      "_nameTextId": "Degree_Name_20000334",
+      "_descriptionTextId": "Degree_Description_20000334",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_1",
+      "_orderNum": 20000334,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000335,
+      "_nameTextId": "Degree_Name_20000335",
+      "_descriptionTextId": "Degree_Description_20000335",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_2",
+      "_orderNum": 20000335,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
+      "_id": 20000336,
+      "_nameTextId": "Degree_Name_20000336",
+      "_descriptionTextId": "Degree_Description_20000336",
+      "_degreeType": 4,
+      "_characterIds": [
+        11
+      ],
+      "_imagePath": "Image/Degree/Event/01_00010/degree_event_01_00010_3",
+      "_orderNum": 20000336,
+      "_startAt": "2026/12/29 15:00:00",
+      "_endAt": ""
+    },
+    {
       "_id": 10000001,
       "_nameTextId": "Degree_Name_10000001",
       "_descriptionTextId": "Degree_Description_10000001",
@@ -6846,6 +8067,28 @@
       "_endAt": ""
     },
     {
+      "_id": 10000022,
+      "_nameTextId": "Degree_Name_10000022",
+      "_descriptionTextId": "Degree_Description_10000022",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "Image/Jacket/jkt_001_100022",
+      "_orderNum": 10000022,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000024,
+      "_nameTextId": "Degree_Name_10000024",
+      "_descriptionTextId": "Degree_Description_10000024",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "Image/Jacket/jkt_001_100024",
+      "_orderNum": 10000024,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
       "_id": 10000026,
       "_nameTextId": "Degree_Name_10000026",
       "_descriptionTextId": "Degree_Description_10000026",
@@ -7055,6 +8298,17 @@
       "_endAt": ""
     },
     {
+      "_id": 10000046,
+      "_nameTextId": "Degree_Name_10000046",
+      "_descriptionTextId": "Degree_Description_10000046",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "Image/Jacket/jkt_002_100046",
+      "_orderNum": 10000046,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
       "_id": 10000047,
       "_nameTextId": "Degree_Name_10000047",
       "_descriptionTextId": "Degree_Description_10000047",
@@ -7062,6 +8316,17 @@
       "_characterIds": [],
       "_imagePath": "Image/Jacket/jkt_002_100047",
       "_orderNum": 10000047,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000048,
+      "_nameTextId": "Degree_Name_10000048",
+      "_descriptionTextId": "Degree_Description_10000048",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "Image/Jacket/jkt_002_100048",
+      "_orderNum": 10000048,
       "_startAt": "",
       "_endAt": ""
     },
@@ -7293,6 +8558,17 @@
       "_characterIds": [],
       "_imagePath": "Image/Jacket/jkt_004_100072",
       "_orderNum": 10000072,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000073,
+      "_nameTextId": "Degree_Name_10000073",
+      "_descriptionTextId": "Degree_Description_10000073",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "Image/Jacket/jkt_004_100073",
+      "_orderNum": 10000073,
       "_startAt": "",
       "_endAt": ""
     },
@@ -7755,6 +9031,39 @@
       "_characterIds": [],
       "_imagePath": "Image/Jacket/jkt_005_100122",
       "_orderNum": 10000136,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000139,
+      "_nameTextId": "Degree_Name_10000139",
+      "_descriptionTextId": "Degree_Description_10000139",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "Image/Jacket/jkt_003_100125",
+      "_orderNum": 10000139,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000140,
+      "_nameTextId": "Degree_Name_10000140",
+      "_descriptionTextId": "Degree_Description_10000140",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "Image/Jacket/jkt_005_100126",
+      "_orderNum": 10000140,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 10000141,
+      "_nameTextId": "Degree_Name_10000141",
+      "_descriptionTextId": "Degree_Description_10000141",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "Image/Jacket/jkt_005_100127",
+      "_orderNum": 10000141,
       "_startAt": "",
       "_endAt": ""
     },
@@ -8492,6 +9801,83 @@
       "_characterIds": [],
       "_imagePath": "MemberCard/92/member_character",
       "_orderNum": 30000067,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 30000068,
+      "_nameTextId": "Degree_Name_30000068",
+      "_descriptionTextId": "Degree_Description_30000068",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "MemberCard/93/member_character",
+      "_orderNum": 30000068,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 30000069,
+      "_nameTextId": "Degree_Name_30000069",
+      "_descriptionTextId": "Degree_Description_30000069",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "MemberCard/94/member_character",
+      "_orderNum": 30000069,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 30000070,
+      "_nameTextId": "Degree_Name_30000070",
+      "_descriptionTextId": "Degree_Description_30000070",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "MemberCard/95/member_character",
+      "_orderNum": 30000070,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 30000071,
+      "_nameTextId": "Degree_Name_30000071",
+      "_descriptionTextId": "Degree_Description_30000071",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "MemberCard/96/member_character",
+      "_orderNum": 30000071,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 30000072,
+      "_nameTextId": "Degree_Name_30000072",
+      "_descriptionTextId": "Degree_Description_30000072",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "MemberCard/97/member_character",
+      "_orderNum": 30000072,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 30000073,
+      "_nameTextId": "Degree_Name_30000073",
+      "_descriptionTextId": "Degree_Description_30000073",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "MemberCard/98/member_character",
+      "_orderNum": 30000073,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 30000074,
+      "_nameTextId": "Degree_Name_30000074",
+      "_descriptionTextId": "Degree_Description_30000074",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "MemberCard/99/member_character",
+      "_orderNum": 30000074,
       "_startAt": "",
       "_endAt": ""
     },
@@ -9273,6 +10659,83 @@
       "_characterIds": [],
       "_imagePath": "SupportCard/96/snap_full",
       "_orderNum": 40000071,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 40000072,
+      "_nameTextId": "Degree_Name_40000072",
+      "_descriptionTextId": "Degree_Description_40000072",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "SupportCard/97/snap_full",
+      "_orderNum": 40000072,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 40000073,
+      "_nameTextId": "Degree_Name_40000073",
+      "_descriptionTextId": "Degree_Description_40000073",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "SupportCard/98/snap_full",
+      "_orderNum": 40000073,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 40000074,
+      "_nameTextId": "Degree_Name_40000074",
+      "_descriptionTextId": "Degree_Description_40000074",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "SupportCard/99/snap_full",
+      "_orderNum": 40000074,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 40000075,
+      "_nameTextId": "Degree_Name_40000075",
+      "_descriptionTextId": "Degree_Description_40000075",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "SupportCard/100/snap_full",
+      "_orderNum": 40000075,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 40000076,
+      "_nameTextId": "Degree_Name_40000076",
+      "_descriptionTextId": "Degree_Description_40000076",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "SupportCard/101/snap_full",
+      "_orderNum": 40000076,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 40000077,
+      "_nameTextId": "Degree_Name_40000077",
+      "_descriptionTextId": "Degree_Description_40000077",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "SupportCard/102/snap_full",
+      "_orderNum": 40000077,
+      "_startAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 40000078,
+      "_nameTextId": "Degree_Name_40000078",
+      "_descriptionTextId": "Degree_Description_40000078",
+      "_degreeType": 5,
+      "_characterIds": [],
+      "_imagePath": "SupportCard/103/snap_full",
+      "_orderNum": 40000078,
       "_startAt": "",
       "_endAt": ""
     }

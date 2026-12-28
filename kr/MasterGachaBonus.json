@@ -95,6 +95,18 @@
       "_bonusDrawTiming": 1,
       "_requiredGachaDrawCount": 1,
       "_bonusDrawCount": 1
+    },
+    {
+      "_id": 17,
+      "_bonusDrawTiming": 1,
+      "_requiredGachaDrawCount": 1,
+      "_bonusDrawCount": 1
+    },
+    {
+      "_id": 18,
+      "_bonusDrawTiming": 1,
+      "_requiredGachaDrawCount": 1,
+      "_bonusDrawCount": 1
     }
   ]
 }

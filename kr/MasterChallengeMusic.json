@@ -299,6 +299,66 @@
       "_rankingRewardGroup": 100903,
       "_stratAt": "",
       "_endAt": ""
+    },
+    {
+      "_id": 26,
+      "_eventId": 10,
+      "_liveMusicId": 100024,
+      "_musicType": 99,
+      "_gekisouMission1": 0,
+      "_gekisouMission2": 0,
+      "_gekisouMission3": 0,
+      "_rankingRewardGroup": 101001,
+      "_stratAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 27,
+      "_eventId": 10,
+      "_liveMusicId": 100048,
+      "_musicType": 99,
+      "_gekisouMission1": 0,
+      "_gekisouMission2": 0,
+      "_gekisouMission3": 0,
+      "_rankingRewardGroup": 101002,
+      "_stratAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 28,
+      "_eventId": 10,
+      "_liveMusicId": 100126,
+      "_musicType": 99,
+      "_gekisouMission1": 0,
+      "_gekisouMission2": 0,
+      "_gekisouMission3": 0,
+      "_rankingRewardGroup": 101005,
+      "_stratAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 29,
+      "_eventId": 10,
+      "_liveMusicId": 100066,
+      "_musicType": 99,
+      "_gekisouMission1": 0,
+      "_gekisouMission2": 0,
+      "_gekisouMission3": 0,
+      "_rankingRewardGroup": 101003,
+      "_stratAt": "",
+      "_endAt": ""
+    },
+    {
+      "_id": 30,
+      "_eventId": 10,
+      "_liveMusicId": 100075,
+      "_musicType": 99,
+      "_gekisouMission1": 0,
+      "_gekisouMission2": 0,
+      "_gekisouMission3": 0,
+      "_rankingRewardGroup": 101004,
+      "_stratAt": "",
+      "_endAt": ""
     }
   ]
 }

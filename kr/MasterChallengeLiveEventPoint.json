@@ -71,6 +71,42 @@
       "_group": 2,
       "_scoreRank": 7,
       "_value": 5500
+    },
+    {
+      "_id": 13,
+      "_group": 3,
+      "_scoreRank": 2,
+      "_value": 1500
+    },
+    {
+      "_id": 14,
+      "_group": 3,
+      "_scoreRank": 3,
+      "_value": 2000
+    },
+    {
+      "_id": 15,
+      "_group": 3,
+      "_scoreRank": 4,
+      "_value": 2750
+    },
+    {
+      "_id": 16,
+      "_group": 3,
+      "_scoreRank": 5,
+      "_value": 3500
+    },
+    {
+      "_id": 17,
+      "_group": 3,
+      "_scoreRank": 6,
+      "_value": 4500
+    },
+    {
+      "_id": 18,
+      "_group": 3,
+      "_scoreRank": 7,
+      "_value": 5750
     }
   ]
 }

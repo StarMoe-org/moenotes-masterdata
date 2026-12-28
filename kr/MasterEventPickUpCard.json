@@ -107,6 +107,24 @@
       "_eventId": 9,
       "_resourceType": 3,
       "_resourceId": 95
+    },
+    {
+      "_id": 19,
+      "_eventId": 10,
+      "_resourceType": 2,
+      "_resourceId": 98
+    },
+    {
+      "_id": 20,
+      "_eventId": 10,
+      "_resourceType": 2,
+      "_resourceId": 99
+    },
+    {
+      "_id": 21,
+      "_eventId": 10,
+      "_resourceType": 3,
+      "_resourceId": 102
     }
   ]
 }
