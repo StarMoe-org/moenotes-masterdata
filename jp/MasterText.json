@@ -39753,6 +39753,14 @@
       "_korean": ""
     },
     {
+      "_id": "Gacha_Appeal_41",
+      "_japanese": "SSRメンバーの登場確率2倍！",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
       "_id": "Gacha_Description_1",
       "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ",
       "_english": "",
@@ -41691,6 +41699,14 @@
     {
       "_id": "gacha_warning_point_disappear",
       "_japanese": "※ガチャptは、本ガチャのガチャpt交換所の終了後に自動的に消失しますので、ご注意ください",
+      "_english": "",
+      "_traditionalChinese": "",
+      "_simplifiedChinese": "",
+      "_korean": ""
+    },
+    {
+      "_id": "gacha_warning_limited_fes",
+      "_japanese": "※本ガチャでは「スターガチャチケット」はご利用いただけません\n※「1回引く」及び「10回引く」の1〜9回目は通常枠での抽選となります\n※「10回引く」の10回目は確定枠での抽選となります",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -52530,7 +52546,7 @@
     },
     {
       "_id": "Leader_Skill_Name_Description_77",
-      "_japanese": "自身を除くMyGO!!!!!メンバーを1人編成するごとにメンバー全員の全パラメータ<color=#66FF8C>{effects[0].value/100:F1}%UP(最大{effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\nさらに紺碧のメンバーは、全パラメータ{effects[1].value/100:F1}%UP",
+      "_japanese": "自身を除くMyGO!!!!!メンバーを1人編成するごとにメンバー全員の全パラメータ<color=#66FF8C>{effects[0].value/100:F2}%UP(最大{effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\nさらに紺碧のメンバーは、全パラメータ{effects[1].value/100:F1}%UP",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",
@@ -52538,7 +52554,7 @@
     },
     {
       "_id": "Leader_Skill_Name_Description_78",
-      "_japanese": "自身を除くAve Mujicaメンバーを1人編成するごとにメンバー全員の全パラメータ<color=#66FF8C>{effects[0].value/100:F1}%UP(最大{effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\nさらに紫苑のメンバーは、全パラメータ{effects[1].value/100:F1}%UP",
+      "_japanese": "自身を除くAve Mujicaメンバーを1人編成するごとにメンバー全員の全パラメータ<color=#66FF8C>{effects[0].value/100:F2}%UP(最大{effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\nさらに紫苑のメンバーは、全パラメータ{effects[1].value/100:F1}%UP",
       "_english": "",
       "_traditionalChinese": "",
       "_simplifiedChinese": "",

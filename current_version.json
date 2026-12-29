@@ -67,9 +67,9 @@
       }
     },
     "jp": {
-      "version": "1.4.0.100/a5db1b275a1d1a4e38cbd3433f0128b3",
+      "version": "1.4.0.100/48225b2be12f98399c97a3f2d5d9ffb9",
       "resource_version": "1.4.0.100",
-      "resource_hash": "5d5fdf037516def820f09b3deef0a011",
+      "resource_hash": "2380365323ff62a95b3cf19d27980c53",
       "resource_version_source": "x-asset-version",
       "client_version": "1.4.0",
       "upstream": {
@@ -77,19 +77,19 @@
         "cdn_root": "https://static.bang-dream-on.jp",
         "source": "version_response_headers"
       },
-      "verified_at": "2026-12-28T11:21:28.542359+00:00",
+      "verified_at": "2026-12-29T10:41:18.835408+00:00",
       "table_count": 253,
-      "record_count": 56073,
-      "manifest_sha256": "d366cde84c95bc9e405232b2638b9d840accd5cf616debfb7452480965bf48e4",
+      "record_count": 56075,
+      "manifest_sha256": "524f39ceca63baf761b848936d5459268222c65a98d27d7111d8aa6fa7102430",
       "snapshot_path": "jp",
       "data_path": "jp",
       "assets": {
         "provider": "jp",
         "platform": "Android",
         "version": "1.4.0.100",
-        "hash": "5d5fdf037516def820f09b3deef0a011",
-        "catalog_url": "https://static.bang-dream-on.jp/asset/1.4.0.100/Android/5d5fdf037516def820f09b3deef0a011/catalog_main.bin",
-        "bundle_root": "https://static.bang-dream-on.jp/asset/1.4.0.100/Android/5d5fdf037516def820f09b3deef0a011",
+        "hash": "2380365323ff62a95b3cf19d27980c53",
+        "catalog_url": "https://static.bang-dream-on.jp/asset/1.4.0.100/Android/2380365323ff62a95b3cf19d27980c53/catalog_main.bin",
+        "bundle_root": "https://static.bang-dream-on.jp/asset/1.4.0.100/Android/2380365323ff62a95b3cf19d27980c53",
         "api_root": "https://api.bang-dream-on.jp",
         "client_version": "1.4.0"
       }
