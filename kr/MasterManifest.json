@@ -1,5 +1,5 @@
 {
-    "version": "51fddebd4e99a53e03550540640e3c15",
+    "version": "bed79cc8404726f967cbca5dad4027ee",
     "releaseVersion": "1.4.0.100",
     "files": [
         {
@@ -389,7 +389,7 @@
         },
         {
             "name": "MasterGacha.bin",
-            "hash": "744b28656135b1ae58ba50c049533a9a9f48bdf1246cd161895566346afb5834",
+            "hash": "d55b11752de629d8e825df1a6f70e386a05210ce14bdbd1fa56e63a52761475b",
             "size": 3072
         },
         {
@@ -1234,8 +1234,8 @@
         },
         {
             "name": "MasterText.bin",
-            "hash": "b1f8f7ca8afe8aeb40588acd521014e8e3ee7798ade323a3a3aa5521fb6f38e4",
-            "size": 1090848
+            "hash": "98de319c38e50c4eb084c27be74fbd3a5bc7a4b399d8a62415e305d7e47e70a8",
+            "size": 1091552
         },
         {
             "name": "MasterTitle.bin",

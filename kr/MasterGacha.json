@@ -1553,7 +1553,7 @@
     {
       "_id": 41,
       "_nameTextId": "Gacha_Name_41",
-      "_appealTextId": "Gacha_Description_41",
+      "_appealTextId": "Gacha_Appeal_41",
       "_descriptionTextId": "Gacha_Description_41",
       "_gachaTicketItemId": 0,
       "_beginnerHours": 0,
@@ -1584,7 +1584,7 @@
       "_showPrizeRatio": true,
       "_animationGroupId": 1,
       "_gimmickGroupId": 1,
-      "_warningTextId": "gacha_warning_limited_event",
+      "_warningTextId": "gacha_warning_limited_fes",
       "_gachaPointConvertKind": 0,
       "_isGachaPointConvertDisabled": false
     },

@@ -29577,6 +29577,38 @@
       "_korean": "AGF 2026 출연 기념 특별 로그인 보상으로 획득 가능"
     },
     {
+      "_id": "Degree_Description_1000000007",
+      "_japanese": "",
+      "_english": "\"Obtained with the 2027 Taipei Game Show bonus serial code.\"",
+      "_traditionalChinese": "透過2027 台北國際電玩展特典序號獲得",
+      "_simplifiedChinese": "使用2027 台北国际电玩展特典兑换码获得",
+      "_korean": "2027 타이베이 게임쇼 혜택 교환 코드로 획득"
+    },
+    {
+      "_id": "Degree_Description_1000000008",
+      "_japanese": "",
+      "_english": "\"Obtained with the 2027 Taipei Game Show bonus serial code.\"",
+      "_traditionalChinese": "透過2027 台北國際電玩展特典序號獲得",
+      "_simplifiedChinese": "使用2027 台北国际电玩展特典兑换码获得",
+      "_korean": "2027 타이베이 게임쇼 혜택 교환 코드로 획득"
+    },
+    {
+      "_id": "Degree_Description_1000000009",
+      "_japanese": "",
+      "_english": "\"Obtained with the 2027 Taipei Game Show bonus serial code.\"",
+      "_traditionalChinese": "透過2027 台北國際電玩展特典序號獲得",
+      "_simplifiedChinese": "使用2027 台北国际电玩展特典兑换码获得",
+      "_korean": "2027 타이베이 게임쇼 혜택 교환 코드로 획득"
+    },
+    {
+      "_id": "Degree_Description_1000000010",
+      "_japanese": "",
+      "_english": "\"Obtained with the 2027 Taipei Game Show bonus serial code.\"",
+      "_traditionalChinese": "透過2027 台北國際電玩展特典序號獲得",
+      "_simplifiedChinese": "使用2027 台北国际电玩展特典兑换码获得",
+      "_korean": "2027 타이베이 게임쇼 혜택 교환 코드로 획득"
+    },
+    {
       "_id": "Degree_Description_1000000011",
       "_japanese": "",
       "_english": "\"Obtained with the MyGO!!!!! 9th LIVE「つなぎ目の向こうに」- 香港還想編 -bonus serial code.\"",
@@ -39737,6 +39769,38 @@
       "_korean": "[스티커] 오프라인 이벤트 출연 기념2026.12.6"
     },
     {
+      "_id": "Degree_Name_1000000007",
+      "_japanese": "",
+      "_english": "[Sticker] Expo-Exclusive Memento 2027.1.21 (Limited)",
+      "_traditionalChinese": "[貼圖] 展覽限定紀念2027.1.21（限定）",
+      "_simplifiedChinese": "[贴纸] 展会限定纪念2027.1.21（限定）",
+      "_korean": "[스티커] 오프라인 이벤트 출연 기념 2027.1.21 (한정)"
+    },
+    {
+      "_id": "Degree_Name_1000000008",
+      "_japanese": "",
+      "_english": "[Sticker] Expo-Exclusive Memento 2027.1.22 (Limited)",
+      "_traditionalChinese": "[貼圖] 展覽限定紀念2027.1.22（限定）",
+      "_simplifiedChinese": "[贴纸] 展会限定纪念2027.1.22（限定）",
+      "_korean": "[스티커] 오프라인 이벤트 출연 기념 2027.1.22 (한정)"
+    },
+    {
+      "_id": "Degree_Name_1000000009",
+      "_japanese": "",
+      "_english": "[Sticker] Expo-Exclusive Memento 2027.1.23 (Limited)",
+      "_traditionalChinese": "[貼圖] 展覽限定紀念2027.1.23（限定）",
+      "_simplifiedChinese": "[贴纸] 展会限定纪念2027.1.23（限定）",
+      "_korean": "[스티커] 오프라인 이벤트 출연 기념 2027.1.23 (한정)"
+    },
+    {
+      "_id": "Degree_Name_1000000010",
+      "_japanese": "",
+      "_english": "[Sticker] Expo-Exclusive Memento 2027.1.24 (Limited)",
+      "_traditionalChinese": "[貼圖] 展覽限定紀念2027.1.24（限定）",
+      "_simplifiedChinese": "[贴纸] 展会限定纪念2027.1.24（限定）",
+      "_korean": "[스티커] 오프라인 이벤트 출연 기념 2027.1.24 (한정)"
+    },
+    {
       "_id": "Degree_Name_1000000011",
       "_japanese": "",
       "_english": "[Sticker] つなぎ目の向こうに- 香港還想編 -(Limited)",
@@ -42881,6 +42945,14 @@
       "_korean": "이벤트 보상을 통해 획득한 뽑기 티켓으로 이용할 수 있는 뽑기"
     },
     {
+      "_id": "Gacha_Appeal_41",
+      "_japanese": "SSRメンバーの登場確率2倍！",
+      "_english": "SSR Member appearance rate doubled!",
+      "_traditionalChinese": "SSR成员登场概率2倍！",
+      "_simplifiedChinese": "SSR成员登场概率2倍！",
+      "_korean": "SSR 멤버 등장 확률 2배!"
+    },
+    {
       "_id": "Gacha_Description_1",
       "_japanese": "R以上のメンバーまたはスナップを獲得できるガチャ",
       "_english": "Gacha with R or Higher Members or Snapshots",
@@ -44823,6 +44895,14 @@
       "_traditionalChinese": "※轉蛋pt在本轉蛋的轉蛋pt兌換所結束後將會自動消失，請特別注意。",
       "_simplifiedChinese": "※本招募的招募pt交换所结束后，招募pt将自动消失，敬请留意",
       "_korean": "※뽑기 pt는 해당 뽑기의 뽑기 pt 교환소 종료 후, 자동으로 소멸하므로 주의해 주시기 바랍니다"
+    },
+    {
+      "_id": "gacha_warning_limited_fes",
+      "_japanese": "※本ガチャでは「スターガチャチケット」はご利用いただけません\n※「1回引く」及び「10回引く」の1〜9回目は通常枠での抽選となります\n※「10回引く」の10回目は確定枠での抽選となります",
+      "_english": "*Star Gacha Tickets cannot be used in this Gacha.\n*Pulls 1–9 of a \"1-Pull\" or \"10-Pull\" are drawn from regular slots.\n*The 10th pull of a \"10-Pull\" is drawn from a guaranteed slot.",
+      "_traditionalChinese": "※本轉蛋中無法使用「星鑽轉蛋券」\n※「轉蛋1次」及「轉蛋10次」的第1～9次為普通欄位抽選\n※「轉蛋10次」的第10次為保證欄位抽選",
+      "_simplifiedChinese": "※本招募中无法使用「星钻招募券」\n※「招募1次」及「招募10次」的第1～9次为普通栏位抽选\n※「招募10次」的第10次为必得栏位抽选",
+      "_korean": "※본 뽑기에서는 「스타 뽑기 티켓」을 사용할 수 없습니다\n※「1회 뽑기」 및 「10회 뽑기」의 1~9회차는 일반 슬롯에서 추첨됩니다\n※「10회 뽑기」의 10회차는 확정 슬롯에서 추첨됩니다"
     },
     {
       "_id": "Gekisou_Skill_Description_1",
@@ -55706,19 +55786,19 @@
     },
     {
       "_id": "Leader_Skill_Name_Description_77",
-      "_japanese": "自身を除くMyGO!!!!!メンバーを1人編成するごとにメンバー全員の全パラメータ<color=#66FF8C>{effects[0].value/100:F1}%UP(最大{effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\nさらに紺碧のメンバーは、全パラメータ{effects[1].value/100:F1}%UP",
-      "_english": "For every MyGO!!!!! Member in the formation other than yourself, all Members' parameters <color=#66FF8C>+{effects[0].value/100:F1}% (max +{effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\nAdditionally, all Azure Members' parameters +{effects[1].value/100:F1}%",
-      "_traditionalChinese": "除了自己以外，每編組1名MyGO!!!!!團員，所有團員的所有能力值<color=#66FF8C>{effects[0].value/100:F1}%UP（最多{effects[0].value * effects[0].cCon.maxCount / 100:F1}%）</color>\n且紺碧團員的所有能力值{effects[1].value/100:F1}%UP",
-      "_simplifiedChinese": "每编入1名除自身外的MyGO!!!!!成员，全体成员的全部能力值<color=#66FF8C>提升{effects[0].value/100:F1}%(最高{effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\n并且绀碧成员的全部能力值提升{effects[1].value/100:F1}%",
-      "_korean": "자신을 제외한 MyGO!!!!! 멤버를 1명 편성할 때마다 모든 멤버의 전체 능력치 <color=#66FF8C>{effects[0].value/100:F1}% UP(최대 {effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\n추가로 블루 멤버는 전체 능력치 {effects[1].value/100:F1}% UP"
+      "_japanese": "自身を除くMyGO!!!!!メンバーを1人編成するごとにメンバー全員の全パラメータ<color=#66FF8C>{effects[0].value/100:F2}%UP(最大{effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\nさらに紺碧のメンバーは、全パラメータ{effects[1].value/100:F1}%UP",
+      "_english": "For every MyGO!!!!! Member in the formation other than yourself, all Members' parameters <color=#66FF8C>+{effects[0].value/100:F2}% (max +{effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\nAdditionally, all Azure Members' parameters +{effects[1].value/100:F1}%",
+      "_traditionalChinese": "除了自己以外，每編組1名MyGO!!!!!團員，所有團員的所有能力值<color=#66FF8C>{effects[0].value/100:F2}%UP（最多{effects[0].value * effects[0].cCon.maxCount / 100:F2}%）</color>\n且紺碧團員的所有能力值{effects[1].value/100:F1}%UP",
+      "_simplifiedChinese": "每编入1名除自身外的MyGO!!!!!成员，全体成员的全部能力值<color=#66FF8C>提升{effects[0].value/100:F2}%(最高{effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\n并且绀碧成员的全部能力值提升{effects[1].value/100:F1}%",
+      "_korean": "자신을 제외한 MyGO!!!!! 멤버를 1명 편성할 때마다 모든 멤버의 전체 능력치 <color=#66FF8C>{effects[0].value/100:F2}% UP(최대 {effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\n추가로 블루 멤버는 전체 능력치 {effects[1].value/100:F1}% UP"
     },
     {
       "_id": "Leader_Skill_Name_Description_78",
-      "_japanese": "自身を除くAve Mujicaメンバーを1人編成するごとにメンバー全員の全パラメータ<color=#66FF8C>{effects[0].value/100:F1}%UP(最大{effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\nさらに紫苑のメンバーは、全パラメータ{effects[1].value/100:F1}%UP",
-      "_english": "For every Ave Mujica Member in the formation other than yourself, all Members' parameters <color=#66FF8C>+{effects[0].value/100:F1}% (max +{effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\nAdditionally, all Violet Members' parameters +{effects[1].value/100:F1}%",
-      "_traditionalChinese": "除了自己以外，每編組1名Ave Mujica團員，所有團員的所有能力值<color=#66FF8C>{effects[0].value/100:F1}%UP（最多{effects[0].value * effects[0].cCon.maxCount / 100:F1}%）</color>\n且紫苑團員的所有能力值{effects[1].value/100:F1}%UP",
-      "_simplifiedChinese": "每编入1名除自身外的Ave Mujica成员，全体成员的全部能力值<color=#66FF8C>提升{effects[0].value/100:F1}%(最高{effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\n并且紫苑成员的全部能力值提升{effects[1].value/100:F1}%",
-      "_korean": "자신을 제외한 Ave Mujica 멤버를 1명 편성할 때마다 모든 멤버의 전체 능력치 <color=#66FF8C>{effects[0].value/100:F1}% UP(최대 {effects[0].value * effects[0].cCon.maxCount / 100:F1}%)</color>\n추가로 퍼플 멤버는 전체 능력치 {effects[1].value/100:F1}% UP"
+      "_japanese": "自身を除くAve Mujicaメンバーを1人編成するごとにメンバー全員の全パラメータ<color=#66FF8C>{effects[0].value/100:F2}%UP(最大{effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\nさらに紫苑のメンバーは、全パラメータ{effects[1].value/100:F1}%UP",
+      "_english": "For every Ave Mujica Member in the formation other than yourself, all Members' parameters <color=#66FF8C>+{effects[0].value/100:F2}% (max +{effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\nAdditionally, all Violet Members' parameters +{effects[1].value/100:F1}%",
+      "_traditionalChinese": "除了自己以外，每編組1名Ave Mujica團員，所有團員的所有能力值<color=#66FF8C>{effects[0].value/100:F2}%UP（最多{effects[0].value * effects[0].cCon.maxCount / 100:F2}%）</color>\n且紫苑團員的所有能力值{effects[1].value/100:F1}%UP",
+      "_simplifiedChinese": "每编入1名除自身外的Ave Mujica成员，全体成员的全部能力值<color=#66FF8C>提升{effects[0].value/100:F2}%(最高{effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\n并且紫苑成员的全部能力值提升{effects[1].value/100:F1}%",
+      "_korean": "자신을 제외한 Ave Mujica 멤버를 1명 편성할 때마다 모든 멤버의 전체 능력치 <color=#66FF8C>{effects[0].value/100:F2}% UP(최대 {effects[0].value * effects[0].cCon.maxCount / 100:F2}%)</color>\n추가로 퍼플 멤버는 전체 능력치 {effects[1].value/100:F1}% UP"
     },
     {
       "_id": "Leader_Skill_Name_Description_79",
