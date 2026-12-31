@@ -1,5 +1,5 @@
 {
-    "version": "6a1f4b585ff51c5d82eeafaa3d73d9ba",
+    "version": "d16d950b3e23497cd1ac3795cb918767",
     "releaseVersion": "1.4.0.100",
     "files": [
         {
@@ -1089,8 +1089,8 @@
         },
         {
             "name": "MasterShop.bin",
-            "hash": "cd2f9edaef0be0ab5dc6f1264b0f21070194d3e1668a3255d73e82a496e96049",
-            "size": 4832
+            "hash": "79d30b1d6e78d8fa406898a271a92586457507941deb5942b893fd72070a0527",
+            "size": 4800
         },
         {
             "name": "MasterShopBiliPay.bin",
