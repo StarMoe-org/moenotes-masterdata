@@ -1,5 +1,5 @@
 {
-    "version": "bed79cc8404726f967cbca5dad4027ee",
+    "version": "b8d9cb5e1f8124a5cd57a2b70a08758c",
     "releaseVersion": "1.4.0.100",
     "files": [
         {
@@ -1089,7 +1089,7 @@
         },
         {
             "name": "MasterShop.bin",
-            "hash": "3fbb3e533e490135d3437e4fd4df6c1be8414b7f5937389461b58753d27a37d8",
+            "hash": "a8e19ca9cd775414f89c1115f6945e321eaedb82aa3174388c144da6534c16cb",
             "size": 4832
         },
         {
